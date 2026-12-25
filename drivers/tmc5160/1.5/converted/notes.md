@@ -1,0 +1,20 @@
+# How this was converted: SilentStepStick TMC5160 1.5
+
+Converted from the Eagle board by Dutchman Electronics 0.5.0.
+
+## What is different from the original
+
+- Design rules are only partly carried over. Set the maker's rules again before you order boards.
+- 28 keep-out drawings were left out, so keep-out areas are not checked.
+- Solder mask or paste openings of some pads are assumed or missing. Check them before you order boards or a stencil.
+- The maker's own file has places where different nets touch or are joined (4 notes). Check them before you make the board.
+- Some drawing items on silkscreen, glue or documentation layers were left out.
+- Text uses another font, so labels can look a little different.
+
+## Schematic
+
+The schematic was imported by KiCad 11.0.0-rc1, a release candidate, and saved for KiCad 10. Compare it with the original before you rely on it.
+
+`board.circuit.json.gz` is a second format, compressed with gzip. It keeps less than the KiCad file.
+
+Compare with the maker's files before you order boards from these.

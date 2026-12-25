@@ -1,0 +1,55 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.17779999999999999,
+        "min_copper_edge_clearance": 0.310772,
+        "min_hole_to_hole": 0.254,
+        "min_through_hole_diameter": 0.30479999999999996,
+        "min_track_width": 0.17779999999999999
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "clearance": 0.17779999999999999,
+        "name": "Default"
+      },
+      {
+        "name": "STEP_BUS[1..4]"
+      },
+      {
+        "name": "REF_BUS[1..4]"
+      },
+      {
+        "name": "MOD2E_BUS[1..4]"
+      },
+      {
+        "name": "MOD1E_BUS[1..4]"
+      },
+      {
+        "name": "MOD0E_BUS[1..4]"
+      },
+      {
+        "name": "EN_BUS[1..4]"
+      },
+      {
+        "name": "DIR_BUS[1..4]"
+      },
+      {
+        "name": "MIN_ES_BUS[1..3]"
+      },
+      {
+        "name": "MAX_ES_BUS[1..3]"
+      },
+      {
+        "name": "THERM_AN_BUS[1..4]"
+      }
+    ]
+  }
+}

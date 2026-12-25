@@ -1,0 +1,2067 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "apply_defaults_to_fp_fields": false,
+        "apply_defaults_to_fp_shapes": false,
+        "apply_defaults_to_fp_text": false,
+        "board_outline_line_width": 0.381,
+        "copper_line_width": 0.1,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.0,
+        "copper_text_size_v": 1.0,
+        "copper_text_thickness": 0.1,
+        "copper_text_upright": false,
+        "courtyard_line_width": 0.05,
+        "dimension_precision": 4,
+        "dimension_units": 3,
+        "dimensions": {
+          "arrow_length": 1270000,
+          "extension_offset": 500000,
+          "keep_text_aligned": true,
+          "suppress_zeroes": false,
+          "text_position": 0,
+          "units_format": 1
+        },
+        "fab_line_width": 0.1,
+        "fab_text_italic": false,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "fab_text_upright": false,
+        "other_line_width": 0.1,
+        "other_text_italic": false,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "other_text_upright": false,
+        "pads": {
+          "drill": 0.7,
+          "height": 1.0,
+          "width": 1.5
+        },
+        "silk_line_width": 0.1,
+        "silk_text_italic": false,
+        "silk_text_size_h": 0.4,
+        "silk_text_size_v": 0.4,
+        "silk_text_thickness": 0.07,
+        "silk_text_upright": false,
+        "zones": {
+          "45_degree_only": true,
+          "min_clearance": 0.2
+        }
+      },
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "meta": {
+        "filename": "board_design_settings.json",
+        "version": 2
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "ignore",
+        "hole_clearance": "error",
+        "hole_near_hole": "error",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "net_conflict": "warning",
+        "npth_inside_courtyard": "ignore",
+        "padstack": "warning",
+        "pth_inside_courtyard": "ignore",
+        "shorting_items": "error",
+        "silk_edge_clearance": "warning",
+        "silk_over_copper": "warning",
+        "silk_overlap": "warning",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "warning",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_dangling": "warning",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning",
+        "zone_has_empty_net": "error",
+        "zones_intersect": "error"
+      },
+      "rule_severitieslegacy_courtyards_overlap": false,
+      "rule_severitieslegacy_no_courtyard_defined": false,
+      "rules": {
+        "allow_blind_buried_vias": true,
+        "allow_microvias": true,
+        "max_error": 0.005,
+        "min_clearance": 0.0,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.1905,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.1,
+        "min_track_width": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.2,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "teardrop_options": [
+        {
+          "td_onpadsmd": true,
+          "td_onroundshapesonly": false,
+          "td_ontrackend": false,
+          "td_onviapad": true
+        }
+      ],
+      "teardrop_parameters": [
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_round_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_rect_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_track_end",
+          "td_width_to_size_filter_ratio": 0.9
+        }
+      ],
+      "track_widths": [
+        0.0,
+        0.2,
+        0.25,
+        0.35,
+        0.5,
+        0.75,
+        1.0,
+        1.5,
+        2.0,
+        2.5
+      ],
+      "tuning_pattern_settings": {
+        "diff_pair_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 1.0
+        },
+        "diff_pair_skew_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        },
+        "single_track_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        }
+      },
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.25,
+          "drill": 0.1
+        },
+        {
+          "diameter": 0.3,
+          "drill": 0.1
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.2
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.4
+        }
+      ],
+      "zones_allow_external_fillets": false,
+      "zones_use_no_outline": true
+    },
+    "ipc2581": {
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": ""
+    },
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_label_syntax": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "conflicting_netclasses": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "global_label_dangling": "warning",
+      "hier_label_mismatch": "error",
+      "label_dangling": "error",
+      "lib_symbol_issues": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "power_pin_not_driven": "error",
+      "similar_labels": "warning",
+      "simulation_model_issue": "ignore",
+      "unannotated": "error",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "Duet3_5+_Wifi.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.19,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 3
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "+3.3V"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/CANH_C"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/CANL_C"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/CE"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/CLK"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/CMD"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/DAT0"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/DAT1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/DAT2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/DAT3"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/ESP_3.3VIN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/SD_cd"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/dn"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/dp"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/espdatardy"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/espen"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/esprst"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/esprxd"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/esptxd"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/spi1miso"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/spi1mosi"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/spi1sck"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Comms/spi1ss"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Headers/out6buff"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/IO/io2in_byp"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/IO/io3in_byp"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/MOSFETs and Buffers/TR10_G"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/MOSFETs and Buffers/TR1_G"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/MOSFETs and Buffers/TR3_G"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/MOSFETs and Buffers/npdobuff"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/MOSFETs and Buffers/out3_g"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/MOSFETs and Buffers/out4_g"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/MOSFETs and Buffers/out5_g"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/MOSFETs and Buffers/out6_g"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/MOSFETs and Buffers/psonsw_g"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/12V_BST"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/12V_FB"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/12V_VCC"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/12V_VSW"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/12_VOUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/3V3_ADJ"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/3V3_EXT_ADJ"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/3V3_EXT_OUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/5V_BST"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/5V_FB"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/5V_SEL"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/5V_VCC"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/5V_VSW"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/5V_common"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/5_VOUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/L4_OUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Power/d1out"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Processor/XIN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Processor/XOUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Processor/enca"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Processor/encb"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Processor/encsw"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Processor/io0_out"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Processor/io1_out"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Processor/io2_out"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Processor/vddcore"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D0_5vout"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D0_OA1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D0_OA2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D0_OB1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D0_OB2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D0_bra"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D0_brb"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D0_cpi"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D0_cpo"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D0_vcp"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D1_5vout"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D1_OA1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D1_OA2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D1_OB1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D1_OB2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D1_bra"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D1_brb"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D1_cpi"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D1_cpo"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D1_vcp"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D2_5vout"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D2_OA1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D2_OA2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D2_OB1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D2_OB2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D2_bra"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D2_brb"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D2_cpi"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D2_cpo"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D2_vcp"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D3_5vout"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D3_OA1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D3_OA2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D3_OB1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D3_OB2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D3_bra"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D3_brb"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D3_cpi"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D3_cpo"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D3_vcp"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D4_5vout"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D4_OA1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D4_OA2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D4_OB1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D4_OB2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D4_bra"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D4_brb"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D4_cpi"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D4_cpo"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Stepper Driver & Endstops/D4_vcp"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "12V_EXT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "3.3V_EXT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "5V_EXT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "5V_EXT_INPUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "5V_INT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "5V_SBC"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "BUZZ"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "CAN1_RX"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "CAN1_TX"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "CAN_H"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "CAN_L"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_0_A1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_0_A2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_0_B1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_0_B2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_0_DIAG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_0_DIR"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_0_STEP"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_1_A1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_1_A2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_1_B1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_1_B2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_1_DIAG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_1_DIR"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_1_STEP"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_2_A1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_2_A2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_2_B1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_2_B2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_2_DIAG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_2_DIR"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_2_STEP"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_3_A1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_3_A2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_3_B1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_3_B2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_3_DIAG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_3_DIR"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_3_STEP"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_4_A1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_4_A2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_4_B1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_4_B2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_4_DIAG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_4_DIR"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_4_STEP"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_5_DIAG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_5_DIR"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_5_STEP"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_6_DIAG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_6_DIR"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_6_STEP"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "DRIVER_EN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "ENC_A"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "ENC_B"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "ENC_SW"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "ESP_DATA_RDY"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "ESP_EN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "ESP_RST"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "GNDANA"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_0"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_0_IN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_0_OUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_1_IN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_1_OUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_2_IN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_2_OUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_3"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_3_IN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_3_OUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_3_OUT_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_4"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_4_IN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_4_OUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_5"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_5_IN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_6"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "IO_6_IN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "LCD_A0"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "LCD_RST"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "NP_DO_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(C83-Pad1)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(C84-Pad1)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(C97-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D11-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D14-Pad1)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D19-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D20-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D22-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D25-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D31-Pad1)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D5-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D7-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D8-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D9-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J10-Pad1)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J26-Pad3)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J26-Pad4)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J29-Pad10)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J29-Pad7)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J29-Pad9)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad1)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad10)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad11)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad12)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad13)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad15)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad16)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad18)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad26)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad3)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad5)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad7)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J30-Pad8)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J35-Pad4)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(J38-Pad4)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(JP1-Pad1)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(R111-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(R26-Pad2)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U1-Pad12)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U1-Pad17)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U1-Pad25)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U12-Pad6)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U12-Pad7)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U12-Pad8)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U12-Pad9)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U13-Pad6)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U13-Pad7)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U13-Pad8)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U14-PadA6)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U14-PadJ14)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U14-PadK15)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U2-Pad12)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U2-Pad17)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U2-Pad25)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U20-Pad5)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U22-Pad3)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U22-Pad5)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U4-Pad14)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U4-Pad16)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U4-Pad17)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U5-Pad12)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U5-Pad17)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U5-Pad25)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U6-Pad12)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U6-Pad17)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U6-Pad25)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U8-Pad12)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U8-Pad17)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U8-Pad25)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_0"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_0_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_0_NEG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_1_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_1_NEG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_2_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_2_NEG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_3"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_3_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_3_NEG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_3_TACHO"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_4"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_4_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_4_NEG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_4_TACHO"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_5"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_5_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_5_NEG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_6"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_6_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "OUT_6_NEG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "PS_ON_SW"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "QDO"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "RESET"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "RESET_EXT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SAM_TFR_RDY"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SBC_3.3V"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SBC_DATA_RDY"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SBC_DATA_RDY_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SDCK"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SDCMD"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SD_CD"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SD_DAT0"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SD_DAT1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SD_DAT2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SD_DAT3"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI0SS"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI0_MISO"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI0_MISO_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI0_MOSI"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI0_MOSI_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI0_SCK"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI0_SCK_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI0_SS"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI1_MISO"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI1_MOSI"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI1_SCK"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI1_SS"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI2_CD"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI2_CS0"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI2_CS1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI2_CS2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI2_CS3"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI2_MISO"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI2_MOSI"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI2_MOSI_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI2_SCK"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SPI2_SCK_BUFF"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "STEPPER_UART_A"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "STEPPER_UART_B"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SWCLK"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "SWDIO"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "TEMP_0"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "TEMP_1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "TEMP_2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "THERMISTOR_0"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "THERMISTOR_1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "THERMISTOR_2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "UART0_RXD"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "UART0_TXD"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "UART2_RXD"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "UART2_TXD"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "UART_MUX_0"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "USB_D_N"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "USB_D_P"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "VBUS_DETECT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "VDDANA"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "VIN_MON"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "VREF_MON"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "VSSA"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "VSSA_MON"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "V_BK_IN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "V_FUSED"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "V_IN"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "V_OUT_0_OUT"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "V_OUT_LC_1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "V_OUT_LC_2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "io3_out"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "io4_out"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "out3tach"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "out4tach"
+      }
+    ]
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "Duet3_5+_Wifi.net",
+      "plot": "",
+      "pos_files": "",
+      "specctra_dsn": "",
+      "step": "",
+      "svg": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "bom_export_filename": "",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        }
+      ],
+      "filter_string": "",
+      "group_symbols": true,
+      "name": "Grouped By Value",
+      "sort_asc": true,
+      "sort_field": "Reference"
+    },
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.25,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "text_offset_ratio": 0.08
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "net_format_name": "Pcbnew",
+    "ngspice": {
+      "fix_include_paths": true,
+      "fix_passive_vals": false,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 0,
+      "workbook_filename": ""
+    },
+    "page_layout_descr_file": "",
+    "plot_directory": "./",
+    "spice_adjust_passive_values": false,
+    "spice_current_sheet_as_root": false,
+    "spice_external_command": "spice \"%I\"",
+    "spice_model_current_sheet_as_root": true,
+    "spice_save_all_currents": false,
+    "spice_save_all_dissipations": false,
+    "spice_save_all_voltages": false,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0
+  },
+  "sheets": [],
+  "text_variables": {}
+}

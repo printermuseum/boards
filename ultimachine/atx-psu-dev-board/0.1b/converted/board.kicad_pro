@@ -1,0 +1,22 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.17779999999999999,
+        "min_copper_edge_clearance": 0.254
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "clearance": 0.17779999999999999,
+        "name": "Default"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.17779999999999999,
+        "min_hole_clearance": 0.12756,
+        "min_hole_to_hole": 0.254,
+        "min_through_hole_diameter": 0.299999
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "clearance": 0.17779999999999999,
+        "name": "Default"
+      }
+    ]
+  }
+}

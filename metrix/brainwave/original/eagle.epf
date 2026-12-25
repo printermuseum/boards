@@ -1,0 +1,21 @@
+[Eagle]
+Version="06 02 00"
+Platform="Mac OS X"
+Serial="7028C59BF9-LSR-WLM-1CL"
+Globals="Globals"
+Desktop="Desktop"
+
+[Globals]
+AutoSaveProject=1
+UsedLibrary="/Users/mwilson/Documents/eagle/SparkFun-Eagle-Library/SparkFun.lbr"
+UsedLibrary="/Users/mwilson/Documents/eagle/shinythings/shinythings.lbr"
+
+[Win_1]
+Type="Control Panel"
+Loc="150 103 1306 754"
+State=2
+Number=0
+
+[Desktop]
+Screen="1440 900"
+Window="Win_1"

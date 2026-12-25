@@ -1,0 +1,41 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.254,
+        "min_copper_edge_clearance": 0.254
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "power"
+      },
+      {
+        "name": "input"
+      }
+    ],
+    "netclass_assignments": {
+      "HOTBED-GND": [
+        "power"
+      ],
+      "HOTBED-GND1": [
+        "power"
+      ],
+      "HOTBED-GND2": [
+        "power"
+      ],
+      "UVCC": [
+        "input"
+      ],
+      "VCC": [
+        "power"
+      ]
+    }
+  }
+}

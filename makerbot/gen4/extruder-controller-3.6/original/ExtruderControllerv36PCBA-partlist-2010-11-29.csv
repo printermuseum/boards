@@ -1,0 +1,36 @@
+ID,"Assembly ID","Part Name","Part Description",Quantity,Supplier,"Part Number"
+,"C1, C2","100uF electrolytic capacitor 25V 20% TH","electrolytic capacitor",2,Mouser,140-REA101M1HBK0811P
+,,"Green LED 0805","a green SMT LED",9,Mouser,645-598-8170-107F
+,"C3, C4, C5, C6, C7, C8, C10, C11, C14, C16-C19","0.1uF ceramic capacitor -20+80 50V Y5V 0805",,13,Mouser,"80-C0805C104Z5V  "
+,C9,"0.22uF ceramic capacitor -20+80 50V Y5V 0805",,1,Mouser,81-GRM21F51H224ZA01L
+,"C12, C13","15pF ceramic capacitor 1% COG 0805",,2,Mouser,81-GRM2195C2A150FZ
+,IC1,LM7805ACT,"a 5V regulator, TO-220 format",1,Mouser,512-LM7805ACT
+,IC2,"A3949 SOIC","a H bridge",1,Digikey,620-1062-ND
+,IC5,ATMEGA328P,"atmel atmega 328p surface mount",1,Mouser,556-ATMEGA328P-AU
+,IC6,FT232RL,"895-FT232RL chip, 5v",1,Mouser,895-FT232RL
+,IC7,LM358D,,1,Mouser,863-LM358DG
+,IC8,MAX6675,"SPI based thermocouple chip - SOIC",1,Mouser,700-MAX6675ISA
+,,"RJ45 Jack","a jack for RJ45 plugs",1,Mouser,571-5555164-1
+,L1,"PTC Resettable Fuse 1812 100mA","a resettable fuse",1,Mouser,652-MF-MSMF010-2
+,Q4,"16Mhz crystal","a quartz crystal for the arduino clock",1,Mouser,695-HC49US-16-U
+,,".100 breakaway header","male breakaway headers",18,Digikey,A26514-40-ND
+,"R2, R3, R5, R6, R10, R20, R21","4.7k ohm resistor 0.1W 5% 0805",,7,Mouser,260-4.7K-RC
+,"R8, R11, R13, R14, R15, R17-19, R22, R29, R31","1k ohm resistor 0.1W 5% 0805",,11,Mouser,260-1.0K-RC
+,"R4, R7, R12","10k ohm resistor 0.1W 5% 0805",,3,Mouser,260-10K-RC
+,RESET,"B3F-1000 Button","a simple pushbutton",1,Mouser,653-B3F-1000
+,T1,BSS84,"p channel mosfet sot-23",1,Mouser,512-BSS84
+,USB,"USB B Connector","Type 61729 USB Connector TH",1,Mouser,649-61729-0010BLF
+,QUADRATURE,"SL Connector 4P TRI-PEG","a vertical connector for the 4th generation endstop connectors
+Uses mounting holes of type 70545-4",1,Mouser,538-70545-0038
+,,"4 pin .200"" terminal block","eurostyle terminal blocks mstbv4",1,Mouser,571-2828374
+,,"6 pin .200"" terminal block","eurostyle terminal blocks",1,Mouser,571-2828376
+,ICSP,"6 pin IDC header","a 2 row, 6 pin, polarized IDC header",1,Mouser,649-75869-131LF
+,PCB,"Extruder Controller v3.3 PCB",,1,,
+,,"Red LED 0805","a red surface mount led",1,Mouser,645-598-8110-107F
+,IC4,"SN75176A SOIC","a RS485 transciever",1,Mouser,595-SN75176AD
+,IC3,"SMS12 TVS Diode Array SOT23-6","Transient Voltage Suppressors, Quad, 14 Volt",1,Digikey,SMS12CT-ND
+,Q1-Q3,"PH7030L N-Channel MOSFET 30V","N-Channel MOSFET with logic level gate and .008 RDSon, 30V",3,Mouser,771-PH7030L-T/R
+,"R1, R16","180 ohm resistor .1W 5% 0805",,2,Mouser,260-180-RC
+,R9,"2.2k ohm resistor .1W 5% 0805",,1,Mouser,260-2.2K-RC
+,X1,"4 pin molex connector","molex / disk drive style polarized power connector
+Molex 15-24-4745 Type 9090-4V",1,Mouser,538-15-24-4745

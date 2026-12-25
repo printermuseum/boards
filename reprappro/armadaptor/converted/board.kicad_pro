@@ -1,0 +1,26 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.762,
+        "min_copper_edge_clearance": 0.254
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "power"
+      }
+    ],
+    "netclass_assignments": {
+      "GND": [
+        "power"
+      ]
+    }
+  }
+}

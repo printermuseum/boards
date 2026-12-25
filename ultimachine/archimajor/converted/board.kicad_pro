@@ -1,0 +1,86 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.2032,
+        "min_copper_edge_clearance": 0.508,
+        "min_hole_clearance": 0.206588,
+        "min_hole_to_hole": 0.254,
+        "min_through_hole_diameter": 0.254,
+        "min_track_width": 0.15239999999999998,
+        "min_via_annular_width": 0.15239999999999998,
+        "min_via_diameter": 0.254
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Can bus"
+      },
+      {
+        "name": "PWR_INPUT"
+      },
+      {
+        "name": "SD"
+      },
+      {
+        "name": "SPI"
+      }
+    ],
+    "netclass_assignments": {
+      "MCCDA": [
+        "SD"
+      ],
+      "MCCK": [
+        "SD"
+      ],
+      "MCDA0": [
+        "SD"
+      ],
+      "MCDA1": [
+        "SD"
+      ],
+      "MCDA2": [
+        "SD"
+      ],
+      "MCDA3": [
+        "SD"
+      ],
+      "PA0_CANTX0": [
+        "Can bus"
+      ],
+      "PA1_CANRX0": [
+        "Can bus"
+      ],
+      "PA25_MISO": [
+        "SPI"
+      ],
+      "PA26_MOSI": [
+        "SPI"
+      ],
+      "PA27_SCLK": [
+        "SPI"
+      ],
+      "PA29_CS": [
+        "SPI"
+      ],
+      "SDCD": [
+        "SD"
+      ],
+      "SPIFLASH_CS": [
+        "SPI"
+      ],
+      "VBED_IN": [
+        "PWR_INPUT"
+      ],
+      "VPWR_IN": [
+        "PWR_INPUT"
+      ]
+    }
+  }
+}

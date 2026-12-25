@@ -1,0 +1,97 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.15239999999999998,
+        "min_copper_edge_clearance": 0.254,
+        "min_track_width": 0.1778
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "clearance": 0.15239999999999998,
+        "name": "Default"
+      },
+      {
+        "name": "Power"
+      },
+      {
+        "name": "Power Bus"
+      },
+      {
+        "name": "Bed Heat"
+      }
+    ],
+    "netclass_assignments": {
+      "+12V": [
+        "Power"
+      ],
+      "BED_POWER": [
+        "Power"
+      ],
+      "E_POWER": [
+        "Power Bus"
+      ],
+      "N$108": [
+        "Power Bus"
+      ],
+      "N$11": [
+        "Power"
+      ],
+      "N$111": [
+        "Bed Heat"
+      ],
+      "N$12": [
+        "Power"
+      ],
+      "N$13": [
+        "Power"
+      ],
+      "N$14": [
+        "Power"
+      ],
+      "N$23": [
+        "Power"
+      ],
+      "N$24": [
+        "Power"
+      ],
+      "N$26": [
+        "Power"
+      ],
+      "N$83": [
+        "Power"
+      ],
+      "N$84": [
+        "Power"
+      ],
+      "N$85": [
+        "Power"
+      ],
+      "N$86": [
+        "Power"
+      ],
+      "N$95": [
+        "Power"
+      ],
+      "N$96": [
+        "Power"
+      ],
+      "N$97": [
+        "Power"
+      ],
+      "N$98": [
+        "Power"
+      ],
+      "SS": [
+        "Power"
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+ID,"Assembly ID","Part Name","Part Description",Quantity,Supplier,"Part Number"
+,"3.3V, 5V, 12V","Green LED 0805","a green SMT LED",3,Mouser,645-598-8170-107F
+,"X, Y, Z, A, B","6 pin IDC header","a 2 row, 6 pin, polarized IDC header",5,Mouser,649-75869-131LF
+,INTERFACE,"20 pin IDC header","a receptacle for idc headers",1,Mouser,"649-75869-104LF  "
+,"J1, J2","RJ45 Jack Vertical","a vertical RJ45 jack Type 556416-1",2,Digikey,A31428-ND
+,PIEZO,"12mm Piezo Buzzer",,1,,
+,R17,"180 ohm resistor .1W 5% 0805",,1,Mouser,260-180-RC
+,"R2, R5, R8","1k ohm resistor 0.1W 5% 0805",,3,Mouser,260-1.0K-RC
+,"R1, R4, R15, R16","10k ohm resistor 0.1W 5% 0805",,4,Mouser,260-10K-RC
+,R20-R22,"3.3k ohm resistor  0.1W 5% 0805",,3,Mouser,260-3.3K-RC
+,R23-R25,"1.8k ohm resistor  0.1W 5% 0805",,3,Mouser,260-1.8K-RC
+,S1,"B3F-3120 Button","a simple right-angle pushbutton",1,Mouser,653-B3F-3120
+,X1,"ATX Motherboard Header","a header that accepts the 20-pin ATX motherboard connector
+Type 5566-20",1,Mouser,538-39-29-3206
+,C5,"0.1uF ceramic capacitor -20+80 50V Y5V 0805",,1,Mouser,"80-C0805C104Z5V  "
+,"C6, C9","100uF electrolytic capacitor 25V 20% TH","electrolytic capacitor",2,Mouser,140-REA101M1HBK0811P
+,SDCARD,"3M SD card socket","a socket for SD cards",1,Mouser,517-SD-RSMT-2-MQ
+,,".100 breakaway header","male breakaway headers",46,Digikey,A26514-40-ND
+,,".100 breakaway header 2 row",,36,Digikey,A26530-40-ND
+,R3,"30 ohm resistor 5W 5% WW TH","a 5W wirewound resistor",1,Digikey,30W-5-ND
+,ENDSTOPS,"SL Connector 4P","a vertical connector for the 4th generation endstop connectors
+Uses no mounting holes, type 70543-4",7,Mouser,538-70543-0038
+,IC1,"SN75176A SOIC","a RS485 transciever",1,Mouser,595-SN75176AD
+,R14,"2.2k ohm resistor .1W 5% 0805",,1,Mouser,260-2.2K-RC
+,,"MakerBot Motherboard v2.4 PCB",,1,,

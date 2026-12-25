@@ -1,0 +1,21 @@
+ID,"Assembly ID","Part Name","Part Description",Quantity,Supplier,"Part Number"
+,"C1, C3","1uF ceramic capacitor -20+80 50V Y5V 0805",,2,Mouser,81-GRM21F51H105ZA12L
+,"C4, C5, C7","0.22uF ceramic capacitor -20+80 50V Y5V 0805",,3,Mouser,81-GRM21F51H224ZA01L
+,"C6, C8, C9, C12","0.1uF ceramic capacitor -20+80 50V Y5V 0805",,4,Mouser,"80-C0805C104Z5V  "
+,"C10, C11","100uF electrolytic capacitor 25V 20% TH","electrolytic capacitor",2,Mouser,140-REA101M1HBK0811P
+,"C13, C14","470pF ceramic capacitor 5% 50V COG 0805",,2,Mouser,140-CC501N471J-RC
+,IC1,A3977,"an awesome microstepping driver.  PLCC format",1,Digikey,620-1146-2-ND
+,IC3,LM7805ACT,"a 5V regulator, TO-220 format",1,Mouser,512-LM7805ACT
+,INTERFACE,"6 pin IDC header","a 2 row, 6 pin, polarized IDC header",1,Mouser,649-75869-131LF
+,"POWER, A, C","Green LED 0805","a green SMT LED",3,Mouser,645-598-8170-107F
+,"B, D","Red LED 0805","a red surface mount led",2,Mouser,645-598-8110-107F
+,MODE,"2 Position DIP Switch","a configuration switch",1,Mouser,611-SDA02H1BD
+,POWER,"4 pin molex connector","molex / disk drive style polarized power connector
+Molex 15-24-4745 Type 9090-4V",1,Mouser,538-15-24-4745
+,"R1, R14, R18, R19","50K trimpot 10% 0.5W",,4,Mouser,72-T70YE-50K
+,"R2, R5, R7, R8, R10","1k ohm resistor 0.1W 5% 0805",,5,Mouser,260-1.0K-RC
+,"R3, R16","0.25 ohm resistor 2W 1% 2512","a surface mount resistor",2,Mouser,66-LR2512LF-01-R250
+,"R4, R9","10k ohm resistor 0.1W 5% 0805",,2,Mouser,260-10K-RC
+,"R6, R11-R13","12k ohm resistor  0.1W 5% 0805",,4,Mouser,260-12K-RC
+,STEPPER,".156"" header","a high power header connector",4,Mouser,538-26-48-1245
+,PCB,"Stepper Motor Driver v3.3 PCB",,1,,

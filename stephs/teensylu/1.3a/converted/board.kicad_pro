@@ -1,0 +1,86 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.2032,
+        "min_copper_edge_clearance": 0.254
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "power"
+      }
+    ],
+    "netclass_assignments": {
+      "+3V3": [
+        "power"
+      ],
+      "5V": [
+        "power"
+      ],
+      "E-MOT-1A": [
+        "power"
+      ],
+      "E-MOT-1B": [
+        "power"
+      ],
+      "E-MOT-2A": [
+        "power"
+      ],
+      "E-MOT-2B": [
+        "power"
+      ],
+      "GND": [
+        "power"
+      ],
+      "HOTBED-GND": [
+        "power"
+      ],
+      "HOTEND-GND": [
+        "power"
+      ],
+      "X-MOT-1A": [
+        "power"
+      ],
+      "X-MOT-1B": [
+        "power"
+      ],
+      "X-MOT-2A": [
+        "power"
+      ],
+      "X-MOT-2B": [
+        "power"
+      ],
+      "Y-MOT-1A": [
+        "power"
+      ],
+      "Y-MOT-1B": [
+        "power"
+      ],
+      "Y-MOT-2A": [
+        "power"
+      ],
+      "Y-MOT-2B": [
+        "power"
+      ],
+      "Z-MOT-1A": [
+        "power"
+      ],
+      "Z-MOT-1B": [
+        "power"
+      ],
+      "Z-MOT-2A": [
+        "power"
+      ],
+      "Z-MOT-2B": [
+        "power"
+      ]
+    }
+  }
+}

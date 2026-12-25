@@ -1,0 +1,21 @@
+# How this was converted: ATX PSU Dev Board 0.1b
+
+Converted from the Eagle board by Dutchman Electronics 0.5.0.
+
+## What is different from the original
+
+- Thermal relief spokes were not recovered: pads can join copper pours solidly.
+- Design rules are only partly carried over. Set the maker's rules again before you order boards.
+- 12 keep-out drawings were left out, so keep-out areas are not checked.
+- Solder mask or paste openings of some pads are assumed or missing. Check them before you order boards or a stencil.
+- Some pieces of copper connect to nothing, as in the saved file.
+- Some pads have no pad number.
+- Text uses another font, so labels can look a little different.
+
+## Schematic
+
+The schematic was imported by KiCad 11.0.0-rc1, a release candidate, and saved for KiCad 10. Compare it with the original before you rely on it.
+
+`board.circuit.json.gz` is a second format, compressed with gzip. It keeps less than the KiCad file.
+
+Compare with the maker's files before you order boards from these.

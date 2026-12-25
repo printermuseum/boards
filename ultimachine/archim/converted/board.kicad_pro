@@ -1,0 +1,134 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.17779999999999999,
+        "min_copper_edge_clearance": 0.318,
+        "min_hole_clearance": 0.1776,
+        "min_hole_to_hole": 0.254,
+        "min_through_hole_diameter": 0.254,
+        "min_track_width": 0.17779999999999999,
+        "min_via_annular_width": 0.17779999999999999
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "clearance": 0.17779999999999999,
+        "name": "Default"
+      },
+      {
+        "name": "SPI"
+      },
+      {
+        "name": "PWR_INPUT"
+      },
+      {
+        "name": "REF_BUS[1..4]"
+      },
+      {
+        "name": "STEP_BUS[1..4]"
+      },
+      {
+        "name": "SD"
+      },
+      {
+        "name": "Can bus"
+      },
+      {
+        "name": "THERM_AN_BUS[1..4]"
+      },
+      {
+        "name": "MAX_ES_BUS[1..3]"
+      },
+      {
+        "name": "MIN_ES_BUS[1..3]"
+      },
+      {
+        "name": "DIR_BUS[1..4]"
+      },
+      {
+        "name": "EN_BUS[1..4]"
+      },
+      {
+        "name": "MOD0E_BUS[1..4]"
+      },
+      {
+        "name": "MOD1E_BUS[1..4]"
+      },
+      {
+        "name": "MOD2E_BUS[1..4]"
+      }
+    ],
+    "netclass_assignments": {
+      "+12VCC1": [
+        "PWR_INPUT"
+      ],
+      "+12VCC2": [
+        "PWR_INPUT"
+      ],
+      "+12VCC3": [
+        "PWR_INPUT"
+      ],
+      "MCCDA": [
+        "SD"
+      ],
+      "MCCK": [
+        "SD"
+      ],
+      "MCDA0": [
+        "SD"
+      ],
+      "MCDA1": [
+        "SD"
+      ],
+      "MCDA2": [
+        "SD"
+      ],
+      "MCDA3": [
+        "SD"
+      ],
+      "NetF1_1": [
+        "PWR_INPUT"
+      ],
+      "NetF2_1": [
+        "PWR_INPUT"
+      ],
+      "NetF3_1": [
+        "PWR_INPUT"
+      ],
+      "PA0_CANTX0": [
+        "Can bus"
+      ],
+      "PA1_CANRX0": [
+        "Can bus"
+      ],
+      "PA25_MISO": [
+        "SPI"
+      ],
+      "PA26_MOSI": [
+        "SPI"
+      ],
+      "PA27_SCLK": [
+        "SPI"
+      ],
+      "PA29_CS": [
+        "SPI"
+      ],
+      "PB21_CS2": [
+        "SPI"
+      ],
+      "SDCD": [
+        "SD"
+      ],
+      "SPIFLASH_CS": [
+        "SPI"
+      ]
+    }
+  }
+}
