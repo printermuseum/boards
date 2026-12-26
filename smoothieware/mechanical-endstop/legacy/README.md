@@ -1,0 +1,8 @@
+# Mechanical endstop
+
+- Author: First committed by Bob Cousins
+- Licence: CERN-OHL-1.2
+- Source: <https://smoothieware.org/extensions/historical-mechanical-endstop>
+- How: The maker's own file is KiCad; nothing was converted. `converted/` holds drawings made from it.
+
+`original/` holds the maker's own files with their names unchanged. `view/` holds a picture and a 3D model.

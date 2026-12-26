@@ -9,7 +9,7 @@ Design files of open 3D printer mainboards, toolboards and stepper drivers, kept
 Each design keeps its maker's licence; see the table and the folder. Our converted files carry the same licence as the design they come from.
 Compare a converted file with the maker's file before you order boards from it.
 
-65 designs. `designs.json` lists every file.
+106 designs. `designs.json` lists every file.
 
 | Board | Author | Licence | Format |
 | --- | --- | --- | --- |
@@ -17,6 +17,11 @@ Compare a converted file with the maker's file before you order boards from it.
 | [RUMBA32](aus3d/rumba32/) | Aus3D | GPL-2.0 | Altium |
 | [RAMPS-FD 2.1](bobc/ramps-fd/) | bobc | GPL-3.0 | KiCad |
 | [Huvud](bondus/huvud/) | bondus | GPL-3.0 | KiCad |
+| [Analog spindle control breakout v21](bouni/analog-spindle-control-breakout/) | Bouni | CERN-OHL-S-2.0 | KiCad |
+| [RS485 spindle control breakout](bouni/rs485-spindle-control-breakout/) | Bouni | CERN-OHL-S-2.0 | KiCad |
+| [Flambegate high-side heater shutoff 0.1](ccecil/flambegate/0.1/) | Chris Cecil | GPL-3.0 | KiCad |
+| [Flambehub trigger and power-disconnect hub 0.2](ccecil/flambehub/0.2/) | Chris Cecil | GPL-3.0 | KiCad |
+| [ThermistorTrigger setpoint trigger](ccecil/thermistortrigger/) | Chris Cecil | GPL-3.0 | KiCad |
 | [Creality V1.1.x boards (Melzi type) Ender-3 and CR-10](creality/melzi-1.1/ender-3-and-cr-10/) | Creality | GPL-3.0 | Altium |
 | [SilentStepStick TMC2100 2.0](drivers/tmc2100/2.0/) | Watterott (carrier board); Trinamic (chip) | CC BY-SA 4.0 | Eagle |
 | [SilentStepStick TMC2130 2.0](drivers/tmc2130/2.0/) | Watterott (carrier board); Trinamic (chip) | CC BY-SA 4.0 | Eagle |
@@ -37,8 +42,8 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Sanguinololu 1.1](joem/sanguinololu/1.1/) | Joem (Joe Mosfet) | GPL-3.0 | Eagle |
 | [Voron Leviathan 1.2](ldo/leviathan/1.2/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
 | [Voron Leviathan 1.3](ldo/leviathan/1.3/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
-| [Leviathan extension board](ldo/leviathan/ext/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
 | [Leviathan extension board template](ldo/leviathan/ext-template/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
+| [Leviathan extension board](ldo/leviathan/ext/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
 | [MakerBot Generation 4 electronics Extruder Controller 3.6](makerbot/gen4/extruder-controller-3.6/) | MakerBot | GPL-2.0 | Eagle |
 | [MakerBot Generation 4 electronics Motherboard 2.4](makerbot/gen4/motherboard-2.4/) | MakerBot | GPL-2.0 | Eagle |
 | [MakerBot Generation 4 electronics Stepper Driver 3.3](makerbot/gen4/stepper-driver-3.3/) | MakerBot | GPL-2.0 | Eagle |
@@ -59,7 +64,43 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Melzi 2.0](reprappro/melzi/) | Joem and Adrian Bowyer | GPL-2.0 | Eagle |
 | [Megatronics 1.0](reprapworld/megatronics/1.0/) | brupje, for ReprapWorld | GPL | Altium |
 | [Megatronics 2.0](reprapworld/megatronics/2.0/) | brupje, for ReprapWorld | GPL | Altium |
+| [Three-channel A5984 stepper driver](smoothieware/a5984-stepper-driver/legacy/) | First committed by Edward Varty | CERN-OHL-1.2 | KiCad |
+| [Breadboard board v18](smoothieware/breadboard-board/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
+| [BreakoutPins](smoothieware/breakoutpins/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
+| [BreakoutTerm](smoothieware/breakoutterm/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
+| [CAN bus adapter v23](smoothieware/can-bus-adapter/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [C.H.I.P. DIP computer carrier](smoothieware/chip-dip-computer-carrier/legacy/) | First committed by Mikkel Jeppesen | CERN-OHL-1.2 | KiCad |
+| [Differential signal extender (rx) v16](smoothieware/differential-signal-extender/rx/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [Differential signal extender (tx) v16](smoothieware/differential-signal-extender/tx/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [Differential SPI signal extender (remote) v19](smoothieware/differential-spi-signal-extender/remote/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [ExtraEndstops](smoothieware/extraendstops/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
+| [Hall endstop breakout v20](smoothieware/hall-endstop-breakout/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [Large MOSFET, KiCad layout](smoothieware/large-mosfet-kicad/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
+| [Laser PSU adapter board v29](smoothieware/laser-psu-adapter-board/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
+| [LED breakout v19](smoothieware/led-breakout/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [LedSimple](smoothieware/ledsimple/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
+| [Legacy high-current level shifter](smoothieware/legacy-level-shifter-high-current/legacy/) | First committed by Mikkel Jeppesen | CERN-OHL-1.2 | KiCad |
+| [Mechanical endstop](smoothieware/mechanical-endstop/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
+| [Perma-proto breadboard v18](smoothieware/perma-proto-breadboard/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
+| [Raspberry Pi Zero carrier with Ethernet](smoothieware/raspberry-pi-zero-ethernet/legacy/) | First committed by Mikkel Jeppesen | CERN-OHL-1.2 | KiCad |
+| [Raspberry Pi Zero carrier interface](smoothieware/raspberry-pi-zero-interface/legacy/) | First committed by Mikkel Jeppesen | CERN-OHL-1.2 | KiCad |
+| [Raw pins screw terminal breakout v25](smoothieware/raw-pins-screw-terminal-breakout/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [Seven-channel DC mechanical relay v24](smoothieware/seven-channel-dc-mechanical-relay/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
+| [Single-channel large MOSFET output v19](smoothieware/single-channel-large-mosfet-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
+| [Single-channel small MOSFET advanced output v31](smoothieware/single-channel-small-mosfet-advanced-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
+| [Single-channel small MOSFET basic output v03](smoothieware/single-channel-small-mosfet-basic-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
+| [Small MOSFET, KiCad layout](smoothieware/small-mosfet-kicad/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
 | [Smoothieboard v1.1](smoothieware/smoothieboard-1.1/) | Smoothie project | CERN OHL 1.2 or later | Eagle |
+| [Smoothieboard v2 Core P1](smoothieware/smoothieboard-v2-core/) | First committed by Chris Cecil | CERN-OHL-1.2 or later | KiCad |
+| [Smoothieboard v2 Prime 2590, prototype 10 Proto10](smoothieware/smoothieboard-v2-prime/2590-p10/) | Kliment (H7 redesign) and Chris Cecil | CERN-OHL-1.2 or later | KiCad |
+| [Smoothieboard v2 Prime (TMC2590) P12](smoothieware/smoothieboard-v2-prime/2590-p12/) | Kliment (H7 redesign) and Chris Cecil | CERN-OHL-1.2 or later | KiCad |
+| [Smoothieboard v2 Prime (TMC2660) P11](smoothieware/smoothieboard-v2-prime/2660-p11/) | Kliment (H7 redesign) and Chris Cecil | CERN-OHL-1.2 or later | KiCad |
+| [Smoothieboard v2 Prime 2660, prototype 9 Proto9](smoothieware/smoothieboard-v2-prime/2660-p9/) | Kliment (H7 redesign) and Chris Cecil | CERN-OHL-1.2 or later | KiCad |
+| [SPI Hub v15](smoothieware/spi-hub/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [SPI hub](smoothieware/spi-hub/legacy/) | First committed by Nick Boone | CERN-OHL-1.2 | KiCad |
+| [SPI opto-isolator](smoothieware/spi-opto-isolator/legacy/) | First committed by Edward Varty | CERN-OHL-1.2 | KiCad |
+| [SPI PT100 interface](smoothieware/spi-pt100/legacy/) | First committed by Jontm | CERN-OHL-1.2 | KiCad |
+| [K-type thermocouple interface](smoothieware/thermocouple-interface/legacy/) | First committed by BillBucket | CERN-OHL-1.2 | KiCad |
 | [Teensylu 1.3a](stephs/teensylu/1.3a/) | StephS | GPL-2.0 | Eagle |
 | [Reach B0](thing-printer/reach/b0/) | Elias Bakken | CC BY-SA 2.0 | Eagle |
 | [Replicape B3A](thing-printer/replicape/b3a/) | Elias Bakken | CC BY-SA 2.0 | Eagle |

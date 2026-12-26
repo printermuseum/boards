@@ -1,0 +1,1098 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid 9217ab83-3014-4533-86fa-80c5878b5b88) (paper "A3") (title_block (title "Gadgeteer perma-proto breadboard") (date "2026-12-10") (rev "v18") (company "Smoothieware / CERN-OHL-S-2.0") (comment 1 "Passive: links, LEDs and copper only")) (lib_symbols (symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Connector_Generic:Conn_02x05_Odd_Even"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 1.27 7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x05_Odd_Even"
+			(at 1.27 -7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_02x05_Odd_Even_1_1"
+			(rectangle
+				(start -1.27 6.35)
+				(end 3.81 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 5.207)
+				(end 2.54 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 2.667)
+				(end 2.54 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 0.127)
+				(end 2.54 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -2.413)
+				(end 2.54 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -4.953)
+				(end 2.54 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 5.08 180)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 3.81)
+				(name "Pin_8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -5.08 180)
+				(length 3.81)
+				(name "Pin_10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Jumper:SolderJumper_2_Bridged"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "JP"
+			(at 0 2.032 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Bridged"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "solder jumper SPST"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SolderJumper*Bridged*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "SolderJumper_2_Bridged_0_1"
+			(rectangle
+				(start -0.508 0.508)
+				(end 0.508 -0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.254 1.016) (xy -0.254 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -0.254 -1.016)
+				(mid -1.2656 0)
+				(end -0.254 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -0.254 -1.016)
+				(mid -1.2656 0)
+				(end -0.254 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start 0.254 1.016)
+				(mid 1.2656 0)
+				(end 0.254 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0.254 1.016)
+				(mid 1.2656 0)
+				(end 0.254 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 1.016) (xy 0.254 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SolderJumper_2_Bridged_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Device:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Mechanical:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)) (text "01 / UPPER STRIPS (A-F)" (at 20 20 0) (exclude_from_sim no) (effects (font (size 1.8 1.8)) (justify left)) (uuid 3a2f0f4c-ef84-481d-ad7a-16497366b252)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 27.94 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 732b47f8-893b-4ee9-85f0-9f1cff7023e3) (property "Reference" "TPU1" (at 30.48 25.4 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU1" (at 30.48 39.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU1" (at 30.48 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU1" (at 30.48 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid a6751469-e8a5-43d0-9810-29d9879f77cb))(pin "2" (uuid fca436db-5810-4221-8221-f60c9a222cb1)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU1") (unit 1))))) (wire (pts (xy 25.4 27.94) (xy 20.32 27.94)) (stroke (width 0) (type default)) (uuid e80e5117-0ddd-4c6a-a5d6-7ecbbda893c1)) (label "U01" (at 20.32 27.94 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c8adf96f-c526-45cc-b0f0-1daf68867ed3)) (wire (pts (xy 25.4 30.48) (xy 20.32 30.48)) (stroke (width 0) (type default)) (uuid fd0e38c9-220a-44d9-80da-0df365cebbb6)) (label "U01" (at 20.32 30.48 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 4e58edf8-6fdc-42e2-aa9b-5ca0198a2765)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 40.64 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 05196d80-0570-457d-b0cd-945af6a1a6ab) (property "Reference" "TPU2" (at 30.48 38.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU2" (at 30.48 51.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU2" (at 30.48 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU2" (at 30.48 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 18ddb5b1-37f8-4194-893f-beaf66af0180))(pin "2" (uuid 941e9504-68a5-4368-855a-0340d40806a8)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU2") (unit 1))))) (wire (pts (xy 25.4 40.64) (xy 20.32 40.64)) (stroke (width 0) (type default)) (uuid e8b1fda9-eb0f-4db2-81ea-01c4d51c104b)) (label "U02" (at 20.32 40.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 0ba35982-4cb1-4562-8713-c099abf14a1f)) (wire (pts (xy 25.4 43.18) (xy 20.32 43.18)) (stroke (width 0) (type default)) (uuid b47fe311-d6b8-42af-8b05-1fb415dbd54c)) (label "U02" (at 20.32 43.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid d29cc9dc-94d9-4013-a57f-ca365d4fcdc2)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 53.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 127a00e4-bfcf-4411-a309-571053342269) (property "Reference" "TPU3" (at 30.48 50.8 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU3" (at 30.48 64.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU3" (at 30.48 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU3" (at 30.48 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid ff23eb49-a9d5-4dc3-80df-1fb6ab0e57a7))(pin "2" (uuid 359d45a0-5712-470d-8bd5-7630e2473c54)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU3") (unit 1))))) (wire (pts (xy 25.4 53.34) (xy 20.32 53.34)) (stroke (width 0) (type default)) (uuid 34412f83-40cb-4f02-9aa6-d8ace8537e9d)) (label "U03" (at 20.32 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2460dba2-fe21-4058-bff0-1304f08e12d0)) (wire (pts (xy 25.4 55.88) (xy 20.32 55.88)) (stroke (width 0) (type default)) (uuid 5859d3f6-70d0-4c38-bc54-80d718d7863d)) (label "U03" (at 20.32 55.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2eb01b76-79d1-4441-9651-54894f1e0204)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 66.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 2f4f2f8f-2dde-4109-b029-f045ddb78d70) (property "Reference" "TPU4" (at 30.48 63.5 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU4" (at 30.48 77.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU4" (at 30.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU4" (at 30.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 82ecde93-bdce-41a0-8d90-eab39a7a2f70))(pin "2" (uuid a2a95c97-3c78-45aa-add1-aa35af438fdc)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU4") (unit 1))))) (wire (pts (xy 25.4 66.04) (xy 20.32 66.04)) (stroke (width 0) (type default)) (uuid 9eb31ac2-8fc6-4191-9276-18c1b35cabc7)) (label "U04" (at 20.32 66.04 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 34938840-ba26-48dd-bfb4-cfa607225d9f)) (wire (pts (xy 25.4 68.58) (xy 20.32 68.58)) (stroke (width 0) (type default)) (uuid bfecb2c1-ea50-4a74-b588-8909c336ba88)) (label "U04" (at 20.32 68.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 46313fd8-0dab-496c-b454-3f4c55859ddb)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 78.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 7c478e88-bfdb-43f1-a6ff-8716486545fc) (property "Reference" "TPU5" (at 30.48 76.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU5" (at 30.48 89.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU5" (at 30.48 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU5" (at 30.48 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 3e324155-afbf-4448-8eeb-04eeaca3d238))(pin "2" (uuid 1e42ce57-0596-4334-89a9-19d6d197a358)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU5") (unit 1))))) (wire (pts (xy 25.4 78.74) (xy 20.32 78.74)) (stroke (width 0) (type default)) (uuid 531322e6-738c-43f4-bb31-6d8905e41766)) (label "U05" (at 20.32 78.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid dcf828f2-795c-483c-8cd5-c1d2e3a17e17)) (wire (pts (xy 25.4 81.28) (xy 20.32 81.28)) (stroke (width 0) (type default)) (uuid 83028597-e8f8-4b41-839a-7a9d9a7c72a0)) (label "U05" (at 20.32 81.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a5a7cdf8-7c29-44cd-9344-6f6868eb4a3b)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 91.44 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 12ca6af3-b5ac-4e7e-87f3-cce55b765955) (property "Reference" "TPU6" (at 30.48 88.9 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU6" (at 30.48 102.52 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU6" (at 30.48 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU6" (at 30.48 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 82e865aa-c805-4eb1-84be-c22f172849e8))(pin "2" (uuid c842fafa-0321-4860-8013-e28cd1edff19)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU6") (unit 1))))) (wire (pts (xy 25.4 91.44) (xy 20.32 91.44)) (stroke (width 0) (type default)) (uuid 0bc48b6d-f793-4af4-ac85-7fa0d4e001f0)) (label "U06" (at 20.32 91.44 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 771a6021-3a40-4165-88b2-d4a748f257c4)) (wire (pts (xy 25.4 93.98) (xy 20.32 93.98)) (stroke (width 0) (type default)) (uuid 57a0db9a-6b97-402c-87a8-a6a6087a51b3)) (label "U06" (at 20.32 93.98 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid e5adac74-c40c-4153-bc78-0ef669e8e846)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 104.14 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid f61a576a-7dba-4b77-8bb8-ee92d20eae73) (property "Reference" "TPU7" (at 30.48 101.6 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU7" (at 30.48 115.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU7" (at 30.48 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU7" (at 30.48 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 50559fdd-d717-4eef-bdab-694a9176d888))(pin "2" (uuid fbac7737-0058-4da2-ae1b-6536bf3f9ff9)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU7") (unit 1))))) (wire (pts (xy 25.4 104.14) (xy 20.32 104.14)) (stroke (width 0) (type default)) (uuid 8389231f-169c-47bd-99be-a28ec2bd0325)) (label "U07" (at 20.32 104.14 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid bb4c46e1-74d4-416b-a24b-790f872168e2)) (wire (pts (xy 25.4 106.68) (xy 20.32 106.68)) (stroke (width 0) (type default)) (uuid f267b6d5-c1b1-4dec-8d04-cc226a0eeab7)) (label "U07" (at 20.32 106.68 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 23e817f2-1da4-4447-ad2b-ff14b24a253f)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 116.84 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid bae10023-5c72-441d-984c-d6fb6f25c996) (property "Reference" "TPU8" (at 30.48 114.3 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU8" (at 30.48 127.92 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU8" (at 30.48 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU8" (at 30.48 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 3c9d9868-adb8-4bb6-9531-19c25d1d4e91))(pin "2" (uuid 70671bc7-0b3a-48a7-99d5-31710c307d15)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU8") (unit 1))))) (wire (pts (xy 25.4 116.84) (xy 20.32 116.84)) (stroke (width 0) (type default)) (uuid 9d495aaf-f353-4ea9-a7e8-8eacc6c6e2d2)) (label "U08" (at 20.32 116.84 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2a4d67f3-3129-40bf-ab8a-4159f60f66a7)) (wire (pts (xy 25.4 119.38) (xy 20.32 119.38)) (stroke (width 0) (type default)) (uuid 351f6078-ac92-4efc-bcc7-a82a0d9a50dc)) (label "U08" (at 20.32 119.38 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 84f4884a-ae6e-495c-83c9-74abc94757d0)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 129.54 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 306f5de9-b060-4068-8b39-d4ae30ebb114) (property "Reference" "TPU9" (at 30.48 127 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU9" (at 30.48 140.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU9" (at 30.48 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU9" (at 30.48 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 8ea514cb-892c-4012-b945-50f8dc0b482c))(pin "2" (uuid f34a7caa-44ff-428c-91df-0a2478beea45)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU9") (unit 1))))) (wire (pts (xy 25.4 129.54) (xy 20.32 129.54)) (stroke (width 0) (type default)) (uuid 3af4c5bd-2e2b-4080-b2f4-fb72ccf3d73a)) (label "U09" (at 20.32 129.54 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid ef06d923-4fdd-421d-ada8-d02263002aa0)) (wire (pts (xy 25.4 132.08) (xy 20.32 132.08)) (stroke (width 0) (type default)) (uuid 8dbaea99-839a-4473-8149-3ba399158e68)) (label "U09" (at 20.32 132.08 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 4d88a074-4be6-4803-90e4-be10b38abb6d)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 142.24 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid c1fab5d7-d3b8-4259-88d7-d9ff4aebb88a) (property "Reference" "TPU10" (at 30.48 139.7 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU10" (at 30.48 153.32 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU10" (at 30.48 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU10" (at 30.48 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid ecaf60a2-1590-48d2-ad55-c3d2b4dd6e10))(pin "2" (uuid eb2410a0-df99-4bb1-bd19-67382dc9c832)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU10") (unit 1))))) (wire (pts (xy 25.4 142.24) (xy 20.32 142.24)) (stroke (width 0) (type default)) (uuid b3782d62-31e4-4d8b-9a88-e125e18cac58)) (label "U10" (at 20.32 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 94135a38-2e4e-4bee-9071-232bb20c0d85)) (wire (pts (xy 25.4 144.78) (xy 20.32 144.78)) (stroke (width 0) (type default)) (uuid 3e1701a8-ba37-474b-ba88-dfe8ed0acb9d)) (label "U10" (at 20.32 144.78 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 9a1c7470-4263-488a-8d11-8d19aa21878d)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 154.94 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 8b73dc9f-37bc-4996-9df9-c858bfca566a) (property "Reference" "TPU11" (at 30.48 152.4 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU11" (at 30.48 166.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU11" (at 30.48 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU11" (at 30.48 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid bc9abfa1-13f1-4604-ba30-a3d85413b8ef))(pin "2" (uuid e32765be-1b98-479a-9d8d-7412a1923143)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU11") (unit 1))))) (wire (pts (xy 25.4 154.94) (xy 20.32 154.94)) (stroke (width 0) (type default)) (uuid a142600b-d47f-4eb0-8475-f8fcdd891e69)) (label "U11" (at 20.32 154.94 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c248a1c3-96f9-4fe7-ad5f-e62e771c66e4)) (wire (pts (xy 25.4 157.48) (xy 20.32 157.48)) (stroke (width 0) (type default)) (uuid 0264e05b-4801-4331-9c93-268c3fdc440c)) (label "U11" (at 20.32 157.48 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8522c41f-ec7a-40e5-b4ad-f7d257dd026c)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 167.64 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 2967b000-a3a8-410e-9f79-ff31caea14ce) (property "Reference" "TPU12" (at 30.48 165.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU12" (at 30.48 178.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU12" (at 30.48 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU12" (at 30.48 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 0279e7aa-4bfb-4738-b062-a36cb7220a4a))(pin "2" (uuid 1964c8c1-97e1-4036-ba6c-f0104d0495fe)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU12") (unit 1))))) (wire (pts (xy 25.4 167.64) (xy 20.32 167.64)) (stroke (width 0) (type default)) (uuid d3bd3aa0-869d-4226-a80c-64439f2ad767)) (label "U12" (at 20.32 167.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 570dc594-f664-4702-81bb-2373c325acda)) (wire (pts (xy 25.4 170.18) (xy 20.32 170.18)) (stroke (width 0) (type default)) (uuid 58ac64f6-7b88-4c1c-8905-d41b043a3f74)) (label "U12" (at 20.32 170.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 041bc89f-821d-44e8-9b07-bcb793769a38)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 180.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 90611591-4466-49bf-9488-f522beea1e85) (property "Reference" "TPU13" (at 30.48 177.8 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU13" (at 30.48 191.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU13" (at 30.48 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU13" (at 30.48 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid ff7f5134-257b-423c-a88a-123d7d2f1f6d))(pin "2" (uuid 9fa28a33-90c7-4178-b52f-77799bd938f1)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU13") (unit 1))))) (wire (pts (xy 25.4 180.34) (xy 20.32 180.34)) (stroke (width 0) (type default)) (uuid 9b863053-74be-4a07-9d00-06d9840c3099)) (label "U13" (at 20.32 180.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 40e4a196-33c1-42e5-8072-eb27435576b6)) (wire (pts (xy 25.4 182.88) (xy 20.32 182.88)) (stroke (width 0) (type default)) (uuid 7d9745c1-883b-437c-b7a9-468cd3a5a511)) (label "U13" (at 20.32 182.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 9b7ccb8e-44da-4f6c-9f22-7a9b66003576)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 193.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 4e430a3d-ce30-4431-af97-f739dca51229) (property "Reference" "TPU14" (at 30.48 190.5 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU14" (at 30.48 204.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU14" (at 30.48 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU14" (at 30.48 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 87c7b89b-b618-496f-8f1a-fa8aa2b7a4ad))(pin "2" (uuid 7aadb7e3-35b1-45bc-a5f7-d9ffa751759b)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU14") (unit 1))))) (wire (pts (xy 25.4 193.04) (xy 20.32 193.04)) (stroke (width 0) (type default)) (uuid 3ee36b2e-99d0-4173-b65b-96ed57c6c39b)) (label "U14" (at 20.32 193.04 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8396c34c-496b-4cf3-bc7c-a3cec74ae7bd)) (wire (pts (xy 25.4 195.58) (xy 20.32 195.58)) (stroke (width 0) (type default)) (uuid 9a243324-3554-4e8e-bceb-cb66214feeec)) (label "U14" (at 20.32 195.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2a56f7a9-3f4a-47b9-a9f0-981a6615f09d)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid b8a2291c-27f8-4260-a579-f826a2c241c1) (property "Reference" "TPU15" (at 30.48 203.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU15" (at 30.48 216.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU15" (at 30.48 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 30.48 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU15" (at 30.48 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid d1bfc1a5-0149-449f-a18b-281f417bec27))(pin "2" (uuid c7405efb-89b8-4e7c-9182-b893ad628b71)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU15") (unit 1))))) (wire (pts (xy 25.4 205.74) (xy 20.32 205.74)) (stroke (width 0) (type default)) (uuid acb75716-86b1-4974-ad53-15a8224ce5b6)) (label "GPIO2_P4" (at 20.32 205.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8252b449-03fe-4ce1-90bb-63bcd9812797)) (wire (pts (xy 25.4 208.28) (xy 20.32 208.28)) (stroke (width 0) (type default)) (uuid ba520e4b-5b22-4344-8a04-dbd5324bb081)) (label "GPIO2_P4" (at 20.32 208.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 719d6f65-a6b7-4ead-991b-c477ec2204c5)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 27.94 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid f2a884aa-937b-45bf-96dd-b030e74be1ad) (property "Reference" "TPU16" (at 68.58 25.4 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU16" (at 68.58 39.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU16" (at 68.58 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU16" (at 68.58 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 00058068-38e7-42ff-98ad-69161e9c0744))(pin "2" (uuid 451644a4-d34b-4249-8f9b-5bb31ac0036c)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU16") (unit 1))))) (wire (pts (xy 63.5 27.94) (xy 58.42 27.94)) (stroke (width 0) (type default)) (uuid a89e2ae7-6c7d-4bc3-9390-6d928fe6ac47)) (label "U16" (at 58.42 27.94 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 7d5b98be-d116-4be6-970a-a70bd63facda)) (wire (pts (xy 63.5 30.48) (xy 58.42 30.48)) (stroke (width 0) (type default)) (uuid 9281ed43-6ab0-4435-a853-9a7511af44c8)) (label "U16" (at 58.42 30.48 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 59213c97-054c-4953-9f0e-35e0c8b514a7)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 40.64 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 243de26d-4c05-4369-bc48-fc13e1ba2a15) (property "Reference" "TPU17" (at 68.58 38.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU17" (at 68.58 51.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU17" (at 68.58 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU17" (at 68.58 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 3e8798b1-2213-4dee-8ad0-48c309870ec8))(pin "2" (uuid e8064d1e-0c65-431a-8295-ef58b6c0d516)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU17") (unit 1))))) (wire (pts (xy 63.5 40.64) (xy 58.42 40.64)) (stroke (width 0) (type default)) (uuid 8b809857-c204-4735-b279-9a5bc73c49fb)) (label "GPIO4_P6" (at 58.42 40.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a4eea93b-fdd5-4287-a7e7-c8e293df840f)) (wire (pts (xy 63.5 43.18) (xy 58.42 43.18)) (stroke (width 0) (type default)) (uuid 603fd0bd-923e-4813-84d4-233725bcea9a)) (label "GPIO4_P6" (at 58.42 43.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a0b96cda-b110-4101-88e0-d963cc6fe1c9)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 53.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid a9a82e43-2684-4e81-8fc4-1d119d8bf5f0) (property "Reference" "TPU18" (at 68.58 50.8 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU18" (at 68.58 64.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU18" (at 68.58 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU18" (at 68.58 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 89aa6bf9-02f2-4756-ab89-182d5eac52f0))(pin "2" (uuid 8f4df79d-718e-4d9f-b572-9cf2b0b12725)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU18") (unit 1))))) (wire (pts (xy 63.5 53.34) (xy 58.42 53.34)) (stroke (width 0) (type default)) (uuid 22dd901c-0f5b-4c92-b88c-212051fe93ec)) (label "U18" (at 58.42 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 5362f3fe-4c0b-4d68-9564-dbc047bf777b)) (wire (pts (xy 63.5 55.88) (xy 58.42 55.88)) (stroke (width 0) (type default)) (uuid a36c073f-403e-47ae-b5c1-ad6e05791541)) (label "U18" (at 58.42 55.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 85b583e0-6e8c-49ee-91d3-e41df933cbf7)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 66.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid c4feee8f-7c7a-4a7b-b063-fd707230c8b7) (property "Reference" "TPU19" (at 68.58 63.5 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU19" (at 68.58 77.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU19" (at 68.58 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU19" (at 68.58 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 23e6b41f-88a2-46ff-be1c-bdf2d70b238c))(pin "2" (uuid 58a1ada9-3a54-4175-a850-f2999efe389f)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU19") (unit 1))))) (wire (pts (xy 63.5 66.04) (xy 58.42 66.04)) (stroke (width 0) (type default)) (uuid 3a726149-ac70-40ef-a10a-2e3f8c66d734)) (label "GPIO6_P8" (at 58.42 66.04 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid f24088da-4f22-489d-a032-a7b739b16548)) (wire (pts (xy 63.5 68.58) (xy 58.42 68.58)) (stroke (width 0) (type default)) (uuid 611e28d5-75da-4277-a64b-4c8a4a7f1cde)) (label "GPIO6_P8" (at 58.42 68.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 10e4fb0f-6422-470c-9dee-b7a936120823)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 78.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid c95a4650-0b0b-4626-babd-9d7f927bc678) (property "Reference" "TPU20" (at 68.58 76.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU20" (at 68.58 89.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU20" (at 68.58 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU20" (at 68.58 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 89b6e74e-0c8c-4a5e-bb18-cc5afd6adcb9))(pin "2" (uuid 460a300b-6c2c-48ee-bf49-0fe8c859445d)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU20") (unit 1))))) (wire (pts (xy 63.5 78.74) (xy 58.42 78.74)) (stroke (width 0) (type default)) (uuid ed6739be-929b-45f2-a1a2-76c6df21d9a2)) (label "U20" (at 58.42 78.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2f78b143-12fb-4a2a-a980-40cc440ca4f3)) (wire (pts (xy 63.5 81.28) (xy 58.42 81.28)) (stroke (width 0) (type default)) (uuid 0f51ee97-ad10-4253-8498-32773efe3584)) (label "U20" (at 58.42 81.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid b236cd3a-b5a9-428b-946a-0413a0c38e37)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 91.44 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 25a0569b-9218-41e8-978b-53b0e0045476) (property "Reference" "TPU21" (at 68.58 88.9 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU21" (at 68.58 102.52 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU21" (at 68.58 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU21" (at 68.58 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid de7149ef-0daa-4198-9bf9-91eab672b8a9))(pin "2" (uuid be0d0506-2fb0-4380-a746-adf349c9a9f7)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU21") (unit 1))))) (wire (pts (xy 63.5 91.44) (xy 58.42 91.44)) (stroke (width 0) (type default)) (uuid e484ad86-18a0-40ed-8a01-1fdc787d0a82)) (label "U21" (at 58.42 91.44 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 08bb9cb2-52ad-4f29-ba0a-c1b5eb8e9382)) (wire (pts (xy 63.5 93.98) (xy 58.42 93.98)) (stroke (width 0) (type default)) (uuid f734488e-53d4-4aab-b930-75a60582f283)) (label "U21" (at 58.42 93.98 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 26247ab2-dab4-4dd2-94c1-eb78a08118f0)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 104.14 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 2a2dac4a-545c-4880-b237-204b8da3b2f9) (property "Reference" "TPU22" (at 68.58 101.6 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU22" (at 68.58 115.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU22" (at 68.58 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU22" (at 68.58 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 14d282d4-9764-4f97-867e-a8487dc962bd))(pin "2" (uuid b3766443-a9aa-42d9-a508-9f98a5165257)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU22") (unit 1))))) (wire (pts (xy 63.5 104.14) (xy 58.42 104.14)) (stroke (width 0) (type default)) (uuid 4f46858c-3f84-4f1d-bebb-96ac275a0365)) (label "U22" (at 58.42 104.14 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 222cef0d-302a-46d1-b7a4-449dd4093265)) (wire (pts (xy 63.5 106.68) (xy 58.42 106.68)) (stroke (width 0) (type default)) (uuid b663a5a1-bee5-4c88-b222-553d65ba2a0f)) (label "U22" (at 58.42 106.68 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 7c028e9d-b058-4c06-979e-08e924e62c44)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 116.84 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid c20ca998-9c97-46b8-9735-72b4088e4881) (property "Reference" "TPU23" (at 68.58 114.3 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU23" (at 68.58 127.92 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU23" (at 68.58 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU23" (at 68.58 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid a7616023-37c1-4512-a536-66518a20992d))(pin "2" (uuid dd6c4f09-ce24-4143-9368-781695f500a3)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU23") (unit 1))))) (wire (pts (xy 63.5 116.84) (xy 58.42 116.84)) (stroke (width 0) (type default)) (uuid 2de1a086-03db-4f62-aa25-a107ce3a54fe)) (label "U23" (at 58.42 116.84 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 15b961be-deae-4687-a4ff-cbccdd142f08)) (wire (pts (xy 63.5 119.38) (xy 58.42 119.38)) (stroke (width 0) (type default)) (uuid e8b56b71-f2af-4f6e-ab60-6dd79318b6b8)) (label "U23" (at 58.42 119.38 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 7a375c8f-3415-4634-9d95-a4d655c615f9)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 129.54 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 3b5478fc-7975-4605-9538-72d0c95f9813) (property "Reference" "TPU24" (at 68.58 127 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU24" (at 68.58 140.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU24" (at 68.58 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU24" (at 68.58 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 542aa51b-6138-426a-9b46-954637e934bb))(pin "2" (uuid 4b546485-16b4-478b-83ac-90bde974c0f4)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU24") (unit 1))))) (wire (pts (xy 63.5 129.54) (xy 58.42 129.54)) (stroke (width 0) (type default)) (uuid 0a767a53-7da4-46b8-9ded-36ab50afc3e6)) (label "U24" (at 58.42 129.54 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1af08df3-0d52-4943-9dc3-aa62fecb4aa8)) (wire (pts (xy 63.5 132.08) (xy 58.42 132.08)) (stroke (width 0) (type default)) (uuid 813fde62-d303-4207-9047-604251c84feb)) (label "U24" (at 58.42 132.08 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 25b78e8f-351c-44f0-94d3-043397128e57)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 142.24 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 2f3a69c8-ccbd-49ed-b70a-21c71acb32ea) (property "Reference" "TPU25" (at 68.58 139.7 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU25" (at 68.58 153.32 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU25" (at 68.58 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU25" (at 68.58 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid ac0767a1-cd54-4f01-96f4-445cfb6df60f))(pin "2" (uuid d2d900b3-edbe-4dcd-acb0-816a40de0aa3)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU25") (unit 1))))) (wire (pts (xy 63.5 142.24) (xy 58.42 142.24)) (stroke (width 0) (type default)) (uuid c70234f7-a949-4f3d-b683-e996405bab2b)) (label "U25" (at 58.42 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a95e5499-ea6a-4e3e-8028-d5dcf0cbb4e6)) (wire (pts (xy 63.5 144.78) (xy 58.42 144.78)) (stroke (width 0) (type default)) (uuid b6cc8798-fd52-4e09-9056-afdffad969e6)) (label "U25" (at 58.42 144.78 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 26d0105d-2522-4d14-8c34-f9ab5d2c1167)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 154.94 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid c2464406-484e-4955-9a03-7e0841a85fc3) (property "Reference" "TPU26" (at 68.58 152.4 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU26" (at 68.58 166.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU26" (at 68.58 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU26" (at 68.58 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid e1f29e14-d8fe-4054-97b6-c91e01b804b3))(pin "2" (uuid dbd9d9b7-d104-4dd2-8b9b-dfdb4a2ee747)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU26") (unit 1))))) (wire (pts (xy 63.5 154.94) (xy 58.42 154.94)) (stroke (width 0) (type default)) (uuid 7919c526-0349-49b2-afa3-89011f2cde01)) (label "U26" (at 58.42 154.94 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid e99e5d28-60dc-4c5c-9481-4c753a9fdc60)) (wire (pts (xy 63.5 157.48) (xy 58.42 157.48)) (stroke (width 0) (type default)) (uuid c741eead-1514-4d18-ac0a-80cb6acabe5b)) (label "U26" (at 58.42 157.48 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid b9c34b3e-0662-4db8-ad69-73f652a45cb7)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 167.64 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 21588aa1-9d05-4b7a-8d77-bd9bb9713c5c) (property "Reference" "TPU27" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU27" (at 68.58 178.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU27" (at 68.58 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU27" (at 68.58 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid e83906d5-c316-4f9e-bbea-58dbfd51b9d2))(pin "2" (uuid 5d771d4c-aa0b-46c0-8613-c951aa8ebc0d)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU27") (unit 1))))) (wire (pts (xy 63.5 167.64) (xy 58.42 167.64)) (stroke (width 0) (type default)) (uuid 5d87f2b3-7920-4949-9de1-84e430b82ad0)) (label "U27" (at 58.42 167.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 29f1cfe1-4aaa-4da9-a945-cd08b3e57741)) (wire (pts (xy 63.5 170.18) (xy 58.42 170.18)) (stroke (width 0) (type default)) (uuid e30e7d8b-85cd-4f9c-81bc-624b8502cf02)) (label "U27" (at 58.42 170.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2bd4ff26-2b98-4cde-ad7e-21b4705f5a45)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 180.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 9b3f0fd6-5e02-43e3-a30c-34172ef5b0e2) (property "Reference" "TPU28" (at 68.58 177.8 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU28" (at 68.58 191.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU28" (at 68.58 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU28" (at 68.58 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 3c7f16c6-78a0-4682-a509-9a03499fe75c))(pin "2" (uuid 60383db0-f229-4fa0-87fb-1bc1716c0844)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU28") (unit 1))))) (wire (pts (xy 63.5 180.34) (xy 58.42 180.34)) (stroke (width 0) (type default)) (uuid 3f3b68f9-2e7a-4cc6-b44d-d37a5a3c06b3)) (label "U28" (at 58.42 180.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2d43219d-bc26-4906-9710-837105d19971)) (wire (pts (xy 63.5 182.88) (xy 58.42 182.88)) (stroke (width 0) (type default)) (uuid 7c0eac6e-4727-491f-92ea-fe385547ae5e)) (label "U28" (at 58.42 182.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 872ede03-f9ed-4d54-a0ea-996e6ea3d820)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 193.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 1bc6154c-99c9-413f-9af7-6f9b28db1af1) (property "Reference" "TPU29" (at 68.58 190.5 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU29" (at 68.58 204.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU29" (at 68.58 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU29" (at 68.58 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 2a9ae0d1-9455-4b7b-9751-10489678c590))(pin "2" (uuid 86ed150a-24bd-4e5b-a823-3267748d87d7)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU29") (unit 1))))) (wire (pts (xy 63.5 193.04) (xy 58.42 193.04)) (stroke (width 0) (type default)) (uuid 6be1fb39-1448-42a7-9446-3b114a47b0cb)) (label "U29" (at 58.42 193.04 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 5f4ebcfe-6f5d-497b-9880-8c24beb2d178)) (wire (pts (xy 63.5 195.58) (xy 58.42 195.58)) (stroke (width 0) (type default)) (uuid 295e509d-6e0e-4dfc-b19c-e4f8d779a0d2)) (label "U29" (at 58.42 195.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1052de86-f31a-4804-a02f-1c87de65f80a)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 68.58 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid cd6a90cc-5ee1-402b-bac6-c5290fe5ce53) (property "Reference" "TPU30" (at 68.58 203.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPU30" (at 68.58 216.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPU30" (at 68.58 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 68.58 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPU30" (at 68.58 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 5a04237b-6948-4de8-a701-5d12aaa44918))(pin "2" (uuid d74c476b-634a-4252-adf9-2e724c7d6332)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPU30") (unit 1))))) (wire (pts (xy 63.5 205.74) (xy 58.42 205.74)) (stroke (width 0) (type default)) (uuid 0157bd4e-3e91-48a3-b76f-e44b2bf74692)) (label "U30" (at 58.42 205.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 3117ed21-3356-418f-a19a-b3f61a2553ae)) (wire (pts (xy 63.5 208.28) (xy 58.42 208.28)) (stroke (width 0) (type default)) (uuid f36f40d4-ba88-4842-a113-691b01920e82)) (label "U30" (at 58.42 208.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 276823db-4203-422b-b766-999394fc2e20)) (text "02 / LOWER STRIPS (G-L)" (at 110 20 0) (exclude_from_sim no) (effects (font (size 1.8 1.8)) (justify left)) (uuid e2d95ac4-07b6-4fe8-94ad-d039f3462d26)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 27.94 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 6dda841c-34a7-4d65-8435-2e87ac023221) (property "Reference" "TPD1" (at 119.38 25.4 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD1" (at 119.38 39.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD1" (at 119.38 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD1" (at 119.38 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid ddc981a0-eb4b-46b2-999a-d72ea34a6a98))(pin "2" (uuid 40967674-8d7b-4823-8e09-239ce5454b57)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD1") (unit 1))))) (wire (pts (xy 114.3 27.94) (xy 109.22 27.94)) (stroke (width 0) (type default)) (uuid 47432d27-c3c0-4a9f-bd76-72b744087677)) (label "D01" (at 109.22 27.94 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 92fc5c15-a0ad-4366-a1b0-60f060777cee)) (wire (pts (xy 114.3 30.48) (xy 109.22 30.48)) (stroke (width 0) (type default)) (uuid 46d90594-6dc2-4a48-a645-01da9d7f59c3)) (label "D01" (at 109.22 30.48 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid ea68b50a-a3ae-4098-b965-607d2d8d7180)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 40.64 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid c39ca112-7377-4398-b572-5038584327e5) (property "Reference" "TPD2" (at 119.38 38.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD2" (at 119.38 51.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD2" (at 119.38 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD2" (at 119.38 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid b433aa07-3ed5-450c-9b11-5111508528f3))(pin "2" (uuid b4e979b3-d6ab-49e5-95e4-cccf1ade50e2)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD2") (unit 1))))) (wire (pts (xy 114.3 40.64) (xy 109.22 40.64)) (stroke (width 0) (type default)) (uuid a0f7be59-2ed1-427c-873e-23a0ff7b3294)) (label "D02" (at 109.22 40.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 39885cc3-b9cb-4e75-b69a-e3c5b2237534)) (wire (pts (xy 114.3 43.18) (xy 109.22 43.18)) (stroke (width 0) (type default)) (uuid 78d69ca1-0176-439c-8b3b-857fe3f60aff)) (label "D02" (at 109.22 43.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 396972e3-6588-4065-96c3-d4b61571c7a6)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 53.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 2426ff6b-aa15-4fed-b84c-7625b81c7a2a) (property "Reference" "TPD3" (at 119.38 50.8 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD3" (at 119.38 64.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD3" (at 119.38 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD3" (at 119.38 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 6f70979a-a0af-46e1-83d7-d9e43ab9e49c))(pin "2" (uuid 8ed1498e-f64c-44b7-8e97-b4c9afc95f79)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD3") (unit 1))))) (wire (pts (xy 114.3 53.34) (xy 109.22 53.34)) (stroke (width 0) (type default)) (uuid b08d93f8-9b80-4eef-83b8-21f9df2a9002)) (label "D03" (at 109.22 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 9f4c24e5-568f-4f6a-958b-56217a94d8bc)) (wire (pts (xy 114.3 55.88) (xy 109.22 55.88)) (stroke (width 0) (type default)) (uuid ece5add6-7894-4716-aedb-ec18a5f55426)) (label "D03" (at 109.22 55.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid ba6133b3-c131-4487-92b9-7f9391a5d60e)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 66.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 00210a4f-d817-4918-840c-d5c26acb75fa) (property "Reference" "TPD4" (at 119.38 63.5 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD4" (at 119.38 77.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD4" (at 119.38 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD4" (at 119.38 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid a6935151-3f1a-44dd-acb8-d3f63587558c))(pin "2" (uuid 34dc2f93-0ad5-4137-bed4-9f49efb3b8e2)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD4") (unit 1))))) (wire (pts (xy 114.3 66.04) (xy 109.22 66.04)) (stroke (width 0) (type default)) (uuid bc76aeda-95fa-4a45-9096-3d5ee0f47703)) (label "D04" (at 109.22 66.04 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid fd03c607-f751-4c61-a527-3fc12378a1d8)) (wire (pts (xy 114.3 68.58) (xy 109.22 68.58)) (stroke (width 0) (type default)) (uuid 2e395187-7a8a-4a36-af6b-8a45b005ec88)) (label "D04" (at 109.22 68.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2c0416ea-a4d4-44f8-a7f4-0bc2f5f145e4)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 78.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 85cc6ae0-4cb4-4e92-90ae-b3a8787b8bee) (property "Reference" "TPD5" (at 119.38 76.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD5" (at 119.38 89.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD5" (at 119.38 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD5" (at 119.38 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 81d30d12-dfca-4d26-ab99-fa9a51377bdb))(pin "2" (uuid 7cc6f923-4a67-4a1e-8949-e646ca5bd6d8)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD5") (unit 1))))) (wire (pts (xy 114.3 78.74) (xy 109.22 78.74)) (stroke (width 0) (type default)) (uuid 515a7566-d75f-45a3-ab5a-1c06420d05d6)) (label "D05" (at 109.22 78.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 46656d2f-fd74-4cdf-9e15-fc7859812020)) (wire (pts (xy 114.3 81.28) (xy 109.22 81.28)) (stroke (width 0) (type default)) (uuid c86513ad-fd57-4670-8c76-2889f31c31d3)) (label "D05" (at 109.22 81.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 484c73f0-33ac-4c11-a032-3abada5326c2)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 91.44 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid fcf8da20-4d0d-408d-a411-838915748d34) (property "Reference" "TPD6" (at 119.38 88.9 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD6" (at 119.38 102.52 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD6" (at 119.38 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD6" (at 119.38 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 19a3c9bd-7fd4-4658-846f-5b6092e45796))(pin "2" (uuid f2cfc907-ae1f-46c8-b81c-c73030201aed)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD6") (unit 1))))) (wire (pts (xy 114.3 91.44) (xy 109.22 91.44)) (stroke (width 0) (type default)) (uuid b32a41d1-3f5e-40e9-a3b3-50ecd6ff7860)) (label "D06" (at 109.22 91.44 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid f9460c2e-304c-4abd-9e59-a5c92a135f32)) (wire (pts (xy 114.3 93.98) (xy 109.22 93.98)) (stroke (width 0) (type default)) (uuid 0e9fa6ba-a19d-49c6-b04f-ee3c94c2c8e5)) (label "D06" (at 109.22 93.98 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2aaa4dc4-d9ae-4821-8388-0f7dee7ba8e4)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 104.14 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 56529ee9-da84-4973-8598-3467526c98f9) (property "Reference" "TPD7" (at 119.38 101.6 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD7" (at 119.38 115.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD7" (at 119.38 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD7" (at 119.38 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid a39ba536-8b6d-44d6-b2a5-5a635f8e4123))(pin "2" (uuid a6346b86-9d95-48f2-af18-8b59b8e554fa)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD7") (unit 1))))) (wire (pts (xy 114.3 104.14) (xy 109.22 104.14)) (stroke (width 0) (type default)) (uuid cc559470-5658-4281-a15e-2672a9694142)) (label "D07" (at 109.22 104.14 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 092f8c3e-2a2f-491d-925a-01440dc82532)) (wire (pts (xy 114.3 106.68) (xy 109.22 106.68)) (stroke (width 0) (type default)) (uuid 9db9e1c1-3249-4d03-b147-26a3a81db4aa)) (label "D07" (at 109.22 106.68 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 18d00c4c-b681-4a55-b12b-f3b9937a9e1f)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 116.84 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 5eab9799-cee9-4478-b3ad-72949c88e35c) (property "Reference" "TPD8" (at 119.38 114.3 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD8" (at 119.38 127.92 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD8" (at 119.38 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD8" (at 119.38 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 8d287527-362f-4416-b7bc-8be78ad08240))(pin "2" (uuid 376891d6-a054-4120-861a-e13916cef7a3)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD8") (unit 1))))) (wire (pts (xy 114.3 116.84) (xy 109.22 116.84)) (stroke (width 0) (type default)) (uuid 117a891f-fe8e-48d6-b24d-2a3772e1dccc)) (label "D08" (at 109.22 116.84 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2e0fa2c6-d974-422a-b56c-cd7907d7c0da)) (wire (pts (xy 114.3 119.38) (xy 109.22 119.38)) (stroke (width 0) (type default)) (uuid c9d49f33-59e1-4160-be25-921f91049e34)) (label "D08" (at 109.22 119.38 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 03868b22-f134-4e74-8396-69478e225764)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 129.54 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 42b0a4ce-a9fd-477e-a415-12b47ab1c25f) (property "Reference" "TPD9" (at 119.38 127 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD9" (at 119.38 140.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD9" (at 119.38 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD9" (at 119.38 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 4ce62c3e-8438-46a7-97db-031e3141019e))(pin "2" (uuid 9d6a30c6-8f04-4eff-baf4-b358c8411668)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD9") (unit 1))))) (wire (pts (xy 114.3 129.54) (xy 109.22 129.54)) (stroke (width 0) (type default)) (uuid 0d12462a-a890-4cd8-94c6-b7189af672e4)) (label "D09" (at 109.22 129.54 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 85079190-4977-43cb-8842-81f7f852935d)) (wire (pts (xy 114.3 132.08) (xy 109.22 132.08)) (stroke (width 0) (type default)) (uuid da7867b3-379f-4f19-a3fa-459090db3506)) (label "D09" (at 109.22 132.08 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid bf7a1311-a79e-45fe-acd1-7d6274eeb069)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 142.24 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid fbacde82-9de6-4aff-9619-84e81402aa77) (property "Reference" "TPD10" (at 119.38 139.7 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD10" (at 119.38 153.32 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD10" (at 119.38 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD10" (at 119.38 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 79465f70-a00e-4a2d-a99b-6c08fdfb7204))(pin "2" (uuid 7df5f9a5-aaac-45c4-80f8-e7a2a1c50be0)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD10") (unit 1))))) (wire (pts (xy 114.3 142.24) (xy 109.22 142.24)) (stroke (width 0) (type default)) (uuid 1a8d265b-7220-40aa-a11a-1c37e864d07c)) (label "D10" (at 109.22 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid afe51f7c-1b17-4520-8684-61f0dce3cbd5)) (wire (pts (xy 114.3 144.78) (xy 109.22 144.78)) (stroke (width 0) (type default)) (uuid b3063c17-51c1-4de7-9040-b7e7d0ece46a)) (label "D10" (at 109.22 144.78 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8049ee29-1527-48ab-b637-3ab3c1e51f2d)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 154.94 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 117e9ab7-34fc-4293-891c-083d5dd8ce14) (property "Reference" "TPD11" (at 119.38 152.4 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD11" (at 119.38 166.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD11" (at 119.38 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD11" (at 119.38 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid b0230107-ef69-4b22-82a5-9f8c35b6fc87))(pin "2" (uuid 76ea607f-3482-4963-933c-d4775fa4750f)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD11") (unit 1))))) (wire (pts (xy 114.3 154.94) (xy 109.22 154.94)) (stroke (width 0) (type default)) (uuid e8e308c3-72c3-4c8c-a195-e93416ebd886)) (label "D11" (at 109.22 154.94 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 85f90ef3-69c8-4920-89b2-86ab5a23731c)) (wire (pts (xy 114.3 157.48) (xy 109.22 157.48)) (stroke (width 0) (type default)) (uuid d0144fe1-5c4e-4a3a-8b2f-f7e5ca63b73d)) (label "D11" (at 109.22 157.48 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a04390f5-3330-4776-8092-7e530a507a27)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 167.64 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 615566d7-f6c7-4b93-8d53-c9b84325e6d4) (property "Reference" "TPD12" (at 119.38 165.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD12" (at 119.38 178.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD12" (at 119.38 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD12" (at 119.38 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid d282aba2-a006-4bf2-83ff-0e325a9299fc))(pin "2" (uuid 08b2f315-8230-4d1c-8883-208407a5358f)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD12") (unit 1))))) (wire (pts (xy 114.3 167.64) (xy 109.22 167.64)) (stroke (width 0) (type default)) (uuid f6488acc-d42c-4c0e-b17f-f9fe32879da7)) (label "D12" (at 109.22 167.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 94c70145-6188-403a-a501-272739260429)) (wire (pts (xy 114.3 170.18) (xy 109.22 170.18)) (stroke (width 0) (type default)) (uuid e971a326-8c82-43ea-82fc-84f8c34d7447)) (label "D12" (at 109.22 170.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 728c1d03-f6ed-42ad-b416-e6ebee1e4b19)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 180.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 71f64268-ccd5-464a-9637-7b323b7fa39c) (property "Reference" "TPD13" (at 119.38 177.8 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD13" (at 119.38 191.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD13" (at 119.38 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD13" (at 119.38 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid f8170461-80f3-41cf-bc4e-608af73a451d))(pin "2" (uuid 83ef0282-38ee-418b-b223-fdef5791c074)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD13") (unit 1))))) (wire (pts (xy 114.3 180.34) (xy 109.22 180.34)) (stroke (width 0) (type default)) (uuid fe8ef6c2-85dd-4a8a-a632-a3bf4d35bf2d)) (label "D13" (at 109.22 180.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid f4f3f053-8dc1-4b8d-9be2-8110d45d18ca)) (wire (pts (xy 114.3 182.88) (xy 109.22 182.88)) (stroke (width 0) (type default)) (uuid 7bd63bdf-3f1a-4034-b17f-08fcca9df032)) (label "D13" (at 109.22 182.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8bf9f391-8c01-48e1-abd8-36568715bfb9)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 193.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 25ba4392-9a45-41be-956e-7b6dc47e8046) (property "Reference" "TPD14" (at 119.38 190.5 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD14" (at 119.38 204.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD14" (at 119.38 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD14" (at 119.38 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 5c449687-8bae-41a4-890f-c4250ca938ef))(pin "2" (uuid b27cae8b-828c-4869-8f19-1c3aafafdb98)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD14") (unit 1))))) (wire (pts (xy 114.3 193.04) (xy 109.22 193.04)) (stroke (width 0) (type default)) (uuid cf8a2ed7-0b81-4304-a61c-57e141266e86)) (label "GPIO1_P3" (at 109.22 193.04 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 6cd168c6-f9c6-4ba7-b61c-e8f6f7a01148)) (wire (pts (xy 114.3 195.58) (xy 109.22 195.58)) (stroke (width 0) (type default)) (uuid 8e1ff9f9-74c9-49bd-9e8e-205ac5f94ea8)) (label "GPIO1_P3" (at 109.22 195.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 7c806a40-06e0-414c-a9f3-d7d53d1d3413)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 119.38 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 7735e526-7b22-46d8-928f-ddf93f04bf26) (property "Reference" "TPD15" (at 119.38 203.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD15" (at 119.38 216.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD15" (at 119.38 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 119.38 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD15" (at 119.38 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 4ff99b65-4797-4a69-ad7c-e4b7ef8ef10c))(pin "2" (uuid 463bf1cb-0033-4318-96fa-49c892d55dc9)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD15") (unit 1))))) (wire (pts (xy 114.3 205.74) (xy 109.22 205.74)) (stroke (width 0) (type default)) (uuid 79d0c237-d8bc-43f8-963e-60c4a855ba50)) (label "D15" (at 109.22 205.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 25ffab53-bd1b-4966-a69d-7edbd618769f)) (wire (pts (xy 114.3 208.28) (xy 109.22 208.28)) (stroke (width 0) (type default)) (uuid 5316ca35-77a8-4f42-bc91-19dd13dc2c93)) (label "D15" (at 109.22 208.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a9e3db87-8d4f-4235-bf92-d8bfabe679a3)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 27.94 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid d1156454-8189-4f3e-bf7e-d2a95c9003f0) (property "Reference" "TPD16" (at 157.48 25.4 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD16" (at 157.48 39.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD16" (at 157.48 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD16" (at 157.48 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid ece0aad1-3f49-4d14-aa69-6fbe699c3823))(pin "2" (uuid 359dff38-26c2-4bc4-b22d-bed41a66df19)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD16") (unit 1))))) (wire (pts (xy 152.4 27.94) (xy 147.32 27.94)) (stroke (width 0) (type default)) (uuid da558f10-0bd8-4584-be89-9c6b12710262)) (label "GPIO3_P5" (at 147.32 27.94 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1c83ff31-34d9-48df-942b-b81620bf75ef)) (wire (pts (xy 152.4 30.48) (xy 147.32 30.48)) (stroke (width 0) (type default)) (uuid 965b1498-4483-4542-a146-609b96cb32ea)) (label "GPIO3_P5" (at 147.32 30.48 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid b59d1433-7209-4d46-a85d-b8138351ee71)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 40.64 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 59514b57-6b4b-413a-9504-f223d6713fa0) (property "Reference" "TPD17" (at 157.48 38.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD17" (at 157.48 51.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD17" (at 157.48 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD17" (at 157.48 40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 3d6193c0-b474-40ff-b7c7-ebf8272d1d77))(pin "2" (uuid 924edbf1-5f83-4959-bea0-e3fc1e1ab88a)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD17") (unit 1))))) (wire (pts (xy 152.4 40.64) (xy 147.32 40.64)) (stroke (width 0) (type default)) (uuid 4ad8dd19-5d29-4222-be08-032e71b50c21)) (label "D17" (at 147.32 40.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid f99539b6-ebfe-47dd-8dbc-9cf648122bbd)) (wire (pts (xy 152.4 43.18) (xy 147.32 43.18)) (stroke (width 0) (type default)) (uuid 15d806c9-7f6e-44ed-9b87-92875c4766f4)) (label "D17" (at 147.32 43.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid ba0f18f9-0b87-4981-9322-600456f483b9)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 53.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid a61cecca-7e20-4e44-a913-b476fa1bc8ab) (property "Reference" "TPD18" (at 157.48 50.8 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD18" (at 157.48 64.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD18" (at 157.48 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD18" (at 157.48 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid e1afb065-7009-4958-8263-8b5e5815ca39))(pin "2" (uuid 74b0904b-8baa-4045-bb43-d4f523ac6799)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD18") (unit 1))))) (wire (pts (xy 152.4 53.34) (xy 147.32 53.34)) (stroke (width 0) (type default)) (uuid aee9ea88-29d6-4793-a11b-0e0938448be9)) (label "GPIO5_P7" (at 147.32 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 15b061ad-03a0-4899-89e9-aa8c88107d13)) (wire (pts (xy 152.4 55.88) (xy 147.32 55.88)) (stroke (width 0) (type default)) (uuid 0f3ae857-4cd5-41b7-96d7-ad3c32760677)) (label "GPIO5_P7" (at 147.32 55.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid ebffaa6b-69b4-45bc-8032-cc0f7799ae23)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 66.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 7ee168e5-b9f0-4272-bfcd-dede98da6463) (property "Reference" "TPD19" (at 157.48 63.5 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD19" (at 157.48 77.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD19" (at 157.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD19" (at 157.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid d3412289-9f89-49b0-9087-e3b516ef779d))(pin "2" (uuid 70c25e39-29e9-42c0-b937-d17eb3dfefdd)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD19") (unit 1))))) (wire (pts (xy 152.4 66.04) (xy 147.32 66.04)) (stroke (width 0) (type default)) (uuid 5b59bf35-7a8a-49ed-902d-f8c0e0f9e1cd)) (label "D19" (at 147.32 66.04 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid aba18896-6af8-4d43-bf74-442b437e1c70)) (wire (pts (xy 152.4 68.58) (xy 147.32 68.58)) (stroke (width 0) (type default)) (uuid 981d07e1-b00c-426b-b42a-fcb515088a80)) (label "D19" (at 147.32 68.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 657c3402-b45e-4656-8af2-5e48fe7baab0)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 78.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid c549a745-c4cf-418a-98d7-b4455a1cf5a7) (property "Reference" "TPD20" (at 157.48 76.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD20" (at 157.48 89.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD20" (at 157.48 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD20" (at 157.48 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 2cd5c272-96a0-4acc-b28d-61e620b45d9b))(pin "2" (uuid bdf6c0a7-feb4-4424-aaa6-e929dfbbd6d2)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD20") (unit 1))))) (wire (pts (xy 152.4 78.74) (xy 147.32 78.74)) (stroke (width 0) (type default)) (uuid c344869c-0ecf-4faf-9186-1f987a69fe37)) (label "GPIO7_P9" (at 147.32 78.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 08cec0a5-d268-44f3-b3a2-33c6ddf72b93)) (wire (pts (xy 152.4 81.28) (xy 147.32 81.28)) (stroke (width 0) (type default)) (uuid 7ef5cd9a-94c8-48fd-be75-c2c0a809d624)) (label "GPIO7_P9" (at 147.32 81.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid d61fdbfb-6540-43ba-82f8-2f2f926ecad7)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 91.44 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 5ba807a4-c74d-4169-b346-e062f578bc52) (property "Reference" "TPD21" (at 157.48 88.9 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD21" (at 157.48 102.52 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD21" (at 157.48 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD21" (at 157.48 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 5eb2fc5d-765f-4949-86a4-44a58456c071))(pin "2" (uuid 6d821e8f-8a86-42fa-99cd-6579113e33ba)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD21") (unit 1))))) (wire (pts (xy 152.4 91.44) (xy 147.32 91.44)) (stroke (width 0) (type default)) (uuid 86ca5a8d-737d-446f-8462-701f5e0906d0)) (label "D21" (at 147.32 91.44 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 5427b5ba-88bc-4efa-9466-0d1df3ea697e)) (wire (pts (xy 152.4 93.98) (xy 147.32 93.98)) (stroke (width 0) (type default)) (uuid fb7d01fe-c9fb-44f4-a581-07200d94e4b8)) (label "D21" (at 147.32 93.98 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 111386cc-2636-424c-b932-fc75565c13a6)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 104.14 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 0b0eb46c-506a-4027-ac6d-5026b1d8db54) (property "Reference" "TPD22" (at 157.48 101.6 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD22" (at 157.48 115.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD22" (at 157.48 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD22" (at 157.48 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 46a86e92-88ef-4d8d-a1bc-4a1cd64e8036))(pin "2" (uuid 13cf8716-a413-4a99-bd8b-46fb4bf445a5)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD22") (unit 1))))) (wire (pts (xy 152.4 104.14) (xy 147.32 104.14)) (stroke (width 0) (type default)) (uuid 4e929ff9-2669-4303-a8d5-26533d1e7dcb)) (label "D22" (at 147.32 104.14 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 34327b64-1d37-4b65-9510-34498d2e17c0)) (wire (pts (xy 152.4 106.68) (xy 147.32 106.68)) (stroke (width 0) (type default)) (uuid 766bfb96-8605-42a9-ad07-916a6296b615)) (label "D22" (at 147.32 106.68 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8e9a303f-0750-4ef5-aeaa-fa5775e5e4c5)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 116.84 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid d46b39da-05bc-4fa5-9178-a732d36623a2) (property "Reference" "TPD23" (at 157.48 114.3 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD23" (at 157.48 127.92 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD23" (at 157.48 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD23" (at 157.48 116.84 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid e91c239b-ce50-4a11-b3eb-538aa914975d))(pin "2" (uuid efbb6cee-42cf-410f-8a00-77749c23d38c)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD23") (unit 1))))) (wire (pts (xy 152.4 116.84) (xy 147.32 116.84)) (stroke (width 0) (type default)) (uuid 8bf79335-4df6-42ef-8057-88fd041a1e70)) (label "D23" (at 147.32 116.84 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 3b94d08d-945c-4447-9f25-4d8621da449e)) (wire (pts (xy 152.4 119.38) (xy 147.32 119.38)) (stroke (width 0) (type default)) (uuid 7e5bf826-3753-4225-bc88-a8f5d87eed6e)) (label "D23" (at 147.32 119.38 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c7ba38f6-190a-4a22-b035-6b4cf58dc7fc)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 129.54 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 3d039169-febe-4582-bfb2-db9f7c12f537) (property "Reference" "TPD24" (at 157.48 127 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD24" (at 157.48 140.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD24" (at 157.48 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD24" (at 157.48 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid deba0c6c-ade9-4403-a2d2-11ea3e3b4a0d))(pin "2" (uuid 21469d0e-8ba7-4c0a-935f-328742e78b79)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD24") (unit 1))))) (wire (pts (xy 152.4 129.54) (xy 147.32 129.54)) (stroke (width 0) (type default)) (uuid 1b769599-ca31-40c0-89ca-902f43a3f554)) (label "D24" (at 147.32 129.54 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 5dc3b0e3-8198-4bc6-b2bb-eb26fbade068)) (wire (pts (xy 152.4 132.08) (xy 147.32 132.08)) (stroke (width 0) (type default)) (uuid 282eca70-360f-44e5-972c-9d7f692d8ca7)) (label "D24" (at 147.32 132.08 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c264671e-ed87-4a1b-bc73-8a5ff6761304)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 142.24 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid cacb70c0-eeb5-4ba4-bc06-cdc38ad006af) (property "Reference" "TPD25" (at 157.48 139.7 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD25" (at 157.48 153.32 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD25" (at 157.48 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD25" (at 157.48 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 387d527f-f374-46a1-a5ad-fc8e5abac463))(pin "2" (uuid f810dbde-7276-45c9-82e8-0f58b1bc2426)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD25") (unit 1))))) (wire (pts (xy 152.4 142.24) (xy 147.32 142.24)) (stroke (width 0) (type default)) (uuid 256918f5-421b-4b02-8836-487d50b7f2bc)) (label "D25" (at 147.32 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 03d8c9d6-9560-4162-9ba4-3fcb541c26f6)) (wire (pts (xy 152.4 144.78) (xy 147.32 144.78)) (stroke (width 0) (type default)) (uuid c0c45401-ddbc-4a26-a86c-1199a3179ec2)) (label "D25" (at 147.32 144.78 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8769addc-6f20-40cf-a992-d223fc0da84f)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 154.94 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid c20dae19-9324-44b6-83c4-0b8532e7f5d1) (property "Reference" "TPD26" (at 157.48 152.4 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD26" (at 157.48 166.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD26" (at 157.48 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD26" (at 157.48 154.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid c07a937c-d028-422d-8324-d1b966ac1852))(pin "2" (uuid 8ef9ffa5-1d06-490f-a3ba-363c0d5d1b06)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD26") (unit 1))))) (wire (pts (xy 152.4 154.94) (xy 147.32 154.94)) (stroke (width 0) (type default)) (uuid 48fb13ba-941f-4921-87fe-5276867d759e)) (label "D26" (at 147.32 154.94 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 0a82afe4-7138-429c-81e3-a0b0e5d859da)) (wire (pts (xy 152.4 157.48) (xy 147.32 157.48)) (stroke (width 0) (type default)) (uuid 6159f06b-a2fb-4987-9219-4643f12348d2)) (label "D26" (at 147.32 157.48 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 194eb278-0053-4b1f-9721-4045448ca15c)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 167.64 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 6e93796d-bb28-4af7-b98c-8c1bcd63969a) (property "Reference" "TPD27" (at 157.48 165.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD27" (at 157.48 178.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD27" (at 157.48 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD27" (at 157.48 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid f0ed600a-51b3-4c63-b150-2a05d32c258e))(pin "2" (uuid ec8dcff3-b945-4859-b8b5-b3494da62a8a)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD27") (unit 1))))) (wire (pts (xy 152.4 167.64) (xy 147.32 167.64)) (stroke (width 0) (type default)) (uuid 31936ace-7c0d-4d01-b5b6-00c993523188)) (label "D27" (at 147.32 167.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2be41569-7624-4a6f-8d8b-6feeabe0e1d4)) (wire (pts (xy 152.4 170.18) (xy 147.32 170.18)) (stroke (width 0) (type default)) (uuid b8cfc931-2e73-4f5c-9696-dd23b0dc38fc)) (label "D27" (at 147.32 170.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a4e92acc-7985-41ac-9b7f-86536cc83e93)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 180.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 03333c8c-f140-4fce-abea-bf680c80539b) (property "Reference" "TPD28" (at 157.48 177.8 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD28" (at 157.48 191.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD28" (at 157.48 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD28" (at 157.48 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid aa62f4aa-f840-4e1e-9338-19cd3cee1010))(pin "2" (uuid 545a16bc-d774-4260-9167-c9cbc29e4801)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD28") (unit 1))))) (wire (pts (xy 152.4 180.34) (xy 147.32 180.34)) (stroke (width 0) (type default)) (uuid a0ea280c-e9a6-45b3-97bb-940f28b445a7)) (label "D28" (at 147.32 180.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 9550cd86-33fa-4f9f-9546-4740f1e8068f)) (wire (pts (xy 152.4 182.88) (xy 147.32 182.88)) (stroke (width 0) (type default)) (uuid ddd6788a-a640-40c8-a549-671393fb28ed)) (label "D28" (at 147.32 182.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 6cca39a4-652b-4a4b-8ad8-56d3e9636937)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 193.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid acb88288-c0e5-424d-9498-abaf5dd9554f) (property "Reference" "TPD29" (at 157.48 190.5 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD29" (at 157.48 204.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD29" (at 157.48 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD29" (at 157.48 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 9eef54f2-a991-462c-8393-7e83f36efc80))(pin "2" (uuid 13e999b1-adc3-46c7-bf8f-f56148817fc4)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD29") (unit 1))))) (wire (pts (xy 152.4 193.04) (xy 147.32 193.04)) (stroke (width 0) (type default)) (uuid 6cca3897-baed-4c31-9757-92d68994790d)) (label "D29" (at 147.32 193.04 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid b1bdf01c-5186-4362-b3db-cfcd8c281e1a)) (wire (pts (xy 152.4 195.58) (xy 147.32 195.58)) (stroke (width 0) (type default)) (uuid 33cd4fee-1371-4e23-931e-8d95583ba949)) (label "D29" (at 147.32 195.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid e74da2e9-8dcb-4603-8390-ba33201a3766)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 157.48 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 40520981-bdd3-4401-a249-f9b9cba906f0) (property "Reference" "TPD30" (at 157.48 203.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPD30" (at 157.48 216.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPD30" (at 157.48 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 157.48 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPD30" (at 157.48 205.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid a028538f-aeac-4d4b-beba-1561a883c3e9))(pin "2" (uuid 65aa45e7-c994-4513-acac-50beb87f0583)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPD30") (unit 1))))) (wire (pts (xy 152.4 205.74) (xy 147.32 205.74)) (stroke (width 0) (type default)) (uuid b6431d7c-cfe2-4e87-81c6-d0727b424ba3)) (label "D30" (at 147.32 205.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a8d53666-55be-4f39-a2fc-8f65ffa5aa2e)) (wire (pts (xy 152.4 208.28) (xy 147.32 208.28)) (stroke (width 0) (type default)) (uuid 3be5c479-00bb-44e9-8edb-778809f93e03)) (label "D30" (at 147.32 208.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid aeade3e9-e8d0-471b-a7e9-170d45c805a7)) (text "03 / HOST J1" (at 210 20 0) (exclude_from_sim no) (effects (font (size 1.8 1.8)) (justify left)) (uuid 63d129d3-9ca6-4412-a595-05bc63459b65)) (symbol (lib_id "Connector_Generic:Conn_02x05_Odd_Even") (at 234.95 39.37 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 36de4ce1-13d0-4b21-b173-4b9129e5229f) (property "Reference" "J1" (at 236.22 31.75 0) (effects (font (size 1.27 1.27)))) (property "Value" "SHF-105-01-L-D-TH-LC" (at 236.22 52.99 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "PermaProto:Samtec_SHF105_TH_LC" (at 234.95 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 234.95 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Gadgeteer type Y host connector" (at 234.95 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "SHF-105-01-L-D-TH-LC" (at 234.95 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Manufacturer" "Samtec" (at 234.95 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid cf420a8b-875a-4180-851f-661f63e18d59))(pin "3" (uuid 6bc426cc-c257-40f4-b69a-0bf791dcb7bc))(pin "5" (uuid ef2f52d6-49bc-42e4-abec-4360eb518d16))(pin "7" (uuid c51f43d3-f627-42a2-8219-4a078ba9139f))(pin "9" (uuid f4743e30-766a-4f28-a630-39f119b74846))(pin "2" (uuid c60152e1-d3b3-4013-889e-97aa3dd9fae9))(pin "4" (uuid 091fb8de-c587-43cf-8636-79928db02058))(pin "6" (uuid dd2536b5-b253-4346-b0b5-0bbca54d3c92))(pin "8" (uuid a58e4f77-82d5-4097-827b-b960d276ace8))(pin "10" (uuid 13d89500-22ce-487e-9532-0356e53a493b)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "J1") (unit 1))))) (wire (pts (xy 229.87 34.29) (xy 224.79 34.29)) (stroke (width 0) (type default)) (uuid be4e9eed-216f-40f7-83ee-e1f90dfac425)) (label "+3V3_HOST" (at 224.79 34.29 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c83a6f16-8b61-47c7-85bb-0211574449c4)) (wire (pts (xy 242.57 34.29) (xy 247.65 34.29)) (stroke (width 0) (type default)) (uuid 7fd02c84-713a-45a2-81ed-af9a1d165f4c)) (label "+5V_HOST" (at 247.65 34.29 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid e342d321-9fc9-448a-b568-1fc02f4dbe59)) (wire (pts (xy 229.87 36.83) (xy 224.79 36.83)) (stroke (width 0) (type default)) (uuid eb07d176-e777-439a-826e-3037c879dc41)) (label "GPIO1_P3" (at 224.79 36.83 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 28c80c34-11d9-4f0c-9f98-1f008a6f8efd)) (wire (pts (xy 242.57 36.83) (xy 247.65 36.83)) (stroke (width 0) (type default)) (uuid f1b86682-d436-478c-9165-d39753524926)) (label "GPIO2_P4" (at 247.65 36.83 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 419c857a-4e26-4f15-8849-a68f9f7aa515)) (wire (pts (xy 229.87 39.37) (xy 224.79 39.37)) (stroke (width 0) (type default)) (uuid 4f2d404c-84a6-4302-b19e-7930afdebe8f)) (label "GPIO3_P5" (at 224.79 39.37 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 0a371798-4e08-464e-9a84-7292498d1a9f)) (wire (pts (xy 242.57 39.37) (xy 247.65 39.37)) (stroke (width 0) (type default)) (uuid 2cd3aa91-996c-4a5e-8c59-40c8d67ac37f)) (label "GPIO4_P6" (at 247.65 39.37 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 60bf94c4-5c08-4b07-90f7-2cc412b19186)) (wire (pts (xy 229.87 41.91) (xy 224.79 41.91)) (stroke (width 0) (type default)) (uuid 8996a72e-1335-44fb-a0db-af071ba0d4ab)) (label "GPIO5_P7" (at 224.79 41.91 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid b7eb9d36-53b7-49ff-85e1-f784031a2322)) (wire (pts (xy 242.57 41.91) (xy 247.65 41.91)) (stroke (width 0) (type default)) (uuid 2c6b5e5a-b8be-4e51-a09c-ba813c4d031d)) (label "GPIO6_P8" (at 247.65 41.91 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid ba401c0f-80ad-4905-86cd-6912c68aebf9)) (wire (pts (xy 229.87 44.45) (xy 224.79 44.45)) (stroke (width 0) (type default)) (uuid 57698dd5-d5ee-484b-acae-ba96a1eaf0a7)) (label "GPIO7_P9" (at 224.79 44.45 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid f0fc33b5-2383-4212-b579-0b815abe029c)) (wire (pts (xy 242.57 44.45) (xy 247.65 44.45)) (stroke (width 0) (type default)) (uuid d8447e63-cfb4-433c-983a-96ffb0b50ede)) (label "GND" (at 247.65 44.45 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 25b345eb-6c06-4f2f-825b-fb2029d13be3)) (text "04 / CHAIN J2 AND WIRING HOLES J3" (at 275 20 0) (exclude_from_sim no) (effects (font (size 1.8 1.8)) (justify left)) (uuid 2cd9d693-177c-46b2-b78f-fb53ed2f26d8)) (symbol (lib_id "Connector_Generic:Conn_02x05_Odd_Even") (at 299.72 39.37 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 046d05d6-4df6-4421-93f3-6ad89c6091ee) (property "Reference" "J2" (at 300.99 31.75 0) (effects (font (size 1.27 1.27)))) (property "Value" "SHF-105-01-L-D-TH-LC" (at 300.99 52.99 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "PermaProto:Samtec_SHF105_TH_LC" (at 299.72 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 299.72 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Gadgeteer chaining connector, wired only to J3" (at 299.72 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "SHF-105-01-L-D-TH-LC" (at 299.72 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Manufacturer" "Samtec" (at 299.72 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 87734e50-18e0-417d-bff2-3a65fa775439))(pin "3" (uuid 7de0f3a1-5584-4a8e-b2b2-5514827dcae3))(pin "5" (uuid eb64a1b9-41aa-489e-808f-bc6569823db0))(pin "7" (uuid 2b522fb7-0432-4a3a-aed0-0aaa936eb9a2))(pin "9" (uuid 7f6ddcf5-b160-40ee-b115-14c241e88fdb))(pin "2" (uuid afba7432-7fba-4d5e-aafa-41b2b5e8d8ef))(pin "4" (uuid 8c891643-cce7-4a3c-aad8-59738b0563da))(pin "6" (uuid f8eb2939-0c4b-466b-b52b-f962c0bad149))(pin "8" (uuid 2e7d416a-9fdf-4a65-a3e6-77ab53776d73))(pin "10" (uuid 4039eb87-3392-4b32-b317-a19f40dcdcc1)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "J2") (unit 1))))) (wire (pts (xy 294.64 34.29) (xy 289.56 34.29)) (stroke (width 0) (type default)) (uuid 422be37e-ba36-4bd6-8787-146f1e1b894a)) (label "CHAIN_1" (at 289.56 34.29 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 54c95e4d-f30a-44d9-aed4-4bdab01e3be7)) (wire (pts (xy 307.34 34.29) (xy 312.42 34.29)) (stroke (width 0) (type default)) (uuid d93447fe-ab3c-4dc2-bacd-c5d9b851d0ff)) (label "CHAIN_2" (at 312.42 34.29 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 4015e266-ae5c-48f5-93f4-ab772da5cdea)) (wire (pts (xy 294.64 36.83) (xy 289.56 36.83)) (stroke (width 0) (type default)) (uuid bb699d21-92b0-4ce8-aea0-6eca5b734282)) (label "CHAIN_3" (at 289.56 36.83 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 17f82232-a4c8-4415-b7d0-840b12d1e7cc)) (wire (pts (xy 307.34 36.83) (xy 312.42 36.83)) (stroke (width 0) (type default)) (uuid ad961936-cb6e-4ab3-a83a-6fd960b1b841)) (label "CHAIN_4" (at 312.42 36.83 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid b0f1804f-db32-4183-98d2-295b7a5d1835)) (wire (pts (xy 294.64 39.37) (xy 289.56 39.37)) (stroke (width 0) (type default)) (uuid edbb3bb4-6049-4ed7-b354-b24ad1258102)) (label "CHAIN_5" (at 289.56 39.37 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid dc8801e6-8c6f-48b3-a0bf-d17474452062)) (wire (pts (xy 307.34 39.37) (xy 312.42 39.37)) (stroke (width 0) (type default)) (uuid c1b1044b-08a2-4ebe-91cc-64fa00c58d18)) (label "CHAIN_6" (at 312.42 39.37 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 688dd9ba-c99d-4966-8dc6-60f28a29e1d9)) (wire (pts (xy 294.64 41.91) (xy 289.56 41.91)) (stroke (width 0) (type default)) (uuid 4cee63d0-e2ea-485b-b32f-bf0de39216b3)) (label "CHAIN_7" (at 289.56 41.91 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 9de826a8-a01e-40a5-9cd9-61319b6a4844)) (wire (pts (xy 307.34 41.91) (xy 312.42 41.91)) (stroke (width 0) (type default)) (uuid bdaa3548-f020-4724-8313-a6764f7abe2c)) (label "CHAIN_8" (at 312.42 41.91 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 2c286460-c951-4b30-a255-c1d47e1d11b2)) (wire (pts (xy 294.64 44.45) (xy 289.56 44.45)) (stroke (width 0) (type default)) (uuid 0fdccbff-44ef-4148-9dc3-9185e1119aa6)) (label "CHAIN_9" (at 289.56 44.45 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 05ff432f-6f7d-453c-901b-9642a1dfae47)) (wire (pts (xy 307.34 44.45) (xy 312.42 44.45)) (stroke (width 0) (type default)) (uuid d65fdd16-5898-4a7d-9e5c-f48800525c3a)) (label "CHAIN_10" (at 312.42 44.45 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 59be1eba-7158-4544-8a1a-6d5341ee0d1e)) (symbol (lib_id "Connector_Generic:Conn_02x05_Odd_Even") (at 355.6 39.37 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid bdea268a-a0e0-49de-8d27-fad1e805e0b2) (property "Reference" "J3" (at 356.87 31.75 0) (effects (font (size 1.27 1.27)))) (property "Value" "CHAIN WIRING 2x5 (not fitted)" (at 356.87 52.99 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "PermaProto:ChainWiring_2x05_P2.54mm" (at 355.6 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 355.6 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpopulated wiring holes, pin n = J2 pin n" (at 355.6 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 75603f23-8b70-463b-a280-1ef2bb0b82ff))(pin "3" (uuid 4c9715dd-72b2-4b42-9300-73eb1009cb5c))(pin "5" (uuid 041a3296-b080-461a-89a3-87fe49f5b284))(pin "7" (uuid 0b67ae29-bcea-471a-9ab1-1d1ddae54f13))(pin "9" (uuid eb229339-34b9-4a90-a390-d086d84c826f))(pin "2" (uuid 4ab3798d-a429-4421-836f-19f0de85fd5e))(pin "4" (uuid b6b94629-c927-4ee9-ae1b-abbee77890da))(pin "6" (uuid 03ec3c72-c803-426c-863f-006ab48e24fd))(pin "8" (uuid e4d80418-3ab2-44ba-92fb-0a8db8f37808))(pin "10" (uuid 09cbfe9d-ffc5-4c3e-afdc-6a9c2662a833)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "J3") (unit 1))))) (wire (pts (xy 350.52 34.29) (xy 345.44 34.29)) (stroke (width 0) (type default)) (uuid 9b32fa3c-d175-4c5f-8eda-dc046bcf83be)) (label "CHAIN_1" (at 345.44 34.29 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c0e499ee-5100-4d09-b996-80012b7bb806)) (wire (pts (xy 363.22 34.29) (xy 368.3 34.29)) (stroke (width 0) (type default)) (uuid 80b4e6b4-f508-4322-ab13-8a58d0e140d9)) (label "CHAIN_2" (at 368.3 34.29 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 0d525b1a-2d0f-43a6-9340-1d95ad5bbf58)) (wire (pts (xy 350.52 36.83) (xy 345.44 36.83)) (stroke (width 0) (type default)) (uuid bddaff00-1a1a-4c4e-a54b-101ace95205c)) (label "CHAIN_3" (at 345.44 36.83 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 71d92ca2-0a56-49f9-88f3-8ac8be6f8350)) (wire (pts (xy 363.22 36.83) (xy 368.3 36.83)) (stroke (width 0) (type default)) (uuid 7e1709cb-3ed1-46bf-a76d-a75d0235f74a)) (label "CHAIN_4" (at 368.3 36.83 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 1c466152-684f-4e6f-a89d-16fc90941482)) (wire (pts (xy 350.52 39.37) (xy 345.44 39.37)) (stroke (width 0) (type default)) (uuid 879b8a67-6cc5-48a1-8363-b27eea321b87)) (label "CHAIN_5" (at 345.44 39.37 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2aacb005-1c72-47d6-ad55-6b5c1f06e6bd)) (wire (pts (xy 363.22 39.37) (xy 368.3 39.37)) (stroke (width 0) (type default)) (uuid 7f62ada8-f7bf-4f3c-bee5-26cbcc74eb9f)) (label "CHAIN_6" (at 368.3 39.37 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 05420bd0-4f5c-4f48-a2a7-af60cc5b1100)) (wire (pts (xy 350.52 41.91) (xy 345.44 41.91)) (stroke (width 0) (type default)) (uuid e614db01-f0b8-4b97-9471-1a187b9c06ea)) (label "CHAIN_7" (at 345.44 41.91 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid bebabf64-8b86-41e9-a486-0dbeba75853a)) (wire (pts (xy 363.22 41.91) (xy 368.3 41.91)) (stroke (width 0) (type default)) (uuid c7ef1ad5-18c1-4abc-88e8-da4cd6bea4fe)) (label "CHAIN_8" (at 368.3 41.91 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid a81c17e5-69aa-4c19-b35d-84609d5f4da2)) (wire (pts (xy 350.52 44.45) (xy 345.44 44.45)) (stroke (width 0) (type default)) (uuid fb026b50-0537-4195-8bda-13261ddc9a39)) (label "CHAIN_9" (at 345.44 44.45 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 0be84bba-2b13-49e8-bc5f-c36ad086bd90)) (wire (pts (xy 363.22 44.45) (xy 368.3 44.45)) (stroke (width 0) (type default)) (uuid 8b511bbb-ba41-4127-9809-fc112bb5736f)) (label "CHAIN_10" (at 368.3 44.45 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid de685db7-04ea-4ce5-b1cc-7220a6733e89)) (text "05 / RAIL AND LED LINKS (shipped bridged; cut = off)" (at 210 70 0) (exclude_from_sim no) (effects (font (size 1.8 1.8)) (justify left)) (uuid 75b085ab-440b-4647-9f8a-cde1ee26ed3a)) (symbol (lib_id "Jumper:SolderJumper_2_Bridged") (at 240.03 85.09 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid eea72f2e-b1f2-45f1-ad10-81768e7a613b) (property "Reference" "JP1" (at 240.03 82.09 0) (effects (font (size 1.27 1.27)))) (property "Value" "BRIDGED" (at 240.03 88.09 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm" (at 240.03 85.09 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 240.03 85.09 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "+5 V rail link" (at 240.03 85.09 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid e2e516b6-8f94-41d4-8cdb-102cf88e7c23))(pin "2" (uuid 02231515-9a38-4dab-aeb4-f6a552b02237)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "JP1") (unit 1))))) (wire (pts (xy 236.22 85.09) (xy 231.14 85.09)) (stroke (width 0) (type default)) (uuid 17f7a4d2-48cf-42f5-8c4d-51aaff75609f)) (label "+5V_HOST" (at 231.14 85.09 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1836abd0-f51d-41e4-ad9b-e7a60e753be9)) (wire (pts (xy 243.84 85.09) (xy 248.92 85.09)) (stroke (width 0) (type default)) (uuid d31922e8-0da7-4e8d-b000-6c31e0c9144a)) (label "+5V" (at 248.92 85.09 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 32acdf2f-69f9-46b2-a8e1-c1a73734162e)) (symbol (lib_id "Jumper:SolderJumper_2_Bridged") (at 240.03 106.68 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid d0e46450-66d0-42f5-b4e8-40cbc7387ac6) (property "Reference" "JP2" (at 240.03 103.68 0) (effects (font (size 1.27 1.27)))) (property "Value" "BRIDGED" (at 240.03 109.68 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm" (at 240.03 106.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 240.03 106.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "+3.3 V rail link" (at 240.03 106.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid f954717e-bb56-4769-bd63-e3a5cf93330a))(pin "2" (uuid 680725b0-6f72-41ae-adab-197916ffd3f5)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "JP2") (unit 1))))) (wire (pts (xy 236.22 106.68) (xy 231.14 106.68)) (stroke (width 0) (type default)) (uuid dd335abf-0628-4678-851a-73d2c9638b10)) (label "+3V3_HOST" (at 231.14 106.68 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid ce1fa387-4f42-444a-90a0-fdaf05833003)) (wire (pts (xy 243.84 106.68) (xy 248.92 106.68)) (stroke (width 0) (type default)) (uuid baf341ac-859b-4d25-ba50-ad04ed162be6)) (label "+3V3" (at 248.92 106.68 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 715cecbb-400e-4843-b36e-b06f22cdb3eb)) (symbol (lib_id "Jumper:SolderJumper_2_Bridged") (at 240.03 129.54 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid b64ddaee-48e4-4586-a2d8-e6747204473f) (property "Reference" "JP3" (at 240.03 126.54 0) (effects (font (size 1.27 1.27)))) (property "Value" "BRIDGED" (at 240.03 132.54 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm" (at 240.03 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 240.03 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "+5 V LED link" (at 240.03 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 73fdb599-fcbe-473e-9852-3df25ec005f8))(pin "2" (uuid fd9bcc65-14fe-4b30-8ca5-1084c1dc6b1b)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "JP3") (unit 1))))) (wire (pts (xy 236.22 129.54) (xy 231.14 129.54)) (stroke (width 0) (type default)) (uuid 14470329-5cd1-4dc1-a51e-da282eb4066c)) (label "+5V" (at 231.14 129.54 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a4dbbf1e-ac42-4e9b-8e42-c81895f9d0b5)) (wire (pts (xy 243.84 129.54) (xy 248.92 129.54)) (stroke (width 0) (type default)) (uuid 0ac567ff-7b4d-48c7-a40d-6eb988411346)) (label "LED5_R" (at 248.92 129.54 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid d4eb4f5c-c8de-4cc1-9220-534e42f1dd67)) (symbol (lib_id "Device:R") (at 289.56 129.54 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid cd866220-7be9-4cd8-bf9e-50c4ae659036) (property "Reference" "R1" (at 292.560 128.240 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k5" (at 292.560 130.840 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 289.56 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 289.56 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "1k5" (at 289.56 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "RC0805FR-071K5L" (at 289.56 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Manufacturer" "Yageo" (at 289.56 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 3abecaaa-faf9-4140-9a04-25ff34f59833))(pin "2" (uuid 535e2ad6-7a64-4aac-88a9-4dc6af1b77af)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "R1") (unit 1))))) (wire (pts (xy 289.56 125.73) (xy 289.56 120.65)) (stroke (width 0) (type default)) (uuid dc31c81f-a479-4629-9faf-5096ced4f2b3)) (label "LED5_R" (at 289.56 120.65 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 88e69d80-29a4-450f-aca3-52c284d34823)) (wire (pts (xy 289.56 133.35) (xy 289.56 138.43)) (stroke (width 0) (type default)) (uuid dc2dbbc3-5be9-4966-a10f-4c842c3313d9)) (label "LED5_A" (at 289.56 138.43 270) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 54ac0439-df9d-45f6-9be3-1c626b4c3b67)) (symbol (lib_id "Device:LED") (at 335.28 129.54 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 51d015ef-28cb-4a37-b1ec-529076cca16f) (property "Reference" "D1" (at 335.28 127 0) (effects (font (size 1.27 1.27)))) (property "Value" "RED +5V POWER" (at 335.28 132.08 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 335.28 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 335.28 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "RED +5V POWER" (at 335.28 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "LTST-C170KRKT" (at 335.28 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Manufacturer" "Lite-On" (at 335.28 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 71b4feaf-bfe6-4c1e-9795-c111074eab69))(pin "2" (uuid af0bb9e1-825c-47dd-a91f-15e1f419ef46)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "D1") (unit 1))))) (wire (pts (xy 331.47 129.54) (xy 326.39 129.54)) (stroke (width 0) (type default)) (uuid cb3d9a41-ac92-4686-b46b-7bc10f92be1c)) (label "GND" (at 326.39 129.54 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 66bca853-10c7-44d9-b900-d5b62408dc8e)) (wire (pts (xy 339.09 129.54) (xy 344.17 129.54)) (stroke (width 0) (type default)) (uuid 4917d26b-edd5-4644-a38d-61633a4998b3)) (label "LED5_A" (at 344.17 129.54 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid bb9a2911-bec7-4fd3-b191-c106c12e12e8)) (symbol (lib_id "Jumper:SolderJumper_2_Bridged") (at 240.03 151.13 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 6933a7e0-7a04-4387-aebd-dfaeacb72b6e) (property "Reference" "JP4" (at 240.03 148.13 0) (effects (font (size 1.27 1.27)))) (property "Value" "BRIDGED" (at 240.03 154.13 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm" (at 240.03 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 240.03 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "+3.3 V LED link" (at 240.03 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 15667ad9-d197-4ad7-99eb-d98bf09c884e))(pin "2" (uuid 7a630759-e5f6-4a66-8e63-f601d5a1f00a)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "JP4") (unit 1))))) (wire (pts (xy 236.22 151.13) (xy 231.14 151.13)) (stroke (width 0) (type default)) (uuid 131dbbb0-d736-4017-b2c5-e3f71ce8c133)) (label "+3V3" (at 231.14 151.13 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 278132ec-9d48-4b0b-bf18-5c1605d28d31)) (wire (pts (xy 243.84 151.13) (xy 248.92 151.13)) (stroke (width 0) (type default)) (uuid b4c5bda7-f818-4453-804d-179c0181af98)) (label "LED3_R" (at 248.92 151.13 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 5afcc4f1-b72c-4afd-9a3c-8147266255e2)) (symbol (lib_id "Device:R") (at 289.56 151.13 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid bb6b4e2d-69e2-4468-a478-6400793703a4) (property "Reference" "R2" (at 292.560 149.830 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "680" (at 292.560 152.430 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 289.56 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 289.56 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "680" (at 289.56 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "RC0805FR-07680RL" (at 289.56 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Manufacturer" "Yageo" (at 289.56 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 6a28f86e-021b-4841-b34a-7c343bff3181))(pin "2" (uuid 7fe9047f-64e2-40fd-a6b6-663c011a7595)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "R2") (unit 1))))) (wire (pts (xy 289.56 147.32) (xy 289.56 142.24)) (stroke (width 0) (type default)) (uuid 6dae4808-9a1b-49ae-9ae8-c93d6547fd7d)) (label "LED3_R" (at 289.56 142.24 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 86c1cfa3-32b1-4947-8e9f-76e4af608abf)) (wire (pts (xy 289.56 154.94) (xy 289.56 160.02)) (stroke (width 0) (type default)) (uuid 6e97dd0d-47d4-4f74-9de1-800ae22e1eee)) (label "LED3_A" (at 289.56 160.02 270) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 97569fe0-40d1-4dc5-a14b-ea3a7ba41777)) (symbol (lib_id "Device:LED") (at 335.28 151.13 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid 00323f3d-91d3-4d3f-b648-bd1e8da07fb9) (property "Reference" "D2" (at 335.28 148.59 0) (effects (font (size 1.27 1.27)))) (property "Value" "GREEN +3V3 POWER" (at 335.28 153.67 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 335.28 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 335.28 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "GREEN +3V3 POWER" (at 335.28 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "LTST-C170KGKT" (at 335.28 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Manufacturer" "Lite-On" (at 335.28 151.13 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 0461fa54-fe94-44f5-aa24-8618e3c19ed6))(pin "2" (uuid 6f8d2a6b-0be0-47c1-ba95-2aeb05a9fd09)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "D2") (unit 1))))) (wire (pts (xy 331.47 151.13) (xy 326.39 151.13)) (stroke (width 0) (type default)) (uuid 1cb11d63-a983-412b-b6bc-7cc38972ef67)) (label "GND" (at 326.39 151.13 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 71693653-7db4-4f70-a6f8-4289190b82f5)) (wire (pts (xy 339.09 151.13) (xy 344.17 151.13)) (stroke (width 0) (type default)) (uuid 9f6ac98b-ae4d-4cce-8b2d-87457869f833)) (label "LED3_A" (at 344.17 151.13 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 1872a267-d6c3-4021-856c-1ab81ea94a77)) (text "06 / RAILS" (at 210 185 0) (exclude_from_sim no) (effects (font (size 1.8 1.8)) (justify left)) (uuid 9908f1cd-42c5-4e97-9381-4e2588a7b4b9)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 229.87 199.39 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid ffdb8285-5576-4205-934b-aa0e00f3b11f) (property "Reference" "TPR1" (at 229.87 196.85 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPR1" (at 229.87 210.47 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPR1" (at 229.87 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 229.87 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPR1" (at 229.87 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 78969bd9-430a-4097-b1fd-ac8e85caae93))(pin "2" (uuid 97ccc0d6-26ce-42fc-a5cf-ae7363c977b8)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPR1") (unit 1))))) (wire (pts (xy 224.79 199.39) (xy 219.71 199.39)) (stroke (width 0) (type default)) (uuid bd7a2d1a-22e7-46f7-9f2a-7b0f2f171c4a)) (label "+5V" (at 219.71 199.39 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 12bc5d82-b6a8-4788-bb36-5f4a4e15de04)) (wire (pts (xy 224.79 201.93) (xy 219.71 201.93)) (stroke (width 0) (type default)) (uuid 668ed739-48a0-4c8f-8a71-9ae3e5ac9c23)) (label "+5V" (at 219.71 201.93 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 4dfa1f75-0c03-44f1-baec-cefe2f08cce1)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 270.51 199.39 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid b286b44c-6c85-4e99-9f79-dd86b8f6f3d3) (property "Reference" "TPR2" (at 270.51 196.85 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPR2" (at 270.51 210.47 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPR2" (at 270.51 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 270.51 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPR2" (at 270.51 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 71bdff6d-94a6-4257-84c6-9b88cfc59dc8))(pin "2" (uuid f4275cf1-8512-4da3-bfc1-914a76c13a28)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPR2") (unit 1))))) (wire (pts (xy 265.43 199.39) (xy 260.35 199.39)) (stroke (width 0) (type default)) (uuid 55cf5182-25be-4633-92ee-ee8ba243a685)) (label "GND" (at 260.35 199.39 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 37f90db9-6cc1-4328-9203-73a5a2fef067)) (wire (pts (xy 265.43 201.93) (xy 260.35 201.93)) (stroke (width 0) (type default)) (uuid 65e9ffe3-641d-4f61-b0af-22a729818492)) (label "GND" (at 260.35 201.93 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 9b1bb01a-24f7-467b-82fc-ee1f80c7bcf8)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 309.88 199.39 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 92768d2f-bb8e-474c-97b4-06149de9e741) (property "Reference" "TPR3" (at 309.88 196.85 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPR3" (at 309.88 210.47 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPR3" (at 309.88 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 309.88 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPR3" (at 309.88 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid d17ac353-f256-4763-b04b-f2fed17dff75))(pin "2" (uuid 8d6954cf-7856-476c-bb07-98264f290e04)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPR3") (unit 1))))) (wire (pts (xy 304.8 199.39) (xy 299.72 199.39)) (stroke (width 0) (type default)) (uuid 25206cd8-0641-4cb0-b85e-80b9f2728b41)) (label "GND" (at 299.72 199.39 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 95fd3166-a4e8-40d9-8f16-1ba9f179c68e)) (wire (pts (xy 304.8 201.93) (xy 299.72 201.93)) (stroke (width 0) (type default)) (uuid 525dd126-29ba-4694-bbc9-b6c85ee5fd1a)) (label "GND" (at 299.72 201.93 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a7e3b320-5f23-4432-8d19-bbcc4c2fdd53)) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 350.52 199.39 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid b3a3e331-702f-4edf-8818-f0808e3b84f8) (property "Reference" "TPR4" (at 350.52 196.85 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPR4" (at 350.52 210.47 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "PermaProto:TPR4" (at 350.52 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 350.52 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "TPR4" (at 350.52 199.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid 439e9d7b-9bcd-4524-b83d-e24b68ffcdf4))(pin "2" (uuid eb538b6e-3a8d-488c-ad4e-cf2c7f5fd831)) (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "TPR4") (unit 1))))) (wire (pts (xy 345.44 199.39) (xy 340.36 199.39)) (stroke (width 0) (type default)) (uuid b819f2aa-0d44-4fb7-b9a6-089f6cae66b4)) (label "+3V3" (at 340.36 199.39 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 4eac7288-7f81-4cb0-9dfe-5fec15f677c0)) (wire (pts (xy 345.44 201.93) (xy 340.36 201.93)) (stroke (width 0) (type default)) (uuid d948b6e0-15b3-496e-93e0-88289a17bb1c)) (label "+3V3" (at 340.36 201.93 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8a0b5972-ff79-4b0b-96c2-204d90993979)) (text "07 / MOUNTING" (at 210 230 0) (exclude_from_sim no) (effects (font (size 1.8 1.8)) (justify left)) (uuid 3cf823d0-8547-4868-b652-1b258078b46d)) (symbol (lib_id "Mechanical:MountingHole") (at 229.87 245.11 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 200963da-05b0-4876-9866-760b9900b594) (property "Reference" "H1" (at 229.87 240.03 0) (effects (font (size 1.27 1.27)))) (property "Value" "M3 NPTH" (at 229.87 241.935 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "PermaProto:M3" (at 229.87 245.11 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 229.87 245.11 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "M3 NPTH" (at 229.87 245.11 0) (effects (font (size 1.27 1.27)) (hide yes)))  (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "H1") (unit 1))))) (symbol (lib_id "Mechanical:MountingHole") (at 260.35 245.11 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid e23a07d6-0588-4474-9f2c-e02b00315ef4) (property "Reference" "H2" (at 260.35 240.03 0) (effects (font (size 1.27 1.27)))) (property "Value" "M3 NPTH" (at 260.35 241.935 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "PermaProto:M3" (at 260.35 245.11 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 260.35 245.11 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "M3 NPTH" (at 260.35 245.11 0) (effects (font (size 1.27 1.27)) (hide yes)))  (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "H2") (unit 1))))) (symbol (lib_id "Mechanical:MountingHole") (at 289.56 245.11 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 49053e6e-c80f-4851-9aaf-bc6799fbcbe7) (property "Reference" "H3" (at 289.56 240.03 0) (effects (font (size 1.27 1.27)))) (property "Value" "M3 NPTH" (at 289.56 241.935 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "PermaProto:M3" (at 289.56 245.11 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 289.56 245.11 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "M3 NPTH" (at 289.56 245.11 0) (effects (font (size 1.27 1.27)) (hide yes)))  (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "H3") (unit 1))))) (symbol (lib_id "Mechanical:MountingHole") (at 320.04 245.11 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid 578dc70d-e0ca-4567-a46b-1f3281c03f96) (property "Reference" "H4" (at 320.04 240.03 0) (effects (font (size 1.27 1.27)))) (property "Value" "M3 NPTH" (at 320.04 241.935 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "PermaProto:M3" (at 320.04 245.11 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 320.04 245.11 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "M3 NPTH" (at 320.04 245.11 0) (effects (font (size 1.27 1.27)) (hide yes)))  (instances (project "perma-proto-breadboard" (path "/9217ab83-3014-4533-86fa-80c5878b5b88" (reference "H4") (unit 1))))) (embedded_fonts no))
