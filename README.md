@@ -72,9 +72,12 @@ Compare a converted file with the maker's file before you order boards from it.
 | [C.H.I.P. DIP computer carrier](smoothieware/chip-dip-computer-carrier/legacy/) | First committed by Mikkel Jeppesen | CERN-OHL-1.2 | KiCad |
 | [Differential signal extender (rx) v16](smoothieware/differential-signal-extender/rx/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
 | [Differential signal extender (tx) v16](smoothieware/differential-signal-extender/tx/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [Differential SPI signal extender (host) v19](smoothieware/differential-spi-signal-extender/host/) |  | CERN-OHL-S-2.0 | Gerber |
 | [Differential SPI signal extender (remote) v19](smoothieware/differential-spi-signal-extender/remote/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
 | [ExtraEndstops](smoothieware/extraendstops/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
 | [Hall endstop breakout v20](smoothieware/hall-endstop-breakout/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [Inductive proximity sensor adapter v23](smoothieware/inductive-proximity-sensor-adapter/) |  | CERN-OHL-S-2.0 | Gerber |
+| [Input protector v18](smoothieware/input-protector/) |  | CERN-OHL-S-2.0 | Gerber |
 | [Large MOSFET, KiCad layout](smoothieware/large-mosfet-kicad/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
 | [Laser PSU adapter board v29](smoothieware/laser-psu-adapter-board/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
 | [LED breakout v19](smoothieware/led-breakout/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
@@ -86,6 +89,7 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Raspberry Pi Zero carrier interface](smoothieware/raspberry-pi-zero-interface/legacy/) | First committed by Mikkel Jeppesen | CERN-OHL-1.2 | KiCad |
 | [Raw pins screw terminal breakout v25](smoothieware/raw-pins-screw-terminal-breakout/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
 | [Seven-channel DC mechanical relay v24](smoothieware/seven-channel-dc-mechanical-relay/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
+| [Simple PT100 amplifier board v23](smoothieware/simple-pt100-amplifier-board/) |  | CERN-OHL-S-2.0 | Gerber |
 | [Single-channel large MOSFET output v19](smoothieware/single-channel-large-mosfet-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
 | [Single-channel small MOSFET advanced output v31](smoothieware/single-channel-small-mosfet-advanced-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
 | [Single-channel small MOSFET basic output v03](smoothieware/single-channel-small-mosfet-basic-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
@@ -100,6 +104,7 @@ Compare a converted file with the maker's file before you order boards from it.
 | [SPI hub](smoothieware/spi-hub/legacy/) | First committed by Nick Boone | CERN-OHL-1.2 | KiCad |
 | [SPI opto-isolator](smoothieware/spi-opto-isolator/legacy/) | First committed by Edward Varty | CERN-OHL-1.2 | KiCad |
 | [SPI PT100 interface](smoothieware/spi-pt100/legacy/) | First committed by Jontm | CERN-OHL-1.2 | KiCad |
+| [SPI Thermocouple Breakout v17](smoothieware/spi-thermocouple-breakout/) |  | CERN-OHL-S-2.0 | Gerber |
 | [K-type thermocouple interface](smoothieware/thermocouple-interface/legacy/) | First committed by BillBucket | CERN-OHL-1.2 | KiCad |
 | [Teensylu 1.3a](stephs/teensylu/1.3a/) | StephS | GPL-2.0 | Eagle |
 | [Reach B0](thing-printer/reach/b0/) | Elias Bakken | CC BY-SA 2.0 | Eagle |
