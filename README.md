@@ -9,7 +9,7 @@ Design files of open 3D printer mainboards, toolboards and stepper drivers, kept
 Each design keeps its maker's licence; see the table and the folder. Our converted files carry the same licence as the design they come from.
 Compare a converted file with the maker's file before you order boards from it.
 
-122 designs. `designs.json` lists every file.
+123 designs. `designs.json` lists every file.
 
 | Board | Author | Licence | Format |
 | --- | --- | --- | --- |
@@ -122,6 +122,7 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Replicape B3A](thing-printer/replicape/b3a/) | Elias Bakken | CC BY-SA 2.0 | Eagle |
 | [Revolve A5](thing-printer/revolve/a5/) | Elias Bakken | CC BY-SA | KiCad |
 | [Generation 7 Board-ARM](traumflug/gen7-arm/) | Traumflug (Markus Hitter) | CC BY-NC-SA | gEDA |
+| [GLCD to Azteeg X5 Mini adapter V1.0](ultibots/glcd2x5/) | Kevin Warner (MIY Olympia), for UltiBots | CERN OHL 1.2 | DesignSpark |
 | [Archim](ultimachine/archim/) | UltiMachine | CERN OHL 1.2 | Altium |
 | [Archimajor](ultimachine/archimajor/) | UltiMachine | CERN OHL 1.2 | Altium |
 | [ATX PSU Dev Board 0.1b](ultimachine/atx-psu-dev-board/0.1b/) | UltiMachine | CC BY-SA 3.0 US | Eagle |
