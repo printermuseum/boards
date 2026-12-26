@@ -6792,7 +6792,7 @@
   {
    "id": "smoothieware/differential-spi-signal-extender/host",
    "parts": [
-    "boards/smoothieware/differential-spi-signal-extender/host"
+    "boards/smoothieware/differential-spi-signal-extender"
    ],
    "title": "Differential SPI signal extender (host)",
    "rev": "v19",
