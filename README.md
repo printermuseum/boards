@@ -9,7 +9,7 @@ Design files of open 3D printer mainboards, toolboards and stepper drivers, kept
 Each design keeps its maker's licence; see the table and the folder. Our converted files carry the same licence as the design they come from.
 Compare a converted file with the maker's file before you order boards from it.
 
-60 designs. `designs.json` lists every file.
+65 designs. `designs.json` lists every file.
 
 | Board | Author | Licence | Format |
 | --- | --- | --- | --- |
@@ -35,7 +35,10 @@ Compare a converted file with the maker's file before you order boards from it.
 | [S6 1.2](fysetc/s6/1.2/) | FYSETC | GPL-2.0 | Altium |
 | [Stealthburner Toolhead Board one piece, rev 4](hartk/stealthburner-toolhead/one-piece-rev-4/) | hartk1213 | GPL-3.0 | Gerber |
 | [Sanguinololu 1.1](joem/sanguinololu/1.1/) | Joem (Joe Mosfet) | GPL-3.0 | Eagle |
+| [Voron Leviathan 1.2](ldo/leviathan/1.2/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
 | [Voron Leviathan 1.3](ldo/leviathan/1.3/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
+| [Leviathan extension board](ldo/leviathan/ext/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
+| [Leviathan extension board template](ldo/leviathan/ext-template/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
 | [MakerBot Generation 4 electronics Extruder Controller 3.6](makerbot/gen4/extruder-controller-3.6/) | MakerBot | GPL-2.0 | Eagle |
 | [MakerBot Generation 4 electronics Motherboard 2.4](makerbot/gen4/motherboard-2.4/) | MakerBot | GPL-2.0 | Eagle |
 | [MakerBot Generation 4 electronics Stepper Driver 3.3](makerbot/gen4/stepper-driver-3.3/) | MakerBot | GPL-2.0 | Eagle |
@@ -43,6 +46,8 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Generation 6 electronics](mendel-parts/gen6/) | Camiel (lead developer) | GPL-2.0 | Eagle |
 | [Brainwave](metrix/brainwave/) | unrepentantgeek (Metrix Create:Space) | GPL | Eagle |
 | [Printrboard F6](printrbot/printrboard-f/) | Printrbot | CC BY-SA 3.0 | Eagle |
+| [Printrboard G2 3c](printrbot/printrboard-g2/3c/) | Printrbot | Not stated. Printrbot published these files on GitHub. | DipTrace |
+| [Printrboard G2 power board 1.2](printrbot/printrboard-g2/power-board-1.2/) | Printrbot | Not stated. Printrbot published these files on GitHub. | DipTrace |
 | [Extrudrboard (add-on for the Printrboard) B](printrbot/printrboard/extrudrboard/) | Laine Walker-Avina (lwalkera) | CC BY-SA 3.0 | Eagle |
 | [Buddy 1.0.0](prusa/buddy/1.0.0/) | Prusa Research | CC BY-SA 4.0 | KiCad |
 | [RepRap Generation 3 electronics Extruder Controller 2.2](reprap/gen3/extruder-controller-2.2/) | Zach Smith (RepRap Research Foundation and MakerBot Industries) | GPL-2.0 | Eagle |

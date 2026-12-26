@@ -2,6 +2,7 @@
   "board": {
     "design_settings": {
       "rules": {
+        "min_copper_edge_clearance": 0.455384,
         "min_via_annular_width": 0.0635
       }
     }

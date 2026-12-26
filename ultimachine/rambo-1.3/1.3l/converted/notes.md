@@ -11,6 +11,7 @@ Converted from the Eagle board by Dutchman Electronics 0.5.0.
 - 552 keep-out drawings were left out, so keep-out areas are not checked.
 - Solder mask or paste openings of some pads are assumed or missing. Check them before you order boards or a stencil.
 - The maker's own file has places where different nets touch or are joined (1 note). Check them before you make the board.
+- Some pieces of copper connect to nothing, as in the saved file.
 - Some pads have no pad number.
 - Some drawing items on silkscreen, glue or documentation layers were left out.
 - Text uses another font, so labels can look a little different.

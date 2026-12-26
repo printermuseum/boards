@@ -1,0 +1,2414 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "11.0")
+	(uuid "0977265a-a4a8-4fd8-bbbb-1a2609356117")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Power Board V1.2-import-syms:+12V_r1800000"
+			(power global)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+12V_r1800000_1_0"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 3.81 0 180)
+					(length 3.81)
+					(name "+12V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "+12V_r1800000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Power Board V1.2-import-syms:0.250_ Male Quick Conn_r2700000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "0.250\" Male Quick Conn"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0.250_ Male Quick Conn_r2700000_1_0"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -1.27) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 1.27 3.81 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 3.81 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "0.250_ Male Quick Conn_r2700000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Power Board V1.2-import-syms:0.250_ Male Quick Conn_r900000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "0.250\" Male Quick Conn"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0.250_ Male Quick Conn_r900000_1_0"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -1.27 -3.81 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -3.81 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "0.250_ Male Quick Conn_r900000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Power Board V1.2-import-syms:Blade Fuse Clip_r900000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Blade Fuse Clip"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Blade Fuse Clip_r900000_1_0"
+				(polyline
+					(pts
+						(xy 0 5.08) (xy -1.27 5.08)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 5.08)
+					(mid 2.54 2.54)
+					(end 0 0)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.08)
+					(mid -2.54 -2.54)
+					(end 0 0)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08) (xy 1.27 -5.08)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -8.89 90)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -8.89 90)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 8.89 270)
+					(length 3.81)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 8.89 270)
+					(length 3.81)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "Blade Fuse Clip_r900000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Power Board V1.2-import-syms:DC Power Jack_r2700000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "DC Power Jack"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DC Power Jack_r2700000_1_0"
+				(polyline
+					(pts
+						(xy -4.445 -4.445) (xy -4.445 1.905)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 3.175) (xy -4.445 4.445)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 3.175) (xy -4.445 1.905)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -0.635) (xy -4.445 -1.905) (xy -1.905 -3.175)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy -4.445 -1.905)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -4.445) (xy -0.635 -1.905)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -3.175) (xy 1.905 -4.445)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -4.445) (xy 3.175 -4.445)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -3.175) (xy 2.54 3.175)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 3.81 3.175)
+					(mid 2.54 3.175)
+					(end 2.54 3.048)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -4.445) (xy 4.445 -4.445)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -3.175) (xy 3.81 3.175)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -3.175) (xy 1.905 -3.175)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -3.175) (xy 4.445 -4.445)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 3.175 -8.255 90)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -0.635 -8.255 90)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.255 -4.445 0)
+					(length 3.81)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "DC Power Jack_r2700000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Power Board V1.2-import-syms:GND"
+			(power global)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_1_0"
+				(polyline
+					(pts
+						(xy -1.905 1.016) (xy 1.905 1.016)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.016) (xy 0.508 -1.016)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 4.826 270)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "GND_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Power Board V1.2-import-syms:Molex 6-Pin Pwr"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Molex 6-Pin Pwr"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Molex 6-Pin Pwr_1_0"
+				(polyline
+					(pts
+						(xy -6.35 5.08) (xy -6.35 -5.08)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -6.35 -5.08) (xy 6.35 -5.08)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 5.08) (xy -6.35 5.08)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 -5.08) (xy 6.35 5.08)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "PWR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "PWR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "PWR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 2.54 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -2.54 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "Molex 6-Pin Pwr_1_1")
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 0.7937 19.8458)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00de0aca-2637-4420-9485-2e36719fbf14")
+	)
+	(junction
+		(at -1.7463 -2.6955)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17493122-ad3c-4c6e-a46c-48267fe9c784")
+	)
+	(junction
+		(at -1.1114 37.3101)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a0bafcc-e181-4409-81e1-0a92664e9995")
+	)
+	(junction
+		(at -0.7936 21.5922)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e14f76b-d782-431c-83ea-322025d66851")
+	)
+	(junction
+		(at -0.4763 -2.6955)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "452a1dfc-b23a-43f9-9b13-1cd0c0c04b8e")
+	)
+	(junction
+		(at 7.6182 -6.0336)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "458e2452-0a60-4199-90eb-e6b4d041bbea")
+	)
+	(junction
+		(at 7.6182 -8.5736)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f74057c-a4f6-410c-8a7d-c320e73e9818")
+	)
+	(junction
+		(at 36.6725 -6.0336)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9de609b7-44c6-47e2-87e5-a8959bad14b7")
+	)
+	(junction
+		(at 0.1587 41.1205)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e3fde4d-23b7-4c75-8e8f-2a19466d4a62")
+	)
+	(junction
+		(at -21.1177 -2.6955)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b86b7014-8db5-44a3-ab1d-455cdf95ca6b")
+	)
+	(junction
+		(at -0.4763 19.8458)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cbdae132-34eb-4b8e-9ad5-c790dea13391")
+	)
+	(junction
+		(at 36.6725 -8.5736)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d1c1864c-77d5-4487-bb32-c35e49daa63b")
+	)
+	(junction
+		(at 36.99 -0.7904)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da66f2bb-4414-438a-87af-4c90963235b9")
+	)
+	(wire
+		(pts
+			(xy -1.1113 41.1205) (xy 0.1587 41.1205)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08c6208d-87f2-4e9d-981d-02fcfa567277")
+	)
+	(wire
+		(pts
+			(xy -21.1177 -2.5368) (xy -21.1177 -3.8069)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed1d8c1-65f1-482e-9660-46e657376a03")
+	)
+	(wire
+		(pts
+			(xy 31.2751 -6.0336) (xy 36.99 -6.0336)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24de5da7-278d-49db-a80b-440930547af5")
+	)
+	(wire
+		(pts
+			(xy 31.2751 -11.1136) (xy 36.6725 -11.1136)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "320b2a15-b4f7-45e6-af8e-41567e4e81c1")
+	)
+	(wire
+		(pts
+			(xy 1.4286 37.3101) (xy 1.4286 41.1205)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33e525ca-aa50-4509-b59f-a05e88152667")
+	)
+	(wire
+		(pts
+			(xy 1.4286 41.1205) (xy 0.1587 41.1205)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a26d037-c8e6-4704-a083-e416836687c4")
+	)
+	(wire
+		(pts
+			(xy 0.7937 19.8458) (xy -0.4763 19.8458)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48440d28-80b6-4013-8394-374354869aa4")
+	)
+	(wire
+		(pts
+			(xy 7.6182 -8.5736) (xy 7.6182 -6.0336)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "597af230-f2ae-4149-93f9-e44ab19ac8cf")
+	)
+	(wire
+		(pts
+			(xy -17.3077 -2.5368) (xy -21.1177 -2.5368)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a288d88-e653-49c9-ac97-6d741e4668bf")
+	)
+	(wire
+		(pts
+			(xy 0.7937 19.2107) (xy 0.7937 21.2747)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ea9d589-a2a7-4f5f-8967-4ca8f411d51e")
+	)
+	(wire
+		(pts
+			(xy 13.4951 -11.1136) (xy 7.6182 -11.1136)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "611b14e3-9867-4359-bb88-0ee0896e932a")
+	)
+	(wire
+		(pts
+			(xy -32.8672 -0.6316) (xy -32.8672 -2.6955)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68b4550a-7709-4589-939f-c8c894eb513c")
+	)
+	(wire
+		(pts
+			(xy 0.1587 41.1205) (xy 0.1587 42.867)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6978f272-063f-466f-839f-7b98b61eec8a")
+	)
+	(wire
+		(pts
+			(xy 1.7464 21.2747) (xy 1.7464 21.5922)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "799458f0-a2fe-47e9-a1e0-3a5fbc71f238")
+	)
+	(wire
+		(pts
+			(xy -0.7935 21.2747) (xy -0.7935 21.5922)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b8d6d7a-fa06-4d86-860d-c64840fb7f3a")
+	)
+	(wire
+		(pts
+			(xy 0.6325 -2.6955) (xy 0.6325 -6.0336)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80dbccbe-df3c-443d-8e6a-119b85e02289")
+	)
+	(wire
+		(pts
+			(xy -17.3077 -3.8069) (xy -17.3077 -2.5368)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85f65349-04d6-4a34-b7de-dce4917b2a0b")
+	)
+	(wire
+		(pts
+			(xy 0.7937 21.2747) (xy 1.7464 21.2747)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8721e602-4c27-4e5e-8426-1bc2e661f343")
+	)
+	(wire
+		(pts
+			(xy 0.6325 -6.0336) (xy 13.4951 -6.0336)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89c7fd03-eb91-4444-9065-76b2edf514cb")
+	)
+	(wire
+		(pts
+			(xy -0.4763 1.4307) (xy -0.4763 -2.6955)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a47f880-fe4b-42bf-b371-507dedb18a30")
+	)
+	(wire
+		(pts
+			(xy -0.4763 21.2747) (xy -0.7935 21.2747)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9714aaac-45b3-4f74-a23c-d3e12c6f9572")
+	)
+	(wire
+		(pts
+			(xy 36.6725 -8.5736) (xy 36.6725 -6.0336)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99fb9418-b8f8-496a-a6bc-1dedfb2f1bf1")
+	)
+	(wire
+		(pts
+			(xy 36.6725 -11.1136) (xy 36.6725 -8.5736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e463873-b1f3-4884-9ba9-6855aa322af7")
+	)
+	(wire
+		(pts
+			(xy -0.4763 19.2107) (xy -0.4763 21.2747)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2540823-d1dd-4b73-bf24-0aebd19b0fbb")
+	)
+	(wire
+		(pts
+			(xy 31.2751 -8.5736) (xy 36.6725 -8.5736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b65b2641-6d6e-4e13-9b88-6ca7a514f938")
+	)
+	(wire
+		(pts
+			(xy -1.7463 1.4307) (xy -1.7463 -2.6955)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6e28a96-e3c3-45d1-9d3f-774d4f6ba581")
+	)
+	(wire
+		(pts
+			(xy -32.8672 -2.6955) (xy -21.1177 -2.6955)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c32343d7-835b-4e63-934b-6cc92b354cd8")
+	)
+	(wire
+		(pts
+			(xy -1.1113 37.3101) (xy -1.1113 41.1205)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c989de5b-920d-4117-9f34-6237998818a8")
+	)
+	(wire
+		(pts
+			(xy -13.4977 -2.6955) (xy 0.6325 -2.6955)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbac58cb-0097-4dbb-85c7-c3ac11b30419")
+	)
+	(wire
+		(pts
+			(xy 13.4951 -8.5736) (xy 7.6182 -8.5736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df36cc53-4510-4857-86ee-eecee5bd8949")
+	)
+	(wire
+		(pts
+			(xy 7.6182 -11.1136) (xy 7.6182 -8.5736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e03bf0ba-d8ed-4935-92ee-7395493e3a42")
+	)
+	(wire
+		(pts
+			(xy 36.99 -6.0336) (xy 36.99 -0.7903)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5082107-3473-43a6-8638-8b82cb8c5be3")
+	)
+	(wire
+		(pts
+			(xy -13.4977 -3.8069) (xy -13.4977 -2.6955)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fae91a3e-647b-4ba5-8f65-968fe5a52dfb")
+	)
+	(symbol
+		(lib_id "Power Board V1.2-import-syms:Blade Fuse Clip_r900000")
+		(at -0.4763 10.3207 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "076e6c7f-157c-47aa-89fd-e4062c3ea337")
+		(property "Reference" "F"
+			(at -4.1573 10.3207 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 3.2047 10.3207 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Blade Fuse Clip"
+			(at -0.4763 10.3207 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.memoryprotectiondevices.com/datasheets/BK-6011-datasheet.pdf"
+			(at -0.4763 10.3207 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -0.4763 10.3207 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "Blade Fuse Clip"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2fb7e2cf-8cfe-43bb-a94b-41c239a1d62b")
+		)
+		(pin "2"
+			(uuid "915d6832-f253-4f88-9e5d-b8c215444649")
+		)
+		(pin "3"
+			(uuid "118267bc-9b3c-4257-be32-0604da55efba")
+		)
+		(pin "4"
+			(uuid "2002445a-08f2-4ccc-9e5a-44acda275ef0")
+		)
+		(instances
+			(project "Power_Board_V1.2"
+				(path "/d9de3c7a-4f4c-4df1-bdb3-615155686a0e"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+			(project "Power_Board_V1.2"
+				(path "/fb23582e-bd12-4f06-96a8-de0200f978e9"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power Board V1.2-import-syms:GND")
+		(at -32.8672 4.1944 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a1a6745-13fc-4727-92f1-caa9fd1dd69b")
+		(property "Reference" "NetPort"
+			(at -32.8672 2.0374 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at -32.8672 6.3514 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -32.8672 4.1944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -32.8672 4.1944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -32.8672 4.1944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "234823d1-8141-48b7-b46c-91e66454f67d")
+		)
+		(instances
+			(project "Power_Board_V1.2"
+				(path "/d9de3c7a-4f4c-4df1-bdb3-615155686a0e"
+					(reference "NetPort10")
+					(unit 1)
+				)
+			)
+			(project "Power_Board_V1.2"
+				(path "/fb23582e-bd12-4f06-96a8-de0200f978e9"
+					(reference "NetPort10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power Board V1.2-import-syms:DC Power Jack_r2700000")
+		(at -16.6727 -12.0619 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "62ea3cf7-7e01-4ddd-88d8-20fb6ab3b442")
+		(property "Reference" "U"
+			(at -16.6727 -17.6479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at -16.6727 -6.4759 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DC Power Jack"
+			(at -16.6727 -12.0619 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.cui.com/product/resource/pj-002a.pdf"
+			(at -16.6727 -12.0619 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -16.6727 -12.0619 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "DC Power Jack"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4a8693d-ea3a-40ea-860d-0ecd25aa2c56")
+		)
+		(pin "2"
+			(uuid "55714bd8-ac53-492a-8b4f-ca9e5f15c9ba")
+		)
+		(pin "3"
+			(uuid "c59c1af2-bd44-4564-9fb5-61d5e5fc5c70")
+		)
+		(instances
+			(project "Power_Board_V1.2"
+				(path "/d9de3c7a-4f4c-4df1-bdb3-615155686a0e"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+			(project "Power_Board_V1.2"
+				(path "/fb23582e-bd12-4f06-96a8-de0200f978e9"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power Board V1.2-import-syms:+12V_r1800000")
+		(at 0.1587 46.677 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bfbbdd40-516c-4eea-a960-507decad1582")
+		(property "Reference" "NetPort"
+			(at 0.1587 45.536 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 0.1587 47.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.1587 46.677 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0.1587 46.677 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0.1587 46.677 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b381815c-6468-428d-9e6e-7649b3dfa899")
+		)
+		(instances
+			(project "Power_Board_V1.2"
+				(path "/d9de3c7a-4f4c-4df1-bdb3-615155686a0e"
+					(reference "NetPort13")
+					(unit 1)
+				)
+			)
+			(project "Power_Board_V1.2"
+				(path "/fb23582e-bd12-4f06-96a8-de0200f978e9"
+					(reference "NetPort13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power Board V1.2-import-syms:0.250_ Male Quick Conn_r900000")
+		(at 0.1586 33.5001 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4542041-5f87-46b0-9cab-92472de73e55")
+		(property "Reference" "U"
+			(at 0.1586 31.0891 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0.1586 35.9111 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "0.250\" Male Quick Conn"
+			(at 0.1586 33.5001 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0.1586 33.5001 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0.1586 33.5001 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "0.250\" Male Quick Conn"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ac519b63-b66a-43b0-aeb3-c0f7a65ded89")
+		)
+		(pin "2"
+			(uuid "8ac07a82-b960-4c85-b2bf-6b38eb93809e")
+		)
+		(instances
+			(project "Power_Board_V1.2"
+				(path "/d9de3c7a-4f4c-4df1-bdb3-615155686a0e"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+			(project "Power_Board_V1.2"
+				(path "/fb23582e-bd12-4f06-96a8-de0200f978e9"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power Board V1.2-import-syms:Molex 6-Pin Pwr")
+		(at 22.3851 -8.5736 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ea6e33be-25a4-4fe2-930b-0ffb6276f8d5")
+		(property "Reference" "U"
+			(at 22.3851 -14.7946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 22.3851 -2.3526 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Molex 6-Pin Pwr"
+			(at 22.3851 -8.5736 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.molex.com/pdm_docs/sd/039301062_sd.pdf"
+			(at 22.3851 -8.5736 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 22.3851 -8.5736 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "Molex 6-Pin Pwr"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72178860-c64f-41e2-bc29-4b9a8a26f416")
+		)
+		(pin "2"
+			(uuid "2a7d6cba-d78f-4f9e-b85b-c76b58c7e839")
+		)
+		(pin "3"
+			(uuid "1ce5e03b-13dc-4dbf-a010-572f76e823ed")
+		)
+		(pin "4"
+			(uuid "f092ccbb-ff6a-4a14-a599-911eb3d404eb")
+		)
+		(pin "5"
+			(uuid "3a12be57-9f25-463e-b854-af1e0a1c95dc")
+		)
+		(pin "6"
+			(uuid "a125f93e-99a7-477d-bbdd-00ecad553b7e")
+		)
+		(instances
+			(project "Power_Board_V1.2"
+				(path "/d9de3c7a-4f4c-4df1-bdb3-615155686a0e"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+			(project "Power_Board_V1.2"
+				(path "/fb23582e-bd12-4f06-96a8-de0200f978e9"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power Board V1.2-import-syms:0.250_ Male Quick Conn_r2700000")
+		(at 0.4764 25.4022 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f768f3f1-d584-4b36-a403-0bf589018931")
+		(property "Reference" "U"
+			(at 0.4764 22.9912 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0.4764 27.8132 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "0.250\" Male Quick Conn"
+			(at 0.4764 25.4022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0.4764 25.4022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0.4764 25.4022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "0.250\" Male Quick Conn"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec679327-a3e6-41fb-a94b-2f0008758a8d")
+		)
+		(pin "2"
+			(uuid "d474555f-c78e-435e-a671-0a028361c9b8")
+		)
+		(instances
+			(project "Power_Board_V1.2"
+				(path "/d9de3c7a-4f4c-4df1-bdb3-615155686a0e"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+			(project "Power_Board_V1.2"
+				(path "/fb23582e-bd12-4f06-96a8-de0200f978e9"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power Board V1.2-import-syms:GND")
+		(at 36.99 4.0356 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fae41e22-96c4-40a3-8dfc-5b2e4699798c")
+		(property "Reference" "NetPort"
+			(at 36.99 1.8786 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 36.99 6.1926 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.99 4.0356 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.99 4.0356 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 36.99 4.0356 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b839be5e-8218-48f7-929e-9e97e3f8ffeb")
+		)
+		(instances
+			(project "Power_Board_V1.2"
+				(path "/d9de3c7a-4f4c-4df1-bdb3-615155686a0e"
+					(reference "NetPort7")
+					(unit 1)
+				)
+			)
+			(project "Power_Board_V1.2"
+				(path "/fb23582e-bd12-4f06-96a8-de0200f978e9"
+					(reference "NetPort7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "3")
+		)
+	)
+	(embedded_fonts no)
+)

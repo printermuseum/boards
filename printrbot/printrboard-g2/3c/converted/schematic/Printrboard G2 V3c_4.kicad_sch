@@ -1,0 +1,6104 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "11.0")
+	(uuid "7ed1f537-5c28-4047-9c15-087b91c98bad")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Printrboard G2 V3c-import-syms:+3.3V"
+			(power global)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3V_1_0"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 3.81 0 180)
+					(length 3.81)
+					(name "+5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:4 header polarized_r1800000"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "4 header polarized_r1800000_1_0"
+				(polyline
+					(pts
+						(xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 3.81) (xy -5.08 3.81)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 3.81) (xy 1.905 2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy -5.08 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy 1.905 0)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -1.27) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -3.81) (xy -5.08 -3.81)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 5.08) (xy 0.635 3.81)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 2.54) (xy 0.635 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 0) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -2.54) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -2.54) (xy 0.635 -3.81)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -5.08) (xy 0.635 -3.81)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -5.08) (xy -5.08 -5.08)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -8.89 -3.81 0)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -1.27 0)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 1.27 0)
+					(length 3.81)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 3.81 0)
+					(length 3.81)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "4 header polarized_r1800000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:CAP_0402_r2700000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CAP_0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CAP_0402_r2700000_1_0"
+				(polyline
+					(pts
+						(xy -1.905 0.3303) (xy 1.905 0.3303)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 0.3303)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.3046) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.9106 -0.9443)
+					(mid 0 -0.3046)
+					(end 1.9106 -0.944)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "CAP_0402_r2700000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:CAP_0402_r900000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CAP_0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CAP_0402_r900000_1_0"
+				(arc
+					(start 1.9106 0.9443)
+					(mid 0 0.3046)
+					(end -1.9106 0.944)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.3046) (xy 0 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -0.3303)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -0.3303) (xy -1.905 -0.3303)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "CAP_0402_r900000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:CAP_0603_r2700000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CAP_0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CAP_0603_r2700000_1_0"
+				(polyline
+					(pts
+						(xy -1.905 0.3303) (xy 1.905 0.3303)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 0.3303)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.3046) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.9106 -0.9443)
+					(mid 0 -0.3046)
+					(end 1.9106 -0.944)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "CAP_0603_r2700000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:DRV8825 v2"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "HTTSOP-28 PowerPad"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DRV8825 v2_1_0"
+				(rectangle
+					(start -10.9537 20.2406)
+					(end 10.9537 -20.0819)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 14.7637 11.0331 180)
+					(length 3.81)
+					(name "CP1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 14.7637 8.8106 180)
+					(length 3.81)
+					(name "CP2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.7462 24.0506 270)
+					(length 3.81)
+					(name "VCP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.8737 24.0506 270)
+					(length 3.81)
+					(name "VMA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 14.7637 2.4606 180)
+					(length 3.81)
+					(name "AOUT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 14.7637 -2.3019 180)
+					(length 3.81)
+					(name "ISENA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 14.7637 -0.0794 180)
+					(length 3.81)
+					(name "AOUT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 14.7637 -9.9219 180)
+					(length 3.81)
+					(name "BOUT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 14.7637 -12.4619 180)
+					(length 3.81)
+					(name "ISENB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 14.7637 -7.3818 180)
+					(length 3.81)
+					(name "BOUT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.7312 24.0506 270)
+					(length 3.81)
+					(name "VMB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.7787 24.0506 270)
+					(length 3.81)
+					(name "AVREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.2387 24.0506 270)
+					(length 3.81)
+					(name "BVREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.3337 -23.8919 90)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -0.7937 24.0506 270)
+					(length 3.81)
+					(name "V3P3OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 11.0331 0)
+					(length 3.81)
+					(name "~RESET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 8.4931 0)
+					(length 3.81)
+					(name "~SLEEP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 5.9531 0)
+					(length 3.81)
+					(name "~FAULT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 -14.0494 0)
+					(length 3.81)
+					(name "DECAY"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 -4.2069 0)
+					(length 3.81)
+					(name "DIR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 0.8731 0)
+					(length 3.81)
+					(name "~ENABLE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 -1.9843 0)
+					(length 3.81)
+					(name "STEP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 14.7637 13.8906 180)
+					(length 3.81)
+					(name "nc"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 -7.3818 0)
+					(length 3.81)
+					(name "MODE0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 -9.6044 0)
+					(length 3.81)
+					(name "MODE1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 -11.8268 0)
+					(length 3.81)
+					(name "MODE2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -14.7637 3.4131 0)
+					(length 3.81)
+					(name "~HOME"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0.1587 -24.0506 90)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.3337 -23.8982 90)
+					(length 3.81)
+					(name "PPAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "DRV8825 v2_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:GND"
+			(power global)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_1_0"
+				(polyline
+					(pts
+						(xy -1.905 1.016) (xy 1.905 1.016)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.016) (xy 0.508 -1.016)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 4.826 270)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "GND_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:M2_Vref"
+			(power global)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M2_Vref_1_0"
+				(rectangle
+					(start 1.9037 1.905)
+					(end -1.9037 -1.905)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 5.7137 0 180)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "M2_Vref_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:RES_0402_r1800000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "RES_0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RES_0402_r1800000_1_0"
+				(polyline
+					(pts
+						(xy -3.175 1.27) (xy -3.81 0)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -1.27) (xy -3.175 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 1.27) (xy -1.905 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -1.27) (xy -0.635 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 1.27) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -1.27) (xy 1.905 1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 0) (xy 3.175 -1.27)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "RES_0402_r1800000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:RES_0402_r900000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "RES_0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RES_0402_r900000_1_0"
+				(polyline
+					(pts
+						(xy -1.27 1.905) (xy 1.27 3.175)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -3.175) (xy 1.27 -1.905)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy -1.27 -3.175)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.175) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0.635) (xy -1.27 1.905)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.905) (xy -1.27 -0.635)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "RES_0402_r900000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:RES_1210_r900000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "RES_1210"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RES_1210_r900000_1_0"
+				(polyline
+					(pts
+						(xy -1.27 1.905) (xy 1.27 3.175)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -3.175) (xy 1.27 -1.905)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy -1.27 -3.175)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.175) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0.635) (xy -1.27 1.905)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.905) (xy -1.27 -0.635)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "RES_1210_r900000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:TP - SMT 0.040 Round_r2700000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SMT TP 0.040 Round"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP - SMT 0.040 Round_r2700000_1_0"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0.4762) (xy 0 -0.7937)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -1.27 2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.635) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0.4762) (xy 0 -0.7937)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy -1.27 -2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -4.445 90)
+					(length 3.81)
+					(name "P1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TP - SMT 0.040 Round_r2700000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:TP - SMT 0.050 Round_r2700000"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SMT TP 0.050 Round"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP - SMT 0.050 Round_r2700000_1_0"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0.4762) (xy 0 -0.7937)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -1.27 2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.635) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0.4762) (xy 0 -0.7937)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy -1.27 -2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -4.445 90)
+					(length 3.81)
+					(name "P1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TP - SMT 0.050 Round_r2700000_1_1")
+			(embedded_fonts no)
+		)
+		(symbol "Printrboard G2 V3c-import-syms:Vmot"
+			(power global)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Vmot_1_0"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 3.81 0 180)
+					(length 3.81)
+					(name "+12V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "Vmot_1_1")
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at -35.6684 -26.8914)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "101b9cec-057b-4573-813a-3fbd90b81ef9")
+	)
+	(junction
+		(at -13.1302 8.8355)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14f8530b-90b6-4fa7-b8c7-8178ddf9ec44")
+	)
+	(junction
+		(at 46.9557 38.7045)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16a76cbe-dc61-4ab0-9aab-dc643e7399ba")
+	)
+	(junction
+		(at -60.8878 -50.7657)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1bea2a0f-73b5-49e9-83c1-a58953610892")
+	)
+	(junction
+		(at 58.936 38.7045)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "286ff7ce-a09f-4c00-8bf4-fc85e84f0dde")
+	)
+	(junction
+		(at 46.9557 -6.2648)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fab0776-789a-4b62-8f98-ef1cd15a7529")
+	)
+	(junction
+		(at 14.9954 -6.2648)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39de6883-d7d2-4c84-a58a-ff2f1d8efff0")
+	)
+	(junction
+		(at 29.6418 1.3551)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b19a6c7-71f9-4595-83cb-105cf7189d4c")
+	)
+	(junction
+		(at 19.7387 -3.7248)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "445b4253-a36e-420f-9cdb-e6e2c38b5efd")
+	)
+	(junction
+		(at -35.6726 -25.137)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "49d0b322-835d-4480-b3b6-7313b191f17a")
+	)
+	(junction
+		(at -33.1326 -25.137)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50654b97-36ad-42c5-a29a-f7e926da5e53")
+	)
+	(junction
+		(at 24.589 -1.1848)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50845245-7097-4a77-b9df-6c26d3081402")
+	)
+	(junction
+		(at -27.7352 22.9642)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "552df118-3b37-4ded-8bea-b8db6014d212")
+	)
+	(junction
+		(at -60.8878 -50.0181)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "567a789b-bb0f-4608-9308-3896a8266691")
+	)
+	(junction
+		(at -13.1302 1.2155)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ae2dd87-4ad9-472f-8b0f-2dac78ee8225")
+	)
+	(junction
+		(at -13.1302 11.3755)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "613e5e78-a17f-4cdd-b723-cc7f4d65e3a7")
+	)
+	(junction
+		(at -42.6576 12.963)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8af61b2d-6414-45ef-b7f6-9286f5c24ed7")
+	)
+	(junction
+		(at 70.9177 -1.1848)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "965e1aa1-8dab-4e73-a31d-1933027b11d3")
+	)
+	(junction
+		(at 58.936 -3.7248)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99010f92-f08e-4658-8aef-006d4a762094")
+	)
+	(junction
+		(at -27.7351 24.549)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9bb0d412-8da3-4c52-a5cb-664650dfafd4")
+	)
+	(junction
+		(at 70.9177 38.7045)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a79b46e1-df06-46bc-8962-0c496ada494f")
+	)
+	(junction
+		(at -11.0737 38.7045)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "adf1a621-920f-4221-b39f-dcbe82480129")
+	)
+	(junction
+		(at 88.805 1.3552)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0d81024-6bfb-4870-845f-0b64df83635e")
+	)
+	(junction
+		(at -31.2253 24.549)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb4fc18e-b845-44ce-b980-93b5ad3a50e0")
+	)
+	(junction
+		(at -1.37 38.7045)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d1f613f7-b25e-492f-9ea7-3988e5de78f6")
+	)
+	(junction
+		(at -19.1627 -25.137)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d52f4a83-299a-4120-8e49-0d58d4d8225c")
+	)
+	(junction
+		(at 82.3152 1.3551)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1ba0474-6d97-4f08-84f0-45f84c5603f0")
+	)
+	(junction
+		(at -16.4272 -45.4671)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6612adb-29e0-4b74-addc-03dbff1f3a9e")
+	)
+	(junction
+		(at -61.8353 12.9629)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fadf7a24-e9ec-4c9b-9c84-fc5f9b40d096")
+	)
+	(wire
+		(pts
+			(xy -19.1627 -24.9862) (xy -19.1627 -25.137)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04373d7a-5adf-4d6f-8055-d4fd941cf16c")
+	)
+	(wire
+		(pts
+			(xy 70.9177 24.0038) (xy 70.9177 38.7045)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d82062c-92fe-41ce-a554-d39990c3c5c0")
+	)
+	(wire
+		(pts
+			(xy -64.1882 -50.7657) (xy -35.6684 -50.7657)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11a4534c-edec-4eb4-af5e-dce6a34ca487")
+	)
+	(wire
+		(pts
+			(xy -11.0737 11.3754) (xy -11.0737 16.6112)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1373228a-3b2e-4240-b42a-a99481db987c")
+	)
+	(wire
+		(pts
+			(xy -11.0737 38.7045) (xy -1.37 38.7045)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a732438-84ba-47cd-857c-17297d98d6d9")
+	)
+	(wire
+		(pts
+			(xy -13.1302 -12.1195) (xy -7.8866 -12.1195)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1af61964-6c21-4b8e-b49e-451a6e9187b5")
+	)
+	(wire
+		(pts
+			(xy -16.3722 -24.9862) (xy -19.1627 -24.9862)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "203d50f1-5549-4910-8a51-2d2d454bfa17")
+	)
+	(wire
+		(pts
+			(xy 24.589 -1.007) (xy -13.1301 -1.007)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22e64583-c813-4575-8ac9-602206d2a636")
+	)
+	(wire
+		(pts
+			(xy -61.8353 -9.5795) (xy -42.6576 -9.5795)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a82eaf2-95f2-4195-a516-5b82ac064807")
+	)
+	(wire
+		(pts
+			(xy 82.3152 38.7045) (xy 82.3152 23.2467)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b544f30-2078-4238-820c-cbedded57eb5")
+	)
+	(wire
+		(pts
+			(xy -60.8878 -41.5011) (xy -60.8878 -39.8581)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b993062-d5db-4597-a700-8e142843e198")
+	)
+	(wire
+		(pts
+			(xy -35.6727 -26.8914) (xy -35.6727 -25.137)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b9e191c-ae05-437a-974e-3e2b87138dfa")
+	)
+	(wire
+		(pts
+			(xy -28.6843 -68.9534) (xy -36.4377 -68.9534)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3342247e-1e46-4a76-b37e-a46190a0aa10")
+	)
+	(wire
+		(pts
+			(xy -7.8007 -5.4488) (xy -7.8007 -9.897)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3569c0df-edea-4852-af3c-5afdf9927346")
+	)
+	(wire
+		(pts
+			(xy -27.7351 24.549) (xy -27.7351 22.9642)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39c2c904-694b-4bd0-b37e-208394b1df69")
+	)
+	(wire
+		(pts
+			(xy -13.1301 11.3754) (xy -11.0737 11.3754)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ae54da0-20d3-4853-a827-4a6c58d7c957")
+	)
+	(wire
+		(pts
+			(xy 19.7387 8.8354) (xy -13.1301 8.8354)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d2ee240-78c3-4a22-8a29-ee5001081e1b")
+	)
+	(wire
+		(pts
+			(xy -24.0843 -44.1837) (xy -24.0843 -45.4671)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d32867f-3f82-497c-a236-fbc76575364d")
+	)
+	(wire
+		(pts
+			(xy -35.6684 -26.8914) (xy -35.6684 -50.7657)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dc8039d-4c16-4f9b-86b5-5e3f62e596e9")
+	)
+	(wire
+		(pts
+			(xy -13.1301 1.2154) (xy -1.37 1.2154)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41d880d2-7f6f-451c-ad97-b0163bb7fb12")
+	)
+	(wire
+		(pts
+			(xy -31.2253 22.8054) (xy -31.2253 44.5714)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42738fe9-0f20-4cea-b086-213130e21008")
+	)
+	(wire
+		(pts
+			(xy 19.7387 -17.0478) (xy 19.7387 8.8354)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42e39a7d-39a3-48bd-8784-0a65e758ff24")
+	)
+	(wire
+		(pts
+			(xy 46.9557 13.9658) (xy 46.9557 -6.2648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48412066-7451-4359-ac73-0d04db3d843f")
+	)
+	(wire
+		(pts
+			(xy -11.0737 38.7045) (xy -11.0737 31.8512)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48a25157-2338-47bc-a43e-3cef6b8bfecc")
+	)
+	(wire
+		(pts
+			(xy -28.6876 -53.2078) (xy -28.6876 -25.137)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dc00e21-b742-4dae-bd52-0f60f69f12ed")
+	)
+	(wire
+		(pts
+			(xy -1.37 38.7045) (xy -1.37 32.0129)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f5a7e74-e5ce-4f95-9881-a00a91ee5337")
+	)
+	(wire
+		(pts
+			(xy 29.6418 1.5278) (xy 6.9136 1.5278)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5437a23c-34ba-4fd5-8a45-745812739ec7")
+	)
+	(wire
+		(pts
+			(xy -61.8353 -10.4933) (xy -61.8353 -9.5795)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d7c2b7-e859-4dd9-9657-29009fc68c48")
+	)
+	(wire
+		(pts
+			(xy 24.589 -17.0478) (xy 24.589 -1.007)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cf29f1c-da4e-4271-9cb5-c3dae54fe857")
+	)
+	(wire
+		(pts
+			(xy 46.9557 24.1258) (xy 46.9557 38.7045)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dedd68d-03f1-425c-b17e-fc552fb1e12d")
+	)
+	(wire
+		(pts
+			(xy -27.7351 24.549) (xy -24.5602 24.549)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67db1164-4f4b-4de4-896a-61558798087d")
+	)
+	(wire
+		(pts
+			(xy 88.805 1.3551) (xy 29.6418 1.3551)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e9eab3d-1f83-4882-aa84-328e80a3dc05")
+	)
+	(wire
+		(pts
+			(xy -7.8866 -12.1195) (xy -7.8866 -15.6088)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f10abd8-e2bd-45a0-aade-268155c9e481")
+	)
+	(wire
+		(pts
+			(xy -60.9076 -50.0181) (xy -60.8878 -50.0181)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fee42d5-0cd9-4050-9d7e-60add159306c")
+	)
+	(wire
+		(pts
+			(xy -7.8007 -9.897) (xy -13.1302 -9.897)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c85ba37-04e4-4bd9-9616-ec21179f8cd6")
+	)
+	(wire
+		(pts
+			(xy 58.936 24.1766) (xy 58.936 38.7045)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f7b9b2f-482d-490c-9749-6ba6670efb50")
+	)
+	(wire
+		(pts
+			(xy 88.805 -6.2648) (xy 14.9954 -6.2648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8492312c-7b6b-4fe2-9de6-19a54f7ff3b7")
+	)
+	(wire
+		(pts
+			(xy -60.8878 -50.7657) (xy -60.8878 -50.0181)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88b87924-c0e4-42fd-91a3-57b9cf1ac267")
+	)
+	(wire
+		(pts
+			(xy 6.9136 1.5278) (xy 6.9136 -3.547)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c63994f-fa5e-4d68-b16e-73de0220285d")
+	)
+	(wire
+		(pts
+			(xy -16.4272 -51.3613) (xy -16.4272 -45.4671)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93ac4fc8-a000-4426-8ee3-ca560d48a4d0")
+	)
+	(wire
+		(pts
+			(xy 14.9954 6.2954) (xy -13.1301 6.2954)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98006e8a-c48b-429e-9d8d-53633156e363")
+	)
+	(wire
+		(pts
+			(xy -42.6576 12.9629) (xy -61.8353 12.9629)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9960a26e-9652-4198-b4fd-5e7dc842e5c7")
+	)
+	(wire
+		(pts
+			(xy -24.5602 24.549) (xy -24.5602 22.8118)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a949fd4-21dc-4088-8da7-e0bd2875516b")
+	)
+	(wire
+		(pts
+			(xy -16.3722 -45.4671) (xy -16.3722 -24.9862)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f212e52-c31c-4a8a-96bd-17aae8960c89")
+	)
+	(wire
+		(pts
+			(xy -1.37 1.2154) (xy -1.37 16.7729)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a062ce59-fbc3-446e-9f93-4f986c3c07a6")
+	)
+	(wire
+		(pts
+			(xy 70.9177 13.8438) (xy 70.9177 -1.1848)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b240b9fb-4cd1-489f-a955-c6744177c65e")
+	)
+	(wire
+		(pts
+			(xy 6.9136 -3.547) (xy -13.1301 -3.547)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3801f12-56b8-4f0f-82dc-f7b6b36c998b")
+	)
+	(wire
+		(pts
+			(xy 14.9954 -17.0478) (xy 14.9954 6.2954)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3c42b72-6ac5-4b1d-89a4-79e48a09f042")
+	)
+	(wire
+		(pts
+			(xy -19.1627 -25.137) (xy -22.0202 -25.137)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b50f741a-bd24-4776-88a8-7efb7b16ec26")
+	)
+	(wire
+		(pts
+			(xy 82.3152 13.0867) (xy 82.3152 1.3551)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc97bbb3-4e05-463a-9043-d50147470f30")
+	)
+	(wire
+		(pts
+			(xy -24.0843 -26.8914) (xy -24.0843 -34.0237)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdfcf749-a23f-4c9c-8eb9-b25c989e2b93")
+	)
+	(wire
+		(pts
+			(xy -61.8353 15.4733) (xy -61.8353 12.9629)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be6cc2bb-5ae4-4f5b-8d28-6217da12ee4d")
+	)
+	(wire
+		(pts
+			(xy 88.805 -1.1848) (xy 24.589 -1.1848)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf098bf2-a68d-4264-91e2-c858552eba22")
+	)
+	(wire
+		(pts
+			(xy -7.8866 -15.6088) (xy -2.4755 -15.6088)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0a886f4-df91-45bd-97cc-3085f10dc122")
+	)
+	(wire
+		(pts
+			(xy -26.1477 -25.137) (xy -26.1477 -26.8914)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1670d0e-8cc1-4c19-bd6d-0377b9c52311")
+	)
+	(wire
+		(pts
+			(xy -28.6843 -63.3678) (xy -28.6843 -68.9534)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2415ecb-e851-4bc0-94bc-9a8634df7d42")
+	)
+	(wire
+		(pts
+			(xy 58.936 14.0166) (xy 58.936 -3.7248)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c27e959b-6353-4883-9c0c-5285ce5161de")
+	)
+	(wire
+		(pts
+			(xy -26.1477 -26.8914) (xy -24.0843 -26.8914)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3bab180-1228-4249-aefb-c2fc02e8125c")
+	)
+	(wire
+		(pts
+			(xy -84.328 -50.7657) (xy -79.4282 -50.7657)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc204202-57df-4a31-ae30-660be1c94590")
+	)
+	(wire
+		(pts
+			(xy -61.8353 12.9629) (xy -61.8353 5.7496)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd5caa56-f3ce-46c2-9eda-1a3354a9603b")
+	)
+	(wire
+		(pts
+			(xy -61.8353 38.7045) (xy -11.0737 38.7045)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdff9669-7443-46d7-a38a-a616441a9943")
+	)
+	(wire
+		(pts
+			(xy -33.1327 -26.8914) (xy -35.6727 -26.8914)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3b2aa0a-476c-4154-b8fc-d20f4263e6c0")
+	)
+	(wire
+		(pts
+			(xy -31.2253 24.549) (xy -27.7351 24.549)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6b2796b-abf1-4599-a3f4-662d01efd82a")
+	)
+	(wire
+		(pts
+			(xy -61.8353 30.7133) (xy -61.8353 38.7045)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df03649c-164c-42ab-bf5c-f32410dc6061")
+	)
+	(wire
+		(pts
+			(xy -2.4755 -5.4488) (xy -7.8007 -5.4488)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e34cb3f9-ba86-4be6-9f6c-2da53925b531")
+	)
+	(wire
+		(pts
+			(xy 88.805 -3.7248) (xy 19.7387 -3.7248)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e79bb2b8-88aa-490d-9b5f-b38b04795454")
+	)
+	(wire
+		(pts
+			(xy -1.37 38.7045) (xy 82.3152 38.7045)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8ebea45-50af-4555-8c46-84a7928028d6")
+	)
+	(wire
+		(pts
+			(xy -60.9076 -56.6457) (xy -60.9076 -50.0181)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8fc337f-9584-4e4a-a3c7-09b52815c6eb")
+	)
+	(wire
+		(pts
+			(xy -24.0843 -45.4671) (xy -16.3722 -45.4671)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e96ed5d2-9697-457d-8379-0cf627099929")
+	)
+	(wire
+		(pts
+			(xy -36.4377 -68.9534) (xy -36.4377 -61.5018)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efbf5371-238d-4b9f-a60f-7be560315f51")
+	)
+	(wire
+		(pts
+			(xy -33.1327 -25.137) (xy -33.1327 -26.8914)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f087d0b1-7447-4515-b540-c94fca9383a1")
+	)
+	(wire
+		(pts
+			(xy 29.6418 -17.0478) (xy 29.6418 1.5278)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7042401-5ecd-4e15-9c9c-0d2f2ad5f44c")
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:CAP_0603_r2700000")
+		(at 70.9177 18.9238 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "04d3038f-1c37-4af4-adc2-393d07962c46")
+		(property "Reference" "C"
+			(at 70.9177 16.5128 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10pF 100v"
+			(at 70.9177 21.3348 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAP_0603"
+			(at 70.9177 18.9238 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 70.9177 18.9238 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 70.9177 18.9238 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "CAP_0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd54ab88-2494-412a-89a6-e7fb80c9247c")
+		)
+		(pin "2"
+			(uuid "67531776-8d61-42b0-afe0-130b76ac0113")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "C48")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "C48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:+3.3V")
+		(at -61.8628 -14.3033 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05e8e504-e3ee-4f01-b747-5c7d3554ae52")
+		(property "Reference" "NetPort"
+			(at -61.8628 -15.4443 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at -61.8628 -13.1623 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -61.8628 -14.3033 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -61.8628 -14.3033 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -61.8628 -14.3033 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "090dbc49-6fa8-4cda-8f09-e55665ec982b")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "NetPort65")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "NetPort65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:RES_0402_r1800000")
+		(at -71.8082 -50.7657 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09a4e6a8-a467-4493-af9a-a54a50adcfb8")
+		(property "Reference" "R"
+			(at -71.8082 -53.1767 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.7K"
+			(at -71.8082 -48.3547 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RES_0402"
+			(at -71.8082 -50.7657 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -71.8082 -50.7657 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -71.8082 -50.7657 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "RES_0402"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4be996b7-13ba-4a22-922a-84c26788afdd")
+		)
+		(pin "2"
+			(uuid "a7407b4d-ba8a-43a7-8849-3e426fd89596")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:CAP_0402_r2700000")
+		(at -24.0843 -39.1037 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ad73f84-0231-46e2-9e00-940b03bbac01")
+		(property "Reference" "C"
+			(at -24.0843 -41.5147 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at -24.0843 -36.6927 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAP_0402"
+			(at -24.0843 -39.1037 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -24.0843 -39.1037 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -24.0843 -39.1037 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "CAP_0402"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35aeb424-b27a-40b8-80e2-41695f122330")
+		)
+		(pin "2"
+			(uuid "6702f9f3-a6a6-425a-8842-5e7373dce736")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "C43")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "C43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:CAP_0603_r2700000")
+		(at 46.9557 19.0458 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0fad15b7-060b-45e4-bd80-7f7ac3dbb448")
+		(property "Reference" "C"
+			(at 46.9557 16.6348 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10pF 100v"
+			(at 46.9557 21.4568 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAP_0603"
+			(at 46.9557 19.0458 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.9557 19.0458 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 46.9557 19.0458 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "CAP_0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d74ebd7-41a1-4f05-8434-10c3704ead6c")
+		)
+		(pin "2"
+			(uuid "e9a2003a-f966-4958-94a2-b3b4936cf8cc")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "C46")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "C46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:RES_1210_r900000")
+		(at -1.37 24.3929 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2e9b7839-9d66-4a75-a48b-56c3ffc404d8")
+		(property "Reference" "R"
+			(at -3.781 24.3929 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.15R"
+			(at 1.041 24.3929 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RES_1210"
+			(at -1.37 24.3929 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -1.37 24.3929 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -1.37 24.3929 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "RES_1210"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33ba24f2-b9f8-4d8d-92f5-e72d78bb8166")
+		)
+		(pin "2"
+			(uuid "f2a540b6-2f88-4646-b8cf-e6d44ee4fd0f")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:DRV8825 v2")
+		(at -27.8939 -1.0864 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d09ae86-3405-464f-9d41-680fa096868a")
+		(property "Reference" "U"
+			(at -39.9886 -1.0864 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "DRV8825PWP"
+			(at -15.7992 -1.0864 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HTTSOP-28 PowerPad"
+			(at -27.8939 -1.0864 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -27.8939 -1.0864 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -27.8939 -1.0864 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "DRV8825 v2"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8d65b16-de2e-4b96-ab32-58570aedf4a3")
+		)
+		(pin "2"
+			(uuid "3b404dd1-b458-41a8-a499-bbbb3f6846b5")
+		)
+		(pin "3"
+			(uuid "107036f0-cb08-4ed6-a7c2-154b4f45e6e0")
+		)
+		(pin "4"
+			(uuid "2fa3a936-2990-4a0a-a3d8-ad581f17f861")
+		)
+		(pin "5"
+			(uuid "d2dbd6ed-e952-4bc1-ae0d-45eccccd08f0")
+		)
+		(pin "6"
+			(uuid "5e4337b0-9732-4787-a1fd-a57fbfcb4311")
+		)
+		(pin "7"
+			(uuid "cbafb457-de03-4006-b959-841a3c9c41c5")
+		)
+		(pin "8"
+			(uuid "92281f6a-7d5a-4f70-ae2d-a897579633d0")
+		)
+		(pin "9"
+			(uuid "a42067ec-c865-476c-a70e-0d6f602abc8c")
+		)
+		(pin "10"
+			(uuid "25b5e0ec-5429-4685-afce-5f28a7feaa2b")
+		)
+		(pin "11"
+			(uuid "c7a8b9d0-f756-48ac-8130-3e8e62e92694")
+		)
+		(pin "12"
+			(uuid "a85d2bd1-253f-4159-a9ae-3099ed72e149")
+		)
+		(pin "13"
+			(uuid "2b41fb52-ac9d-4fa1-8f59-89ccc67089a5")
+		)
+		(pin "14"
+			(uuid "2b89724f-7d06-425a-a55f-a4916c93873c")
+		)
+		(pin "15"
+			(uuid "4c307200-bd4e-4180-a358-52b59422ccd8")
+		)
+		(pin "16"
+			(uuid "15c61e12-0527-4a59-b5c7-4033734ba97d")
+		)
+		(pin "17"
+			(uuid "4bdb375e-6e60-4dac-827d-1008dbb0e64c")
+		)
+		(pin "18"
+			(uuid "fc4395b2-78dc-4539-9037-ac3baa327dde")
+		)
+		(pin "19"
+			(uuid "f37b79ad-2fe5-4ab4-b56d-e7f00b534787")
+		)
+		(pin "20"
+			(uuid "51bf40bb-e5da-4b92-ba6a-c58c5bce3d66")
+		)
+		(pin "21"
+			(uuid "98f26ec1-3df9-46c8-b71d-4eb3883e32cd")
+		)
+		(pin "22"
+			(uuid "e396cfaa-b1b5-4724-8be6-324e71867eaa")
+		)
+		(pin "23"
+			(uuid "fb93b95b-2cd1-4ece-92ea-f8efaf3b43a3")
+		)
+		(pin "24"
+			(uuid "f060284b-ddb8-4e1e-a06b-73936ee5b4bb")
+		)
+		(pin "25"
+			(uuid "9ee68b4e-b387-4804-800d-cecd660a166d")
+		)
+		(pin "26"
+			(uuid "80714f95-2b47-45a6-901b-522ae4bf7cf9")
+		)
+		(pin "27"
+			(uuid "3bfc8f4b-0991-412e-ab30-f44acd415c49")
+		)
+		(pin "28"
+			(uuid "708da771-2d0a-4981-a9de-c482bbf6b840")
+		)
+		(pin "29"
+			(uuid "af92ecbb-f0b5-45b6-8399-84ae5bd65beb")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:CAP_0402_r900000")
+		(at -2.4755 -10.5288 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4964092b-dac6-44eb-b09b-5035761d42dd")
+		(property "Reference" "C"
+			(at -2.4755 -12.9398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.01uF"
+			(at -2.4755 -8.1178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAP_0402"
+			(at -2.4755 -10.5288 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -2.4755 -10.5288 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -2.4755 -10.5288 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "CAP_0402"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "648f9ebd-5f18-4650-870d-6b1faa9f2be2")
+		)
+		(pin "2"
+			(uuid "3b1084a6-f430-4716-ad89-db7881e932da")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "C45")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "C45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:TP - SMT 0.050 Round_r2700000")
+		(at 29.6418 -21.4928 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5420fe16-96a2-40b0-a720-5237dd3f3652")
+		(property "Reference" "TP"
+			(at 27.2308 -21.4928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "M3A1"
+			(at 32.0528 -21.4928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SMT TP 0.050 Round"
+			(at 29.6418 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.6418 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 29.6418 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "TP - SMT 0.050 Round"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b0cfe2df-f055-46b0-888b-6c559496db0f")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "TP25")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "TP25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:CAP_0402_r2700000")
+		(at -60.8878 -44.9381 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5fea24b4-41e7-413c-8379-43c2b5021c26")
+		(property "Reference" "C"
+			(at -60.8878 -47.3491 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at -60.8878 -42.5271 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAP_0402"
+			(at -60.8878 -44.9381 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -60.8878 -44.9381 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -60.8878 -44.9381 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "CAP_0402"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b69099e-68ea-4e2b-89fb-d6d075e5f00a")
+		)
+		(pin "2"
+			(uuid "c03965d9-7128-4f93-b370-885cd1853636")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "C44")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "C44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:GND")
+		(at -31.2253 49.3974 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "600db831-d94e-490b-8c36-d6a96d7c6fbe")
+		(property "Reference" "NetPort"
+			(at -31.2253 47.2404 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at -31.2253 51.5544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -31.2253 49.3974 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -31.2253 49.3974 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -31.2253 49.3974 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "908d7055-bb9d-4757-bb46-f7dda19963b0")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "NetPort66")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "NetPort66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:Vmot")
+		(at -16.4272 -55.1713 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85ebf7a8-48e2-4679-8539-543723a087ac")
+		(property "Reference" "NetPort"
+			(at -16.4272 -56.3123 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Vmot"
+			(at -16.4272 -54.0303 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -16.4272 -55.1713 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -16.4272 -55.1713 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -16.4272 -55.1713 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2bf9f9fd-82ce-4237-9781-782cb7f16a64")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "NetPort64")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "NetPort64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:RES_0402_r900000")
+		(at -61.8353 23.0933 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "863c7a1e-4f00-4d83-b6f6-2e547425045e")
+		(property "Reference" "R"
+			(at -64.2463 23.0933 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.7K"
+			(at -59.4243 23.0933 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RES_0402"
+			(at -61.8353 23.0933 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -61.8353 23.0933 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -61.8353 23.0933 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "RES_0402"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88fd24de-a618-4b69-8316-f35aa69dbd74")
+		)
+		(pin "2"
+			(uuid "0d19b527-4c08-4c1f-9539-fbf48649634b")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:TP - SMT 0.050 Round_r2700000")
+		(at 14.9954 -21.4928 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97541a58-41a2-48dd-bbe1-ee464bbda875")
+		(property "Reference" "TP"
+			(at 12.5844 -21.4928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "M3B1"
+			(at 17.4064 -21.4928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SMT TP 0.050 Round"
+			(at 14.9954 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 14.9954 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 14.9954 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "TP - SMT 0.050 Round"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1651317d-e804-4e22-bde0-adc6e1801d99")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "TP28")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "TP28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:CAP_0402_r900000")
+		(at -28.6843 -58.2878 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a751e9c-6dd3-42cf-816f-1e00786b980c")
+		(property "Reference" "C"
+			(at -28.6843 -60.6988 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.47uF"
+			(at -28.6843 -55.8768 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAP_0402"
+			(at -28.6843 -58.2878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -28.6843 -58.2878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -28.6843 -58.2878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "CAP_0402"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cdea1201-592c-4edd-83cd-a3baadf4ac02")
+		)
+		(pin "2"
+			(uuid "a0328818-244e-4eaf-8f97-3b5de4276ed7")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:TP - SMT 0.050 Round_r2700000")
+		(at 19.7387 -21.4928 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac001cbc-ca90-4af8-8bd5-6b6f79074b0e")
+		(property "Reference" "TP"
+			(at 17.3277 -21.4928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "M3B2"
+			(at 22.1497 -21.4928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SMT TP 0.050 Round"
+			(at 19.7387 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.7387 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 19.7387 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "TP - SMT 0.050 Round"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a290b0dd-ab4b-4a86-8991-1e3e8eae3bf0")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "TP27")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "TP27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:RES_1210_r900000")
+		(at -11.0737 24.2312 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aea8e437-a191-4588-9497-aa2bc5df59a2")
+		(property "Reference" "R"
+			(at -13.4847 24.2312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.15R"
+			(at -8.6627 24.2312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RES_1210"
+			(at -11.0737 24.2312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -11.0737 24.2312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -11.0737 24.2312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "RES_1210"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b7450f6-923f-453f-9781-467ceb88d005")
+		)
+		(pin "2"
+			(uuid "85fdb3c7-8c53-4cb7-9bea-2f94a94112f1")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:GND")
+		(at -36.4377 -56.6758 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7d062fe-b6ef-478a-b22b-259fe4e4e418")
+		(property "Reference" "NetPort"
+			(at -36.4377 -58.8328 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at -36.4377 -54.5188 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -36.4377 -56.6758 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -36.4377 -56.6758 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -36.4377 -56.6758 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14f90087-cf4b-48bf-985f-1d290dc7536a")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "NetPort68")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "NetPort68")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:4 header polarized_r1800000")
+		(at 97.695 -2.4548 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6db72f3-8db9-40bb-8030-febc7fa15dfa")
+		(property "Reference" "J"
+			(at 97.695 -8.6758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 97.695 3.7662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.695 -2.4548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.695 -2.4548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 97.695 -2.4548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "4 header polarized"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f928401d-d2a4-47ef-b548-7866329ed423")
+		)
+		(pin "2"
+			(uuid "7116266b-c72a-47c4-9906-9e1744ea1a2f")
+		)
+		(pin "3"
+			(uuid "51e5ae31-38c6-4786-8fc1-7eae4f33fe48")
+		)
+		(pin "4"
+			(uuid "d4d03eda-d017-4f75-8fbd-3bc3e716b257")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:CAP_0603_r2700000")
+		(at 82.3152 18.1667 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c81e6850-6cf1-40cd-a8fc-efa4046315e4")
+		(property "Reference" "C"
+			(at 82.3152 15.7557 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10pF 100v"
+			(at 82.3152 20.5777 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAP_0603"
+			(at 82.3152 18.1667 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.3152 18.1667 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 82.3152 18.1667 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "CAP_0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f0433a6-205d-4d40-bf7a-8cb16a76871c")
+		)
+		(pin "2"
+			(uuid "f2321e8b-7a38-4c47-85df-ba70626bdf61")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "C49")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "C49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:GND")
+		(at -60.9003 -36.6751 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e789609f-31ae-4f9a-8d9c-4185d43c0167")
+		(property "Reference" "NetPort"
+			(at -60.9003 -38.8321 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at -60.9003 -34.5181 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -60.9003 -36.6751 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -60.9003 -36.6751 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -60.9003 -36.6751 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d005f9fd-29d6-40c3-a846-702c634d8a0d")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "NetPort67")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "NetPort67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:TP - SMT 0.040 Round_r2700000")
+		(at -60.9076 -61.0907 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ebd82e73-0679-47e2-b630-d7d3bacc8fb2")
+		(property "Reference" "TP"
+			(at -63.3186 -61.0907 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Vref2"
+			(at -58.4966 -61.0907 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SMT TP 0.040 Round"
+			(at -60.9076 -61.0907 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -60.9076 -61.0907 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -60.9076 -61.0907 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "TP - SMT 0.040 Round"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bbe5888-66d9-4731-90d3-bcacc73460fa")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "TP18")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "TP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:TP - SMT 0.050 Round_r2700000")
+		(at 24.589 -21.4928 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "efa7e517-2177-4e8c-97c9-946c08222a83")
+		(property "Reference" "TP"
+			(at 22.178 -21.4928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "M3A2"
+			(at 27 -21.4928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SMT TP 0.050 Round"
+			(at 24.589 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.589 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 24.589 -21.4928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "TP - SMT 0.050 Round"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cc5d516c-1daf-458d-9652-c4c09ec646e0")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "TP26")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "TP26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:CAP_0603_r2700000")
+		(at 58.936 19.0966 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4123efc-7bf1-4f84-bba1-b7ef9d8198c9")
+		(property "Reference" "C"
+			(at 58.936 16.6856 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10pF 100v"
+			(at 58.936 21.5076 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAP_0603"
+			(at 58.936 19.0966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.936 19.0966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.936 19.0966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "CAP_0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e188369-e9af-4772-a7eb-ffa47dc54953")
+		)
+		(pin "2"
+			(uuid "bdf81a61-2828-4f15-ba0f-45c736ad6a58")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "C47")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "C47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:M2_Vref")
+		(at -90.0417 -50.7332 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9de412a-3a34-4f46-b4e3-bb76356dd7ff")
+		(property "Reference" "NetPort"
+			(at -93.0864 -50.7332 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "M2_Vref"
+			(at -86.997 -50.7332 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at -90.0417 -50.7332 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -90.0417 -50.7332 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -90.0417 -50.7332 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9cd16dc8-8700-4877-9780-020152f2f43f")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "NetPort46")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "NetPort46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printrboard G2 V3c-import-syms:RES_0402_r900000")
+		(at -61.8353 -1.8704 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc6797a1-6edc-4b7d-9d52-9bbb6fca4d09")
+		(property "Reference" "R"
+			(at -64.2463 -1.8704 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.7K"
+			(at -59.4243 -1.8704 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RES_0402"
+			(at -61.8353 -1.8704 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -61.8353 -1.8704 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -61.8353 -1.8704 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" "RES_0402"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94ec56d5-c8c5-40a1-ad3d-b2bc88ec9695")
+		)
+		(pin "2"
+			(uuid "1708bd70-593b-46bc-9cb7-058321f4867c")
+		)
+		(instances
+			(project "Printrboard_G2_V3c"
+				(path "/495988a5-00ef-419c-8e05-99f599e620ea"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+			(project "Printrboard_G2_V3c"
+				(path "/b221a9c8-e1e0-45f1-8923-f7f78f129b33"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "5")
+		)
+	)
+	(embedded_fonts no)
+)
