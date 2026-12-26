@@ -3,6 +3,6 @@
 - Author: Smoothieware contributors
 - Licence: CERN-OHL-S-2.0
 - Source: <https://smoothieware.org/extensions/single-channel-large-mosfet-output>
-- How: The maker's own file is KiCad; nothing was converted. `converted/` holds drawings made from it.
+- How: The maker's own file is KiCad; nothing was converted.
 
 `original/` holds the maker's own files with their names unchanged. `view/` holds a picture and a 3D model.
