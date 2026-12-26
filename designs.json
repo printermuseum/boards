@@ -3763,7 +3763,7 @@
   {
    "id": "ldo/leviathan/ext",
    "parts": [
-    "boards/ldo/leviathan"
+    "boards/ldo/leviathan-extension"
    ],
    "title": "Leviathan extension board",
    "rev": "1.1",
@@ -3832,7 +3832,7 @@
   {
    "id": "ldo/leviathan/ext-template",
    "parts": [
-    "boards/ldo/leviathan"
+    "boards/ldo/leviathan-extension"
    ],
    "title": "Leviathan extension board template",
    "rev": "",
