@@ -1,8 +1,8 @@
-# Inductive proximity sensor adapter
+# Inductive proximity sensor adapter v23
 
-Made by . Licence: CERN-OHL-S-2.0.
-Source: https://smoothieware.org/extensions/inductive-proximity-sensor-adapter
+- Author: Smoothieware contributors
+- Licence: CERN-OHL-S-2.0
+- Source: <https://smoothieware.org/extensions/inductive-proximity-sensor-adapter>
+- How: Drawn from the maker's Gerber and drill files, so the board is shown bare. `converted/` holds drawings made from it.
 
-- `original/`: the maker's files
-- `converted/`: schematic drawings and layer view files
-- `view/`: picture and 3D model
+`original/` holds the maker's own files with their names unchanged. `view/` holds a picture and a 3D model.
