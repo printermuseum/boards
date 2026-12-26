@@ -9,7 +9,7 @@ Design files of open 3D printer mainboards, toolboards and stepper drivers, kept
 Each design keeps its maker's licence; see the table and the folder. Our converted files carry the same licence as the design they come from.
 Compare a converted file with the maker's file before you order boards from it.
 
-114 designs. `designs.json` lists every file.
+120 designs. `designs.json` lists every file.
 
 | Board | Author | Licence | Format |
 | --- | --- | --- | --- |
@@ -44,6 +44,7 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Voron Leviathan 1.3](ldo/leviathan/1.3/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
 | [Leviathan extension board template](ldo/leviathan/ext-template/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
 | [Leviathan extension board](ldo/leviathan/ext/) | JNP and LDO, for Voron Design | GPL-3.0 | KiCad |
+| [RRD GLCD adapter (GlcdAdapter2)](llegoff/glcd-adapter2/) | Laurent Le Goff (llegoff) | CERN-OHL-1.2 | Eagle |
 | [MakerBot Generation 4 electronics Extruder Controller 3.6](makerbot/gen4/extruder-controller-3.6/) | MakerBot | GPL-2.0 | Eagle |
 | [MakerBot Generation 4 electronics Motherboard 2.4](makerbot/gen4/motherboard-2.4/) | MakerBot | GPL-2.0 | Eagle |
 | [MakerBot Generation 4 electronics Stepper Driver 3.3](makerbot/gen4/stepper-driver-3.3/) | MakerBot | GPL-2.0 | Eagle |
@@ -103,6 +104,11 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Smoothieboard v2 Prime (TMC2590) P12](smoothieware/smoothieboard-v2-prime/2590-p12/) | Kliment (H7 redesign) and Chris Cecil | CERN-OHL-1.2 or later | KiCad |
 | [Smoothieboard v2 Prime (TMC2660) P11](smoothieware/smoothieboard-v2-prime/2660-p11/) | Kliment (H7 redesign) and Chris Cecil | CERN-OHL-1.2 or later | KiCad |
 | [Smoothieboard v2 Prime 2660, prototype 9 Proto9](smoothieware/smoothieboard-v2-prime/2660-p9/) | Kliment (H7 redesign) and Chris Cecil | CERN-OHL-1.2 or later | KiCad |
+| [Smoothieboard without drivers](smoothieware/smoothieboard/0driver/) | Logxen (commit author) | CERN-OHL-1.2 or later | Eagle |
+| [Smoothieboard v1.0](smoothieware/smoothieboard/1.0/) | Mark Cooper and Michael Moon | CERN-OHL-1.2 or later | Eagle |
+| [Smoothieboard v1.0a](smoothieware/smoothieboard/1.0a/) | Mark Cooper | CERN-OHL-1.2 or later | Eagle |
+| [Smoothieboard beta, four drivers](smoothieware/smoothieboard/beta/) | Arthur Wolf and Eric Sorenson | CERN-OHL-1.2 or later | Eagle |
+| [Smoothieboard Kickstarter version](smoothieware/smoothieboard/ks/) | Michael Moon and Mark Cooper | CERN-OHL-1.2 or later | Eagle |
 | [SPI Hub v15](smoothieware/spi-hub/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
 | [SPI hub](smoothieware/spi-hub/legacy/) | First committed by Nick Boone | CERN-OHL-1.2 | KiCad |
 | [SPI opto-isolator](smoothieware/spi-opto-isolator/legacy/) | First committed by Edward Varty | CERN-OHL-1.2 | KiCad |
