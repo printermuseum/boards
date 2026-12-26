@@ -9,7 +9,7 @@ Design files of open 3D printer mainboards, toolboards and stepper drivers, kept
 Each design keeps its maker's licence; see the table and the folder. Our converted files carry the same licence as the design they come from.
 Compare a converted file with the maker's file before you order boards from it.
 
-112 designs. `designs.json` lists every file.
+114 designs. `designs.json` lists every file.
 
 | Board | Author | Licence | Format |
 | --- | --- | --- | --- |
@@ -78,6 +78,7 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Hall endstop breakout v20](smoothieware/hall-endstop-breakout/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
 | [Inductive proximity sensor adapter v23](smoothieware/inductive-proximity-sensor-adapter/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
 | [Input protector v18](smoothieware/input-protector/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [Large MOSFET, Eagle layout](smoothieware/large-mosfet-eagle/legacy/) | Smoothieware contributors | CERN-OHL-1.2 | Eagle |
 | [Large MOSFET, KiCad layout](smoothieware/large-mosfet-kicad/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
 | [Laser PSU adapter board v29](smoothieware/laser-psu-adapter-board/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
 | [LED breakout v19](smoothieware/led-breakout/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
@@ -94,6 +95,7 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Single-channel large MOSFET output v19](smoothieware/single-channel-large-mosfet-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
 | [Single-channel small MOSFET advanced output v31](smoothieware/single-channel-small-mosfet-advanced-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
 | [Single-channel small MOSFET basic output v03](smoothieware/single-channel-small-mosfet-basic-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
+| [Small MOSFET, Eagle layout](smoothieware/small-mosfet-eagle/legacy/) | Smoothieware contributors | CERN-OHL-1.2 | Eagle |
 | [Small MOSFET, KiCad layout](smoothieware/small-mosfet-kicad/legacy/) | First committed by Bob Cousins | CERN-OHL-1.2 | KiCad |
 | [Smoothieboard v1.1](smoothieware/smoothieboard-1.1/) | Smoothie project | CERN OHL 1.2 or later | Eagle |
 | [Smoothieboard v2 Core P1](smoothieware/smoothieboard-v2-core/) | First committed by Chris Cecil | CERN-OHL-1.2 or later | KiCad |
