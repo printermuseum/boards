@@ -9,7 +9,7 @@ Design files of open 3D printer mainboards, toolboards and stepper drivers, kept
 Each design keeps its maker's licence; see the table and the folder. Our converted files carry the same licence as the design they come from.
 Compare a converted file with the maker's file before you order boards from it.
 
-111 designs. `designs.json` lists every file.
+112 designs. `designs.json` lists every file.
 
 | Board | Author | Licence | Format |
 | --- | --- | --- | --- |
@@ -90,6 +90,7 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Raw pins screw terminal breakout v25](smoothieware/raw-pins-screw-terminal-breakout/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
 | [Seven-channel DC mechanical relay v24](smoothieware/seven-channel-dc-mechanical-relay/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
 | [Simple PT100 amplifier board v23](smoothieware/simple-pt100-amplifier-board/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
+| [Single-channel AC mechanical relay v21](smoothieware/single-channel-ac-mechanical-relay/) | Smoothieware contributors | CERN-OHL-S-2.0 | Gerber |
 | [Single-channel large MOSFET output v19](smoothieware/single-channel-large-mosfet-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
 | [Single-channel small MOSFET advanced output v31](smoothieware/single-channel-small-mosfet-advanced-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
 | [Single-channel small MOSFET basic output v03](smoothieware/single-channel-small-mosfet-basic-output/) | Smoothieware contributors | CERN-OHL-S-2.0 | KiCad |
