@@ -7908,7 +7908,7 @@
    "placeholders": 0,
    "picture": "smoothieware/smoothieboard-1.1/view/board.webp",
    "model": "smoothieware/smoothieboard-1.1/view/board.glb",
-   "model_size": 3195532,
+   "model_size": 3204984,
    "board": "smoothieware/smoothieboard-1.1/converted/board.kicad_pcb",
    "schematics": [
     "smoothieware/smoothieboard-1.1/converted/schematic/smoothieboard-5driver.kicad_sch",
@@ -8012,6 +8012,62 @@
      "kind": "converted",
      "label": "KiCad schematic",
      "size": 429016
+    }
+   ],
+   "versions": [
+    {
+     "id": "5XC",
+     "name": "5XC",
+     "about": "Five drivers, all MOSFETs, Ethernet, connectors soldered on",
+     "picture": "smoothieware/smoothieboard-1.1/view/board-5xc.webp"
+    },
+    {
+     "id": "4XC",
+     "name": "4XC",
+     "about": "Four drivers, two large and two small MOSFETs, connectors on",
+     "picture": "smoothieware/smoothieboard-1.1/view/board-4xc.webp"
+    },
+    {
+     "id": "3XC",
+     "name": "3XC",
+     "about": "Three drivers, two small MOSFETs, Ethernet chip, no jack",
+     "picture": "smoothieware/smoothieboard-1.1/view/board-3xc.webp"
+    },
+    {
+     "id": "0X",
+     "name": "0X",
+     "about": "No stepper drivers, no MOSFETs, no connectors soldered",
+     "picture": "smoothieware/smoothieboard-1.1/view/board-0x.webp"
+    },
+    {
+     "id": "5XC-custom",
+     "name": "5XC custom build",
+     "about": "OEM build: no Ethernet, no third small MOSFET, no D1",
+     "picture": "smoothieware/smoothieboard-1.1/view/board-5xc-custom.webp"
+    },
+    {
+     "id": "Bare",
+     "name": "Bare board",
+     "about": "The unpopulated circuit board",
+     "picture": "smoothieware/smoothieboard-1.1/view/board-bare.webp"
+    }
+   ],
+   "version_sources": [
+    {
+     "title": "RoboSprout, Smoothieboard V1.1",
+     "url": "https://www.robosprout.com/product/smoothieboard-5xc/"
+    },
+    {
+     "title": "RoboSprout, 3xc",
+     "url": "https://www.robosprout.com/product/authentic-smoothieboard-3xc/"
+    },
+    {
+     "title": "RoboSprout, 4xc",
+     "url": "https://www.robosprout.com/product/authentic-smoothieboard-4xc/"
+    },
+    {
+     "title": "RoboSprout, 5XC custom build",
+     "url": "https://www.robosprout.com/product/smoothieboard-5xc-custom-build/"
     }
    ]
   },
@@ -8500,7 +8556,7 @@
    "placeholders": 0,
    "picture": "smoothieware/smoothieboard/1.0/view/board.webp",
    "model": "smoothieware/smoothieboard/1.0/view/board.glb",
-   "model_size": 3034444,
+   "model_size": 2980908,
    "board": "smoothieware/smoothieboard/1.0/converted/board.kicad_pcb",
    "schematics": [
     "smoothieware/smoothieboard/1.0/converted/schematic/s.svg"
@@ -8530,6 +8586,68 @@
      "label": "KiCad project",
      "size": 405
     }
+   ],
+   "versions": [
+    {
+     "id": "5XC",
+     "name": "5XC",
+     "about": "Five drivers, connectors soldered on",
+     "picture": "smoothieware/smoothieboard/1.0/view/board-5xc.webp"
+    },
+    {
+     "id": "5X",
+     "name": "5X",
+     "about": "Five drivers, no connectors soldered on. The -xM kit had them loose in the box",
+     "picture": "smoothieware/smoothieboard/1.0/view/board-5x.webp"
+    },
+    {
+     "id": "4XC",
+     "name": "4XC",
+     "about": "Four drivers, connectors soldered on",
+     "picture": "smoothieware/smoothieboard/1.0/view/board-4xc.webp"
+    },
+    {
+     "id": "4X",
+     "name": "4X",
+     "about": "Four drivers, no connectors soldered on. The -xM kit had them loose in the box",
+     "picture": "smoothieware/smoothieboard/1.0/view/board-4x.webp"
+    },
+    {
+     "id": "3XC",
+     "name": "3XC",
+     "about": "Three drivers, connectors soldered on",
+     "picture": "smoothieware/smoothieboard/1.0/view/board-3xc.webp"
+    },
+    {
+     "id": "3X",
+     "name": "3X",
+     "about": "Three drivers, no connectors soldered on. The -xM kit had them loose in the box",
+     "picture": "smoothieware/smoothieboard/1.0/view/board-3x.webp"
+    },
+    {
+     "id": "Bare",
+     "name": "Bare board",
+     "about": "The unpopulated circuit board",
+     "picture": "smoothieware/smoothieboard/1.0/view/board-bare.webp"
+    }
+   ],
+   "version_sources": [
+    {
+     "title": "Uberclock shop, Smoothieboard 3x (2014)",
+     "url": "https://web.archive.org/web/20141202124638/http://shop.uberclock.com/products/smoothieboard-3x"
+    },
+    {
+     "title": "Uberclock shop, Smoothieboard 4x (2014)",
+     "url": "https://web.archive.org/web/20141202131208/http://shop.uberclock.com/products/smoothieboard-4x"
+    },
+    {
+     "title": "Uberclock shop, Smoothieboard (2013)",
+     "url": "https://web.archive.org/web/20131023153155/http://shop.uberclock.com/products/smoothieboard"
+    },
+    {
+     "title": "Shop photo of v1.0, 5XC",
+     "url": "https://cdn.shopify.com/s/files/1/0278/3401/products/SBC-5XC_1024x1024.jpg?v=1396570953"
+    }
    ]
   },
   {
@@ -8551,7 +8669,7 @@
    "placeholders": 0,
    "picture": "smoothieware/smoothieboard/1.0a/view/board.webp",
    "model": "smoothieware/smoothieboard/1.0a/view/board.glb",
-   "model_size": 3128280,
+   "model_size": 3077480,
    "board": "smoothieware/smoothieboard/1.0a/converted/board.kicad_pcb",
    "schematics": [
     "smoothieware/smoothieboard/1.0a/converted/schematic/s.svg"
@@ -8580,6 +8698,60 @@
      "kind": "converted",
      "label": "KiCad project",
      "size": 405
+    }
+   ],
+   "versions": [
+    {
+     "id": "5XC",
+     "name": "5XC",
+     "about": "Five drivers, connectors soldered on",
+     "picture": "smoothieware/smoothieboard/1.0a/view/board-5xc.webp"
+    },
+    {
+     "id": "5X",
+     "name": "5X",
+     "about": "Five drivers, no connectors soldered on. The -xM kit had them loose in the box",
+     "picture": "smoothieware/smoothieboard/1.0a/view/board-5x.webp"
+    },
+    {
+     "id": "4XC",
+     "name": "4XC",
+     "about": "Four drivers, connectors soldered on",
+     "picture": "smoothieware/smoothieboard/1.0a/view/board-4xc.webp"
+    },
+    {
+     "id": "4X",
+     "name": "4X",
+     "about": "Four drivers, no connectors soldered on. The -xM kit had them loose in the box",
+     "picture": "smoothieware/smoothieboard/1.0a/view/board-4x.webp"
+    },
+    {
+     "id": "3XC",
+     "name": "3XC",
+     "about": "Three drivers, connectors soldered on",
+     "picture": "smoothieware/smoothieboard/1.0a/view/board-3xc.webp"
+    },
+    {
+     "id": "3X",
+     "name": "3X",
+     "about": "Three drivers, no connectors soldered on. The -xM kit had them loose in the box",
+     "picture": "smoothieware/smoothieboard/1.0a/view/board-3x.webp"
+    },
+    {
+     "id": "Bare",
+     "name": "Bare board",
+     "about": "The unpopulated circuit board",
+     "picture": "smoothieware/smoothieboard/1.0a/view/board-bare.webp"
+    }
+   ],
+   "version_sources": [
+    {
+     "title": "Uberclock shop, Smoothieboard 3x (2014)",
+     "url": "https://web.archive.org/web/20141202124638/http://shop.uberclock.com/products/smoothieboard-3x"
+    },
+    {
+     "title": "Uberclock shop, Smoothieboard 4x (2014)",
+     "url": "https://web.archive.org/web/20141202131208/http://shop.uberclock.com/products/smoothieboard-4x"
     }
    ]
   },
@@ -8659,7 +8831,7 @@
    "placeholders": 0,
    "picture": "smoothieware/smoothieboard/ks/view/board.webp",
    "model": "smoothieware/smoothieboard/ks/view/board.glb",
-   "model_size": 3034500,
+   "model_size": 2980964,
    "board": "smoothieware/smoothieboard/ks/converted/board.kicad_pcb",
    "schematics": [
     "smoothieware/smoothieboard/ks/converted/schematic/s.svg"
@@ -8688,6 +8860,60 @@
      "kind": "converted",
      "label": "KiCad project",
      "size": 405
+    }
+   ],
+   "versions": [
+    {
+     "id": "5XC",
+     "name": "5XC",
+     "about": "Five drivers, connectors soldered on",
+     "picture": "smoothieware/smoothieboard/ks/view/board-5xc.webp"
+    },
+    {
+     "id": "5X",
+     "name": "5X",
+     "about": "Five drivers, no connectors soldered; kit loose in box",
+     "picture": "smoothieware/smoothieboard/ks/view/board-5x.webp"
+    },
+    {
+     "id": "4XC",
+     "name": "4XC",
+     "about": "Four drivers, connectors soldered on",
+     "picture": "smoothieware/smoothieboard/ks/view/board-4xc.webp"
+    },
+    {
+     "id": "4X",
+     "name": "4X",
+     "about": "Four drivers, no connectors soldered; kit loose in box",
+     "picture": "smoothieware/smoothieboard/ks/view/board-4x.webp"
+    },
+    {
+     "id": "3XC",
+     "name": "3XC",
+     "about": "Three drivers, connectors soldered on",
+     "picture": "smoothieware/smoothieboard/ks/view/board-3xc.webp"
+    },
+    {
+     "id": "3X",
+     "name": "3X",
+     "about": "Three drivers, no connectors soldered; kit loose in box",
+     "picture": "smoothieware/smoothieboard/ks/view/board-3x.webp"
+    },
+    {
+     "id": "Bare",
+     "name": "Bare board",
+     "about": "The unpopulated circuit board",
+     "picture": "smoothieware/smoothieboard/ks/view/board-bare.webp"
+    }
+   ],
+   "version_sources": [
+    {
+     "title": "Kickstarter campaign, Smoothieboard (2013)",
+     "url": "https://web.archive.org/web/20130927195942/http://www.kickstarter.com/projects/logxen/smoothieboard-the-future-of-cnc-motion-control"
+    },
+    {
+     "title": "Uberclock shop, Smoothieboard (2013)",
+     "url": "https://web.archive.org/web/20131023153155/http://shop.uberclock.com/products/smoothieboard"
     }
    ]
   },

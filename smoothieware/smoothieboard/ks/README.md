@@ -6,3 +6,15 @@
 - How: Converted from the Eagle board by Dutchman Electronics 0.5.0. Compare it with the original before you rely on it.
 
 `original/` holds the maker's own files with their names unchanged. `converted/` holds our KiCad version and a drawing of the schematic. `view/` holds a picture and a 3D model.
+
+## Versions
+
+One board, sold with more or fewer parts. `view/board.glb` holds all of these; `view/board-*.webp` are pictures of each.
+
+- **5XC**: Five drivers, connectors soldered on
+- **5X**: Five drivers, no connectors soldered; kit loose in box
+- **4XC**: Four drivers, connectors soldered on
+- **4X**: Four drivers, no connectors soldered; kit loose in box
+- **3XC**: Three drivers, connectors soldered on
+- **3X**: Three drivers, no connectors soldered; kit loose in box
+- **Bare board**: The unpopulated circuit board
