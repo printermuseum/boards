@@ -1,6 +1,6 @@
 # Large MOSFET, Eagle layout
 
-- Author: Smoothieware contributors
+- Author: raykholo
 - Licence: CERN-OHL-1.2
 - Source: <https://smoothieware.org/extensions/historical-large-mosfet-eagle>
 - How: Converted from the Eagle board by Dutchman Electronics 0.5.0. Compare it with the original before you rely on it.
