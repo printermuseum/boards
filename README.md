@@ -9,7 +9,7 @@ Design files of open 3D printer mainboards, toolboards and stepper drivers, kept
 Each design keeps its maker's licence; see the table and the folder. Our converted files carry the same licence as the design they come from.
 Compare a converted file with the maker's file before you order boards from it.
 
-120 designs. `designs.json` lists every file.
+122 designs. `designs.json` lists every file.
 
 | Board | Author | Licence | Format |
 | --- | --- | --- | --- |
@@ -36,6 +36,8 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Duet 3 Mainboard 6XD 1.01](duet3d/duet-3-6xd/1.01/) | Duet3D | CERN-OHL-S 2.0 or later, with Duet3D's own terms | KiCad |
 | [Duet 3 Mini 5+ 1.02 WiFi](duet3d/duet-3-mini-5/1.02-wifi/) | Duet3D | CERN-OHL-S 2.0 or later, with Duet3D's own terms | KiCad |
 | [Duet 3 Toolboard 1LC 1.2](duet3d/duet-3-toolboard-1lc/1.2/) | Duet3D | CERN-OHL-S 2.0 or later, with Duet3D's own terms | KiCad |
+| [DueX5 and DueX2 0.9a](duet3d/duex/0.9a/) | Duet3D (David Crocker and Tony Lock) | CERN OHL 1.2, with Duet3D's own terms | KiCad |
+| [DueX5 0.11](duet3d/duex/0.11/) | Duet3D (David Crocker and Tony Lock) | CERN OHL 1.2, with Duet3D's own terms | KiCad |
 | [F6 1.4](fysetc/f6/1.4/) | FYSETC | GPL-2.0 | Gerber |
 | [S6 1.2](fysetc/s6/1.2/) | FYSETC | GPL-2.0 | Altium |
 | [Stealthburner Toolhead Board one piece, rev 4](hartk/stealthburner-toolhead/one-piece-rev-4/) | hartk1213 | GPL-3.0 | Gerber |
