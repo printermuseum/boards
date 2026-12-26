@@ -168,7 +168,7 @@
    "placeholders": 0,
    "picture": "aus3d/rumba32/view/board.webp",
    "model": "aus3d/rumba32/view/board.glb",
-   "model_size": 3263080,
+   "model_size": 3265080,
    "board": "aus3d/rumba32/converted/board.kicad_pcb",
    "schematics": [
     "aus3d/rumba32/converted/schematic/RUMBA32.kicad_sch"
@@ -250,19 +250,19 @@
      "path": "aus3d/rumba32/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 3190969
+     "size": 3192097
     },
     {
      "path": "aus3d/rumba32/converted/board.kicad_pro",
      "kind": "converted",
      "label": "KiCad project",
-     "size": 405
+     "size": 498
     },
     {
      "path": "aus3d/rumba32/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 620614
+     "size": 613317
     },
     {
      "path": "aus3d/rumba32/converted/schematic/RUMBA32.kicad_sch",
@@ -11379,7 +11379,7 @@
    "credit": "UltiMachine",
    "source_url": "https://github.com/ultimachine/Einsy-Rambo/blob/11e0bdebb0709aad8b2699fa6be856e36436582b/board/Einsy_Rambo.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0. Known fault: some pads in our converted board and 3D model sit up to 1.2 mm from their real place. Use the maker's own files to make boards.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -11387,7 +11387,7 @@
    "placeholders": 0,
    "picture": "ultimachine/einsy-rambo/view/board.webp",
    "model": "ultimachine/einsy-rambo/view/board.glb",
-   "model_size": 3340804,
+   "model_size": 3349088,
    "board": "ultimachine/einsy-rambo/converted/board.kicad_pcb",
    "schematics": [
     "ultimachine/einsy-rambo/converted/schematic/Connectors.kicad_sch",
@@ -11706,19 +11706,19 @@
      "path": "ultimachine/einsy-rambo/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 11586045
+     "size": 11591717
     },
     {
      "path": "ultimachine/einsy-rambo/converted/board.kicad_pro",
      "kind": "converted",
      "label": "KiCad project",
-     "size": 454
+     "size": 658
     },
     {
      "path": "ultimachine/einsy-rambo/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 1264661
+     "size": 1254009
     },
     {
      "path": "ultimachine/einsy-rambo/converted/schematic/Connectors.kicad_sch",
@@ -11793,7 +11793,7 @@
    "credit": "UltiMachine",
    "source_url": "https://github.com/ultimachine/EinsyRetro/blob/44f246624638fb1b0224f1eb2ffcaac339169926/board/EinsyRetro.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0. Known fault: some pads in our converted board and 3D model sit up to 1.2 mm from their real place. Use the maker's own files to make boards.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -11801,7 +11801,7 @@
    "placeholders": 0,
    "picture": "ultimachine/einsy-retro/view/board.webp",
    "model": "ultimachine/einsy-retro/view/board.glb",
-   "model_size": 3240920,
+   "model_size": 3251048,
    "board": "ultimachine/einsy-retro/converted/board.kicad_pcb",
    "schematics": [
     "ultimachine/einsy-retro/converted/schematic/Connectors.kicad_sch",
@@ -12114,19 +12114,19 @@
      "path": "ultimachine/einsy-retro/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 10694015
+     "size": 10697665
     },
     {
      "path": "ultimachine/einsy-retro/converted/board.kicad_pro",
      "kind": "converted",
      "label": "KiCad project",
-     "size": 456
+     "size": 621
     },
     {
      "path": "ultimachine/einsy-retro/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 1050819
+     "size": 1042810
     },
     {
      "path": "ultimachine/einsy-retro/converted/schematic/Connectors.kicad_sch",

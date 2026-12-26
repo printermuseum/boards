@@ -19,5 +19,9 @@
         "name": "Default"
       }
     ]
+  },
+  "text_variables": {
+    "ProjectName": "RUMBA32",
+    "ProjectOutputVersion": "v1_1B"
   }
 }

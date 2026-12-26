@@ -15,5 +15,11 @@
   "meta": {
     "filename": "board.kicad_pro",
     "version": 3
+  },
+  "text_variables": {
+    "ProjectDesigner": "UltiMachine",
+    "ProjectTitle": "EinsyRetro",
+    "projectBoardRevision": "a",
+    "projectBoardVersion": "1.0"
   }
 }

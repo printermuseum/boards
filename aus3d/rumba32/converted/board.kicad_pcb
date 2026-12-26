@@ -1,6 +1,6 @@
 (kicad_pcb (version 20260206) (generator "neutral")
 (general (thickness 0.86447884))
-(title_block (title "board"))
+(title_block (title "RUMBA32"))
 (layers (0 "F.Cu" signal) (4 "In1.Cu" signal) (6 "In2.Cu" signal) (2 "B.Cu" signal) (1 "F.Mask" user) (3 "B.Mask" user) (13 "F.Paste" user) (15 "B.Paste" user) (5 "F.SilkS" user "F.Silkscreen") (7 "B.SilkS" user "B.Silkscreen") (35 "F.Fab" user) (33 "B.Fab" user) (39 "User.1" user "Mechanical 4") (41 "User.2" user "Mechanical 16") (43 "User.3" user "Mechanical 2") (45 "User.4" user "Mechanical 13") (47 "User.5" user "Mechanical 15") (49 "User.6" user "Mechanical 1") (25 "Edge.Cuts" user))
 (setup (stackup
 (layer "F.SilkS" (type "Top Silk Screen") (color "#EBEBEBFF"))
@@ -11748,6 +11748,8 @@
 (gr_line (start 41.30000122 -79.20531783999999) (end 43.73146702 -81.63678363999999) (stroke (width 0.254) (type default)) (layer "F.SilkS"))
 (gr_line (start 43.73146702 -81.63678363999999) (end 43.73146702 -95.17516905999999) (stroke (width 0.254) (type default)) (layer "F.SilkS"))
 (gr_line (start 134.26244928 -70.6461884) (end 149.52093032 -70.6461884) (stroke (width 0.1999996) (type default)) (layer "F.SilkS"))
+(gr_poly (pts (arc (start 44.11333189 -80.9252048625) (mid 44.062075586226676 -81.04894852622667) (end 43.9383319225 -81.10020483)) (arc (start 40.2883322375 -81.10020483) (mid 40.16458857377332 -81.04894852622667) (end 40.11333227 -80.9252048625)) (arc (start 40.11333227 -79.8752050575) (mid 40.16458857377332 -79.75146139377333) (end 40.2883322375 -79.70020509)) (arc (start 43.9383319225 -79.70020509) (mid 44.062075586226676 -79.75146139377333) (end 44.11333189 -79.8752050575))) (stroke (width 0) (type default)) (fill yes) (layer "B.Mask"))
+(gr_poly (pts (arc (start 138.98317009000002 -67.7211825025) (mid 138.9319137862267 -67.84492616622667) (end 138.8081701225 -67.89618247)) (arc (start 135.1581704375 -67.89618247) (mid 135.0344267737733 -67.84492616622667) (end 134.98317046999998 -67.7211825025)) (arc (start 134.98317046999998 -66.6711826975) (mid 135.0344267737733 -66.54743903377333) (end 135.1581704375 -66.49618273)) (arc (start 138.8081701225 -66.49618273) (mid 138.9319137862267 -66.54743903377333) (end 138.98317009000002 -66.6711826975))) (stroke (width 0) (type default)) (fill yes) (layer "B.Mask"))
 (gr_poly (pts (xy 152.18296715999998 -62.83420503999999) (xy 152.94496715999998 -62.83420503999999) (xy 152.94496715999998 -64.35820504) (xy 152.18296715999998 -64.35820504)) (stroke (width 0) (type default)) (fill yes) (layer "F.Mask"))
 (gr_text "M2" (at 127.95287571256665 -80.6601446 90) (layer "F.SilkS") (effects (font (size 1.0000005399999998 1.0000005399999998) (thickness 0.254)) (justify left)))
 (gr_text "FAN1" (at 110.18913833999999 -58.45500648743333 360) (layer "F.SilkS") (effects (font (size 1.0000005399999998 1.0000005399999998) (thickness 0.254)) (justify right)))

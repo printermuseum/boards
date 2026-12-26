@@ -4,6 +4,7 @@
       "rules": {
         "min_clearance": 0.2032,
         "min_copper_edge_clearance": 0.1778,
+        "min_hole_clearance": 0.2032,
         "min_hole_to_hole": 0.2032,
         "min_through_hole_diameter": 0.19999959999999997,
         "min_track_width": 0.15239999999999998,
@@ -15,5 +16,11 @@
   "meta": {
     "filename": "board.kicad_pro",
     "version": 3
+  },
+  "text_variables": {
+    "ProjectDesigner": "UltiMachine",
+    "ProjectTitle": "Einsy Rambo",
+    "projectBoardRevision": "a",
+    "projectBoardVersion": "1.1"
   }
 }
