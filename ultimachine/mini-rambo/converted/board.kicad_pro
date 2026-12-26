@@ -23,5 +23,11 @@
         "name": "Default"
       }
     ]
+  },
+  "text_variables": {
+    "ProjectBoardRevision": "a",
+    "ProjectBoardVersion": "1.3a",
+    "ProjectDesigner": "UltiMachine",
+    "ProjectTitle": "Mini-Rambo"
   }
 }

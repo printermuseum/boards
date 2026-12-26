@@ -11975,7 +11975,7 @@
    "credit": "Johnny Russell (johnnyr)",
    "source_url": "https://github.com/ultimachine/Mini-Rambo/blob/6287e920c7614f303eab3779fdcc944a9efb25cc/board/Mini-Rambo.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0. Known fault: some pads in our converted board and 3D model sit up to 1.2 mm from their real place. Use the maker's own files to make boards.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -11983,7 +11983,7 @@
    "placeholders": 0,
    "picture": "ultimachine/mini-rambo/view/board.webp",
    "model": "ultimachine/mini-rambo/view/board.glb",
-   "model_size": 2262196,
+   "model_size": 2262236,
    "board": "ultimachine/mini-rambo/converted/board.kicad_pcb",
    "schematics": [
     "ultimachine/mini-rambo/converted/schematic/Heaters.kicad_sch",
@@ -12298,19 +12298,19 @@
      "path": "ultimachine/mini-rambo/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 6916414
+     "size": 6919040
     },
     {
      "path": "ultimachine/mini-rambo/converted/board.kicad_pro",
      "kind": "converted",
      "label": "KiCad project",
-     "size": 574
+     "size": 740
     },
     {
      "path": "ultimachine/mini-rambo/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 453363
+     "size": 452515
     },
     {
      "path": "ultimachine/mini-rambo/converted/schematic/Heaters.kicad_sch",
