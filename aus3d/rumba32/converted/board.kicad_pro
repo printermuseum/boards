@@ -3,7 +3,7 @@
     "design_settings": {
       "rules": {
         "min_clearance": 0.19999959999999997,
-        "min_copper_edge_clearance": 0.333402,
+        "min_copper_edge_clearance": 0.333403,
         "min_hole_to_hole": 0.254
       }
     }

@@ -4,7 +4,6 @@ Imported from the old KiCad board by KiCad 11.0.0-rc1, a release candidate, and 
 
 ## What is different from the original
 
-- The converted board has 577 holes; the maker's drill files have 1154.
 - The import reported no warnings. The import does not report every loss, so compare with the original.
 
 ## Schematic

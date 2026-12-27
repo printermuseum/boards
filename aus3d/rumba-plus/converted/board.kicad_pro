@@ -19,5 +19,9 @@
         "name": "Default"
       }
     ]
+  },
+  "text_variables": {
+    "ProjectOutputVersion": "v1_4_2A",
+    "ProjectStringVersion": "v1.4.2A"
   }
 }

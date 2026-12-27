@@ -130,5 +130,12 @@
         "SPI"
       ]
     }
+  },
+  "text_variables": {
+    "projectDesigner": "UltiMachine",
+    "projectDocumentNumber": "1004-001",
+    "projectDocumentRevision": "A1A",
+    "projectTitle": "Archim",
+    "projectVersion": "0.3b"
   }
 }

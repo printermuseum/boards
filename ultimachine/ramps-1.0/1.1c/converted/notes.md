@@ -4,7 +4,6 @@ Imported from the Eagle board by KiCad 11.0.0-rc1, a release candidate, and save
 
 ## What is different from the original
 
-- The converted board has 290 holes; the maker's drill files have 580.
 - The import reported no warnings. The import does not report every loss, so compare with the original.
 
 ## Schematic

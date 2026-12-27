@@ -20,5 +20,8 @@
         "name": "Default"
       }
     ]
+  },
+  "text_variables": {
+    "Projectnaam": "Bla"
   }
 }

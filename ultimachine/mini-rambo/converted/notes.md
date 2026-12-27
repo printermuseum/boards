@@ -8,7 +8,6 @@ Converted from the Altium board by Dutchman Electronics 0.5.0.
 - Copper pours can fill differently if you fill them again. Check them if you do.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
 - Solder mask or paste openings of some pads are assumed or missing. Check them before you order boards or a stencil.
-- The maker's own file has places where different nets touch or are joined (2 notes). Check them before you make the board.
 - Some pieces of copper connect to nothing, as in the saved file.
 - Pads or shapes that belonged to no part are in an added stand-in part. It is not a real part.
 - Some drawing items on silkscreen, glue or documentation layers were left out.
