@@ -9,7 +9,7 @@ Design files of open 3D printer mainboards, toolboards and stepper drivers, kept
 Each design keeps its maker's licence; see the table and the folder. Our converted files carry the same licence as the design they come from.
 Compare a converted file with the maker's file before you order boards from it.
 
-123 designs. `designs.json` lists every file.
+126 designs. `designs.json` lists every file, except for the three Cohesion3D boards, which are not converted yet.
 
 | Board | Author | Licence | Format |
 | --- | --- | --- | --- |
@@ -22,6 +22,9 @@ Compare a converted file with the maker's file before you order boards from it.
 | [Flambegate high-side heater shutoff 0.1](ccecil/flambegate/0.1/) | Chris Cecil | GPL-3.0 | KiCad |
 | [Flambehub trigger and power-disconnect hub 0.2](ccecil/flambehub/0.2/) | Chris Cecil | GPL-3.0 | KiCad |
 | [ThermistorTrigger setpoint trigger](ccecil/thermistortrigger/) | Chris Cecil | GPL-3.0 | KiCad |
+| [Cohesion3D Mini 2.3](cohesion3d/mini/2.3/) | Ray Kholodovsky (Cohesion3D), from Smoothieboard | CERN-OHL-1.2 | Eagle |
+| [Cohesion3D Mini 2.4](cohesion3d/mini/2.4/) | Ray Kholodovsky (Cohesion3D), from Smoothieboard | CERN-OHL-1.2 | Eagle |
+| [Cohesion3D ReMix 2.2](cohesion3d/remix/2.2/) | Ray Kholodovsky (Cohesion3D), from Smoothieboard | CERN-OHL-1.2 | Eagle |
 | [Creality V1.1.x boards (Melzi type) Ender-3 and CR-10](creality/melzi-1.1/ender-3-and-cr-10/) | Creality | GPL-3.0 | Altium |
 | [SilentStepStick TMC2100 2.0](drivers/tmc2100/2.0/) | Watterott (carrier board); Trinamic (chip) | CC BY-SA 4.0 | Eagle |
 | [SilentStepStick TMC2130 2.0](drivers/tmc2130/2.0/) | Watterott (carrier board); Trinamic (chip) | CC BY-SA 4.0 | Eagle |
