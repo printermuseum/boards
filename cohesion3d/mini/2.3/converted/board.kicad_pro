@@ -1,0 +1,39 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.2032,
+        "min_copper_edge_clearance": 0.254,
+        "min_hole_clearance": 0.240026
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "power"
+      },
+      {
+        "name": "ground"
+      },
+      {
+        "name": "30-Amp Class"
+      },
+      {
+        "name": "3.3-Amp Class"
+      }
+    ],
+    "netclass_assignments": {
+      "E1-CONTROL": [
+        "3.3-Amp Class"
+      ],
+      "E2-CONTROL": [
+        "3.3-Amp Class"
+      ]
+    }
+  }
+}

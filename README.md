@@ -9,7 +9,7 @@ Design files of open 3D printer mainboards, toolboards and stepper drivers, kept
 Each design keeps its maker's licence; see the table and the folder. Our converted files carry the same licence as the design they come from.
 Compare a converted file with the maker's file before you order boards from it.
 
-126 designs. `designs.json` lists every file, except for the three Cohesion3D boards, which are not converted yet.
+126 designs. `designs.json` lists every file.
 
 | Board | Author | Licence | Format |
 | --- | --- | --- | --- |
