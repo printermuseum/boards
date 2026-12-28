@@ -1,0 +1,15 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_hole_to_hole": 0.254,
+        "min_through_hole_diameter": 0.0254,
+        "min_track_width": 0.2032
+      }
+    }
+  },
+  "meta": {
+    "filename": "board.kicad_pro",
+    "version": 3
+  }
+}

@@ -4,13 +4,11 @@ Converted from the Altium board by Dutchman Electronics 0.5.0.
 
 ## What is different from the original
 
-- 2 copper areas were left out.
 - 177 copper regions or pours were not read, or only their saved copper was kept.
 - Copper pours can fill differently if you fill them again. Check them if you do.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
-- The maker's own file has places where different nets touch or are joined (19 notes). Check them before you make the board.
+- The maker's own file has places where different nets touch or are joined (6 notes). Check them before you make the board.
 - Some drawing items on silkscreen, glue or documentation layers were left out.
-- Text uses another font, so labels can look a little different.
 
 ## Schematic
 

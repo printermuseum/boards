@@ -3,7 +3,7 @@
     "design_settings": {
       "rules": {
         "min_clearance": 0.17779999999999999,
-        "min_hole_clearance": 0.12756,
+        "min_hole_clearance": 0.203198,
         "min_hole_to_hole": 0.254,
         "min_through_hole_diameter": 0.299999
       }

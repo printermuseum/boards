@@ -1,12 +1,15 @@
 # How this was converted: S6 1.2
 
-Imported from the Altium board by KiCad 11.0.0-rc1, a release candidate, and saved for KiCad 10.
+Converted from the Altium board by Dutchman Electronics 0.5.0.
 
 ## What is different from the original
 
-- The board outline crosses itself in one place. Check the outline before you make the board.
-- No import report was kept. The import does not report every loss, so compare with the original.
-- The converted board has 235 parts; the maker's file has 231.
+- 19 copper regions or pours were not read, or only their saved copper was kept.
+- Thermal relief spokes were not recovered: pads can join copper pours solidly.
+- Copper pours can fill differently if you fill them again. Check them if you do.
+- Design rules are only partly carried over. Set the maker's rules again before you order boards.
+- Pads or shapes that belonged to no part are in an added stand-in part. It is not a real part.
+- Text uses another font, so labels can look a little different.
 
 ## Schematic
 
