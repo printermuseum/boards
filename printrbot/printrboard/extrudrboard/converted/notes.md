@@ -1,10 +1,10 @@
 # How this was converted: Extrudrboard (add-on for the Printrboard) B
 
-Converted from the Eagle board by Dutchman Electronics 0.5.0.
+Converted from the Eagle board by Dutchman Electronics 0.6.0.
 
 ## What is different from the original
 
-- Thermal relief spokes were not recovered: pads can join copper pours solidly.
+- The maker's file asks for thermal spokes at pads in copper pours. Our KiCad file joins those pads solidly instead, so they need more heat to solder.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
 - 128 keep-out drawings were left out, so keep-out areas are not checked.
 - Solder mask or paste openings of some pads are assumed or missing. Check them before you order boards or a stencil.
