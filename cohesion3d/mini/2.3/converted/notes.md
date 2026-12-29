@@ -4,6 +4,8 @@ Converted from the Eagle board by Dutchman Electronics 0.5.0.
 
 ## What is different from the original
 
+- The boards were made with a blue solder mask and gold-plated pads (ENIG). We set both in the KiCad file.
+- The colours and connector shapes of the 3D model follow photos of the real board.
 - The designer's printed text is on Eagle layer 156, CUSTOMSILK. We put it on the top silkscreen.
 - Copper pours can fill differently if you fill them again. Check them if you do.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
