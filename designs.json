@@ -5143,7 +5143,7 @@
    "credit": "unrepentantgeek (Metrix Create:Space)",
    "source_url": "https://github.com/unrepentantgeek/Brainwave/blob/c3822374f0d67838370c5091204f8d8a246a0e4b/brainwave/brainwave.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.0.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -5151,7 +5151,7 @@
    "placeholders": 0,
    "picture": "metrix/brainwave/view/board.webp",
    "model": "metrix/brainwave/view/board.glb",
-   "model_size": 912384,
+   "model_size": 915956,
    "board": "metrix/brainwave/converted/board.kicad_pcb",
    "schematics": [
     "metrix/brainwave/converted/schematic/brainwave.kicad_sch"
@@ -5191,7 +5191,7 @@
      "path": "metrix/brainwave/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 787198
+     "size": 810106
     },
     {
      "path": "metrix/brainwave/converted/board.kicad_pro",
@@ -5203,7 +5203,7 @@
      "path": "metrix/brainwave/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 248577
+     "size": 254254
     },
     {
      "path": "metrix/brainwave/converted/schematic/brainwave.kicad_sch",
@@ -5224,7 +5224,7 @@
    "credit": "Printrbot",
    "source_url": "https://github.com/Printrbot/printrboard/blob/20665ae6fa7743c1c856cd1e08e86c99f5826d47/Printrboard.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.0.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -5232,7 +5232,7 @@
    "placeholders": 0,
    "picture": "printrbot/printrboard-f/view/board.webp",
    "model": "printrbot/printrboard-f/view/board.glb",
-   "model_size": 1566712,
+   "model_size": 1610716,
    "board": "printrbot/printrboard-f/converted/board.kicad_pcb",
    "schematics": [
     "printrbot/printrboard-f/converted/schematic/Printrboard.kicad_sch"
@@ -5272,7 +5272,7 @@
      "path": "printrbot/printrboard-f/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 4177618
+     "size": 4448926
     },
     {
      "path": "printrbot/printrboard-f/converted/board.kicad_pro",
@@ -5284,7 +5284,7 @@
      "path": "printrbot/printrboard-f/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 967045
+     "size": 1048759
     },
     {
      "path": "printrbot/printrboard-f/converted/schematic/Printrboard.kicad_sch",
@@ -5776,7 +5776,7 @@
    "credit": "Laine Walker-Avina (lwalkera)",
    "source_url": "https://github.com/Printrbot/printrboard/blob/20665ae6fa7743c1c856cd1e08e86c99f5826d47/Extrudrboard.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.0.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -5784,7 +5784,7 @@
    "placeholders": 0,
    "picture": "printrbot/printrboard/extrudrboard/view/board.webp",
    "model": "printrbot/printrboard/extrudrboard/view/board.glb",
-   "model_size": 700320,
+   "model_size": 720384,
    "board": "printrbot/printrboard/extrudrboard/converted/board.kicad_pcb",
    "schematics": [
     "printrbot/printrboard/extrudrboard/converted/schematic/Extrudrboard.kicad_sch"
@@ -5824,7 +5824,7 @@
      "path": "printrbot/printrboard/extrudrboard/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 1537405
+     "size": 1638581
     },
     {
      "path": "printrbot/printrboard/extrudrboard/converted/board.kicad_pro",
@@ -5836,7 +5836,7 @@
      "path": "printrbot/printrboard/extrudrboard/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 416671
+     "size": 449713
     },
     {
      "path": "printrbot/printrboard/extrudrboard/converted/schematic/Extrudrboard.kicad_sch",
@@ -8517,7 +8517,7 @@
    "credit": "Smoothie project",
    "source_url": "https://github.com/Smoothieware/Smoothieboard/blob/8f87131dce9818a4e395da4c8ebd5a6a4f43c129/smoothieboard-5driver.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.0.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -8592,7 +8592,7 @@
      "path": "smoothieware/smoothieboard-1.1/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 7084232
+     "size": 7544727
     },
     {
      "path": "smoothieware/smoothieboard-1.1/converted/board.kicad_pro",
@@ -8610,7 +8610,7 @@
      "path": "smoothieware/smoothieboard-1.1/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 2343237
+     "size": 2497911
     },
     {
      "path": "smoothieware/smoothieboard-1.1/converted/schematic/smoothieboard-5driver.kicad_sch",
@@ -9114,7 +9114,7 @@
    "credit": "Logxen (commit author)",
    "source_url": "https://github.com/Smoothieware/Smoothieboard/tree/52bfe6d",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.0.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
    "native": false,
    "colour": "black",
    "colour_known": false,
@@ -9122,7 +9122,7 @@
    "placeholders": 0,
    "picture": "smoothieware/smoothieboard/0driver/view/board.webp",
    "model": "smoothieware/smoothieboard/0driver/view/board.glb",
-   "model_size": 2273784,
+   "model_size": 2311520,
    "board": "smoothieware/smoothieboard/0driver/converted/board.kicad_pcb",
    "schematics": [
     "smoothieware/smoothieboard/0driver/converted/schematic/s.svg"
@@ -9144,7 +9144,7 @@
      "path": "smoothieware/smoothieboard/0driver/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 5478431
+     "size": 5809257
     },
     {
      "path": "smoothieware/smoothieboard/0driver/converted/board.kicad_pro",
@@ -9156,7 +9156,7 @@
      "path": "smoothieware/smoothieboard/0driver/converted/board.kicad_dru",
      "kind": "converted",
      "label": "KiCad design rules",
-     "size": 191
+     "size": 371
     }
    ]
   },
@@ -9171,7 +9171,7 @@
    "credit": "Mark Cooper and Michael Moon",
    "source_url": "https://github.com/Smoothieware/Smoothieboard",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.0.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -9201,7 +9201,7 @@
      "path": "smoothieware/smoothieboard/1.0/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 6713628
+     "size": 7174348
     },
     {
      "path": "smoothieware/smoothieboard/1.0/converted/board.kicad_pro",
@@ -9290,7 +9290,7 @@
    "credit": "Mark Cooper",
    "source_url": "https://github.com/Smoothieware/Smoothieboard",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.0.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -9320,7 +9320,7 @@
      "path": "smoothieware/smoothieboard/1.0a/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 6737679
+     "size": 7203742
     },
     {
      "path": "smoothieware/smoothieboard/1.0a/converted/board.kicad_pro",
@@ -9395,7 +9395,7 @@
    "credit": "Arthur Wolf and Eric Sorenson",
    "source_url": "https://smoothieware.org/smoothieboard-beta",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.0.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
    "native": false,
    "colour": "black",
    "colour_known": false,
@@ -9403,7 +9403,7 @@
    "placeholders": 0,
    "picture": "smoothieware/smoothieboard/beta/view/board.webp",
    "model": "smoothieware/smoothieboard/beta/view/board.glb",
-   "model_size": 2346936,
+   "model_size": 2360552,
    "board": "smoothieware/smoothieboard/beta/converted/board.kicad_pcb",
    "schematics": [
     "smoothieware/smoothieboard/beta/converted/schematic/s.svg"
@@ -9425,7 +9425,7 @@
      "path": "smoothieware/smoothieboard/beta/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 4916418
+     "size": 5114720
     },
     {
      "path": "smoothieware/smoothieboard/beta/converted/board.kicad_pro",
@@ -9437,7 +9437,7 @@
      "path": "smoothieware/smoothieboard/beta/converted/board.kicad_dru",
      "kind": "converted",
      "label": "KiCad design rules",
-     "size": 188
+     "size": 368
     }
    ]
   },
@@ -9452,7 +9452,7 @@
    "credit": "Michael Moon and Mark Cooper",
    "source_url": "https://github.com/Smoothieware/Smoothieboard/tree/85d3e50",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.0.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -9482,7 +9482,7 @@
      "path": "smoothieware/smoothieboard/ks/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 6713139
+     "size": 7175384
     },
     {
      "path": "smoothieware/smoothieboard/ks/converted/board.kicad_pro",
