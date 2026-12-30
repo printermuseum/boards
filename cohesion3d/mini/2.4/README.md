@@ -3,7 +3,7 @@
 - Author: Ray Kholodovsky, Cohesion3D
 - Licence: CERN-OHL-1.2 or later, see `cern_ohl_v_1_2.txt`
 - Source: published here by the designer, December 2026
-- How: Converted from the Eagle board by Dutchman Electronics 0.5.0. The schematic was imported by KiCad 11.0.0-rc1, a release candidate, and saved for KiCad 10. Compare it with the original before you rely on it.
+- How: Converted from the Eagle board by Dutchman Electronics 0.6.1. The schematic was imported by KiCad 11.0.0-rc1, a release candidate, and saved for KiCad 10. Compare it with the original before you rely on it.
 - Documentation location: <https://github.com/printermuseum/boards/tree/main/cohesion3d/mini/2.4>
 - 3D model: <https://github.com/printermuseum/printer-parts/tree/main/Cohesion3D%20parts>
 

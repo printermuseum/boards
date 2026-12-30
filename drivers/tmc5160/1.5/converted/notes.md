@@ -1,9 +1,10 @@
 # How this was converted: SilentStepStick TMC5160 1.5
 
-Converted from the Eagle board by Dutchman Electronics 0.6.0.
+Converted from the Eagle board by Dutchman Electronics 0.6.1.
 
 ## What is different from the original
 
+- The maker's file has small areas where copper is not allowed. Our copper covers some of them, so compare those places with the original before you order boards.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
 - 28 keep-out drawings were left out, so keep-out areas are not checked.
 - Solder mask or paste openings of some pads are assumed or missing. Check them before you order boards or a stencil.

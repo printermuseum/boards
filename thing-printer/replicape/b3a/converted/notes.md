@@ -1,10 +1,10 @@
 # How this was converted: Replicape B3A
 
-Converted from the Eagle board by Dutchman Electronics 0.6.0.
+Converted from the Eagle board by Dutchman Electronics 0.6.1.
 
 ## What is different from the original
 
-- The maker's file asks for thermal spokes at pads in copper pours. Our KiCad file joins those pads solidly instead, so they need more heat to solder.
+- Long or offset pads with a hole still join copper pours solidly, without thermal spokes, so they need more heat to solder.
 - Copper pours can fill differently if you fill them again. Check them if you do.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
 - 644 keep-out drawings were left out, so keep-out areas are not checked.

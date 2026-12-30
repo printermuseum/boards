@@ -1,10 +1,10 @@
 # How this was converted: ARMadaptor
 
-Converted from the Eagle board by Dutchman Electronics 0.6.0.
+Converted from the Eagle board by Dutchman Electronics 0.6.1.
 
 ## What is different from the original
 
-- The maker's file asks for thermal spokes at pads in copper pours. Our KiCad file joins those pads solidly instead, so they need more heat to solder.
+- Long or offset pads with a hole still join copper pours solidly, without thermal spokes, so they need more heat to solder.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
 - Solder mask or paste openings of some pads are assumed or missing. Check them before you order boards or a stencil.
 - The source has no board outline that could be read.
