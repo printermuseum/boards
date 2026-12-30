@@ -7,6 +7,7 @@ Converted from the Eagle board by Dutchman Electronics 0.6.1.
 - Long or offset pads with a hole still join copper pours solidly, without thermal spokes, so they need more heat to solder.
 - The maker's file has small areas where copper is not allowed. Our copper covers some of them, so compare those places with the original before you order boards.
 - Copper pours can fill differently if you fill them again. Check them if you do.
+- Some copper areas are fixed shapes in our file, not zones, so KiCad doesn't refill them when you move a track.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
 - 218 keep-out drawings were left out, so keep-out areas are not checked.
 - Solder mask or paste openings of some pads are assumed or missing. Check them before you order boards or a stencil.

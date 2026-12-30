@@ -5,6 +5,7 @@ Converted from the Eagle board by Dutchman Electronics 0.6.1.
 ## What is different from the original
 
 - Long or offset pads with a hole still join copper pours solidly, without thermal spokes, so they need more heat to solder.
+- Some copper areas are fixed shapes in our file, not zones, so KiCad doesn't refill them when you move a track.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
 - 128 keep-out drawings were left out, so keep-out areas are not checked.
 - Solder mask or paste openings of some pads are assumed or missing. Check them before you order boards or a stencil.

@@ -7,7 +7,7 @@
 
 `original/` holds the maker's own files with their names unchanged. `converted/` holds our KiCad version and a drawing of the schematic. `view/` holds a picture and a 3D model.
 
-Long or offset pads with a hole, and pads turned at an odd angle, still join copper pours solidly, without thermal spokes, so they need more heat to solder. The maker's file has small areas where copper is not allowed. Our copper covers some of them, so compare those places with the original before you order boards.
+Long or offset pads with a hole, and pads turned at an odd angle, still join copper pours solidly, without thermal spokes, so they need more heat to solder. The maker's file has small areas where copper is not allowed. Our copper covers some of them, so compare those places with the original before you order boards. Some copper areas are fixed shapes in our file, not zones, so KiCad doesn't refill them when you move a track. The 3D model comes from an earlier conversion: some pads and mask openings differ a little from the KiCad file, and it has no thermal spokes.
 
 ## Versions
 
