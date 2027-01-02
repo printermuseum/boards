@@ -1,10 +1,10 @@
 # How this was converted: Printrboard F6
 
-Converted from the Eagle board by Dutchman Electronics 0.6.1.
+Converted from the Eagle board by Dutchman Electronics 0.6.2.
 
 ## What is different from the original
 
-- Long or offset pads with a hole, and pads turned at an odd angle, still join copper pours solidly, without thermal spokes, so they need more heat to solder.
+- Pads turned at an odd angle still join copper pours solidly, without thermal spokes, so they need more heat to solder.
 - Some copper areas are fixed shapes in our file, not zones, so KiCad doesn't refill them when you move a track.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
 - 320 keep-out drawings were left out, so keep-out areas are not checked.

@@ -1,10 +1,9 @@
 # How this was converted: Creality V1.1.x boards (Melzi type) Ender-3 and CR-10
 
-Converted from the Altium board by Dutchman Electronics 0.5.0.
+Converted from the Altium board by Dutchman Electronics 0.6.2.
 
 ## What is different from the original
 
-- 3 copper regions or pours were not read, or only their saved copper was kept.
 - Thermal relief spokes were not recovered: pads can join copper pours solidly.
 - Copper pours can fill differently if you fill them again. Check them if you do.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.

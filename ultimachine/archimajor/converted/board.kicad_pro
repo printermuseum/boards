@@ -3,7 +3,7 @@
     "design_settings": {
       "rules": {
         "min_clearance": 0.2032,
-        "min_copper_edge_clearance": 0.508,
+        "min_copper_edge_clearance": 0.256192,
         "min_hole_clearance": 0.203199,
         "min_hole_to_hole": 0.254,
         "min_through_hole_diameter": 0.254,
@@ -82,13 +82,5 @@
         "PWR_INPUT"
       ]
     }
-  },
-  "text_variables": {
-    "projectBoardVersion": "1.0c",
-    "projectDesigner": "UltiMachine",
-    "projectDocumentRevision": "b",
-    "projectTitle": "Archimajor",
-    "projectVersion": "1.0c",
-    "projectdocumentNumber": "."
   }
 }

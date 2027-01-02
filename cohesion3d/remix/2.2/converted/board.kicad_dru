@@ -6,7 +6,7 @@
 (rule "zones keep from unplated holes on B.Cu"
  (layer "B.Cu")
  (condition "A.Type == 'Zone' && B.Pad_Type == 'NPTH, mechanical'")
- (constraint hole_clearance (min 0.254mm)))
+ (constraint hole_clearance (min 0.4064mm)))
 (rule "zones keep from the edge on F.Cu"
  (layer "F.Cu")
  (condition "A.Type == 'Zone'")
@@ -14,4 +14,4 @@
 (rule "zones keep from unplated holes on F.Cu"
  (layer "F.Cu")
  (condition "A.Type == 'Zone' && B.Pad_Type == 'NPTH, mechanical'")
- (constraint hole_clearance (min 0.254mm)))
+ (constraint hole_clearance (min 0.4064mm)))

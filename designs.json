@@ -13,7 +13,7 @@
    "credit": "Aus3D",
    "source_url": "https://github.com/Aus3D/RUMBA-Plus/blob/946f34b495c6a69e9c38e6d663ba2f8281805a62/Source/RUMBA_plus.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -127,7 +127,7 @@
      "path": "aus3d/rumba-plus/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 1631738
+     "size": 1636467
     },
     {
      "path": "aus3d/rumba-plus/converted/board.kicad_pro",
@@ -139,7 +139,7 @@
      "path": "aus3d/rumba-plus/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 406456
+     "size": 410555
     },
     {
      "path": "aus3d/rumba-plus/converted/schematic/RUMBA_plus.kicad_sch",
@@ -160,7 +160,7 @@
    "credit": "Aus3D",
    "source_url": "https://github.com/Aus3D/RUMBA32/blob/38ff7621475318eb0da83aa8680359b85eebf35b/Source/RUMBA32.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -250,7 +250,7 @@
      "path": "aus3d/rumba32/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 2816158
+     "size": 2867795
     },
     {
      "path": "aus3d/rumba32/converted/board.kicad_pro",
@@ -262,7 +262,7 @@
      "path": "aus3d/rumba32/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 613317
+     "size": 620614
     },
     {
      "path": "aus3d/rumba32/converted/schematic/RUMBA32.kicad_sch",
@@ -963,7 +963,7 @@
    "credit": "Ray Kholodovsky (Cohesion3D), from Smoothieboard",
    "source_url": "https://github.com/printermuseum/boards/blob/main/cohesion3d/mini/2.3/original/C3D%20Mini%20v2.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "blue",
    "colour_known": true,
@@ -999,7 +999,7 @@
      "path": "cohesion3d/mini/2.3/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 2122699
+     "size": 2102039
     },
     {
      "path": "cohesion3d/mini/2.3/converted/board.kicad_pro",
@@ -1017,7 +1017,7 @@
      "path": "cohesion3d/mini/2.3/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 826864
+     "size": 816113
     },
     {
      "path": "cohesion3d/mini/2.3/converted/schematic/C3D Mini v2.kicad_sch",
@@ -1038,7 +1038,7 @@
    "credit": "Ray Kholodovsky (Cohesion3D), from Smoothieboard",
    "source_url": "https://github.com/printermuseum/boards/blob/main/cohesion3d/mini/2.4/original/C3D%20Mini%20v2.4.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "blue",
    "colour_known": true,
@@ -1074,7 +1074,7 @@
      "path": "cohesion3d/mini/2.4/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 2100539
+     "size": 2079859
     },
     {
      "path": "cohesion3d/mini/2.4/converted/board.kicad_pro",
@@ -1092,7 +1092,7 @@
      "path": "cohesion3d/mini/2.4/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 812541
+     "size": 802198
     },
     {
      "path": "cohesion3d/mini/2.4/converted/schematic/C3D Mini v2.4.kicad_sch",
@@ -1113,7 +1113,7 @@
    "credit": "Ray Kholodovsky (Cohesion3D), from Smoothieboard",
    "source_url": "https://github.com/printermuseum/boards/blob/main/cohesion3d/remix/2.2/original/C3D%20ReMix%20rev2.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "blue",
    "colour_known": true,
@@ -1215,7 +1215,7 @@
      "path": "cohesion3d/remix/2.2/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 2841051
+     "size": 2803482
     },
     {
      "path": "cohesion3d/remix/2.2/converted/board.kicad_pro",
@@ -1227,13 +1227,13 @@
      "path": "cohesion3d/remix/2.2/converted/board.kicad_dru",
      "kind": "converted",
      "label": "KiCad design rules",
-     "size": 629
+     "size": 631
     },
     {
      "path": "cohesion3d/remix/2.2/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 1125142
+     "size": 1100823
     },
     {
      "path": "cohesion3d/remix/2.2/converted/schematic/C3D ReMix rev2.kicad_sch",
@@ -1254,7 +1254,7 @@
    "credit": "Creality",
    "source_url": "https://github.com/Creality3DPrinting/Ender-3/blob/88c7758cea9d0d00a54fdb238bedb3b33425f409/Ender-3%20PCB/PCB%20Binary%20File/Ender-3.PCB",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -1288,7 +1288,7 @@
      "path": "creality/melzi-1.1/ender-3-and-cr-10/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 3276664
+     "size": 2843988
     },
     {
      "path": "creality/melzi-1.1/ender-3-and-cr-10/converted/board.kicad_pro",
@@ -1315,7 +1315,7 @@
    "credit": "Watterott (carrier board); Trinamic (chip)",
    "source_url": "https://github.com/watterott/SilentStepStick/blob/098b7518b0de31e6a12fda78c68ae2666b81fbb6/hardware/SilentStepStick-TMC2100_v20.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -1323,7 +1323,7 @@
    "placeholders": 0,
    "picture": "drivers/tmc2100/2.0/view/board.webp",
    "model": "drivers/tmc2100/2.0/view/board.glb",
-   "model_size": 400504,
+   "model_size": 400528,
    "board": "drivers/tmc2100/2.0/converted/board.kicad_pcb",
    "schematics": [
     "drivers/tmc2100/2.0/converted/schematic/SilentStepStick-TMC2100_v20.kicad_sch"
@@ -1357,7 +1357,7 @@
      "path": "drivers/tmc2100/2.0/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 592094
+     "size": 588696
     },
     {
      "path": "drivers/tmc2100/2.0/converted/board.kicad_pro",
@@ -1375,7 +1375,7 @@
      "path": "drivers/tmc2100/2.0/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 221265
+     "size": 219140
     },
     {
      "path": "drivers/tmc2100/2.0/converted/schematic/SilentStepStick-TMC2100_v20.kicad_sch",
@@ -1396,7 +1396,7 @@
    "credit": "Watterott (carrier board); Trinamic (chip)",
    "source_url": "https://github.com/watterott/SilentStepStick/blob/098b7518b0de31e6a12fda78c68ae2666b81fbb6/hardware/SilentStepStick-TMC2130_v20.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -1404,7 +1404,7 @@
    "placeholders": 0,
    "picture": "drivers/tmc2130/2.0/view/board.webp",
    "model": "drivers/tmc2130/2.0/view/board.glb",
-   "model_size": 374576,
+   "model_size": 374544,
    "board": "drivers/tmc2130/2.0/converted/board.kicad_pcb",
    "schematics": [
     "drivers/tmc2130/2.0/converted/schematic/SilentStepStick-TMC2130_v20.kicad_sch"
@@ -1438,7 +1438,7 @@
      "path": "drivers/tmc2130/2.0/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 553806
+     "size": 552817
     },
     {
      "path": "drivers/tmc2130/2.0/converted/board.kicad_pro",
@@ -1456,7 +1456,7 @@
      "path": "drivers/tmc2130/2.0/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 207584
+     "size": 206909
     },
     {
      "path": "drivers/tmc2130/2.0/converted/schematic/SilentStepStick-TMC2130_v20.kicad_sch",
@@ -1477,7 +1477,7 @@
    "credit": "Watterott (carrier board); Trinamic (chip)",
    "source_url": "https://github.com/watterott/SilentStepStick/blob/098b7518b0de31e6a12fda78c68ae2666b81fbb6/hardware/SilentStepStick-TMC2208_v20.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -1485,7 +1485,7 @@
    "placeholders": 0,
    "picture": "drivers/tmc2208/2.0/view/board.webp",
    "model": "drivers/tmc2208/2.0/view/board.glb",
-   "model_size": 322644,
+   "model_size": 322520,
    "board": "drivers/tmc2208/2.0/converted/board.kicad_pcb",
    "schematics": [
     "drivers/tmc2208/2.0/converted/schematic/SilentStepStick-TMC2208_v20.kicad_sch"
@@ -1519,7 +1519,7 @@
      "path": "drivers/tmc2208/2.0/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 543273
+     "size": 537180
     },
     {
      "path": "drivers/tmc2208/2.0/converted/board.kicad_pro",
@@ -1531,7 +1531,7 @@
      "path": "drivers/tmc2208/2.0/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 195978
+     "size": 192123
     },
     {
      "path": "drivers/tmc2208/2.0/converted/schematic/SilentStepStick-TMC2208_v20.kicad_sch",
@@ -1552,7 +1552,7 @@
    "credit": "Watterott (carrier board); Trinamic (chip)",
    "source_url": "https://github.com/watterott/SilentStepStick/blob/098b7518b0de31e6a12fda78c68ae2666b81fbb6/hardware/SilentStepStick-TMC2209_v20.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -1560,7 +1560,7 @@
    "placeholders": 0,
    "picture": "drivers/tmc2209/2.0/view/board.webp",
    "model": "drivers/tmc2209/2.0/view/board.glb",
-   "model_size": 332620,
+   "model_size": 332652,
    "board": "drivers/tmc2209/2.0/converted/board.kicad_pcb",
    "schematics": [
     "drivers/tmc2209/2.0/converted/schematic/SilentStepStick-TMC2209_v20.kicad_sch"
@@ -1594,7 +1594,7 @@
      "path": "drivers/tmc2209/2.0/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 555377
+     "size": 549247
     },
     {
      "path": "drivers/tmc2209/2.0/converted/board.kicad_pro",
@@ -1612,7 +1612,7 @@
      "path": "drivers/tmc2209/2.0/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 201357
+     "size": 197299
     },
     {
      "path": "drivers/tmc2209/2.0/converted/schematic/SilentStepStick-TMC2209_v20.kicad_sch",
@@ -1633,7 +1633,7 @@
    "credit": "Watterott (carrier board); Trinamic (chip)",
    "source_url": "https://github.com/watterott/SilentStepStick/blob/098b7518b0de31e6a12fda78c68ae2666b81fbb6/hardware/SilentStepStick-TMC5160_v15.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -1641,7 +1641,7 @@
    "placeholders": 0,
    "picture": "drivers/tmc5160/1.5/view/board.webp",
    "model": "drivers/tmc5160/1.5/view/board.glb",
-   "model_size": 584180,
+   "model_size": 584016,
    "board": "drivers/tmc5160/1.5/converted/board.kicad_pcb",
    "schematics": [
     "drivers/tmc5160/1.5/converted/schematic/SilentStepStick-TMC5160_v15.kicad_sch"
@@ -1675,7 +1675,7 @@
      "path": "drivers/tmc5160/1.5/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 864274
+     "size": 844314
     },
     {
      "path": "drivers/tmc5160/1.5/converted/board.kicad_pro",
@@ -1687,7 +1687,7 @@
      "path": "drivers/tmc5160/1.5/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 324664
+     "size": 313809
     },
     {
      "path": "drivers/tmc5160/1.5/converted/schematic/SilentStepStick-TMC5160_v15.kicad_sch",
@@ -3370,7 +3370,7 @@
    "credit": "FYSETC",
    "source_url": "https://github.com/FYSETC/FYSETC-S6/blob/8f9daf08ce6e459221093ecce267da8d2e3f6b36/hardware/V1.2/SCH%26PCB/S6%20V1.2.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -3484,7 +3484,7 @@
      "path": "fysetc/s6/1.2/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 2734965
+     "size": 2834772
     },
     {
      "path": "fysetc/s6/1.2/converted/board.kicad_pro",
@@ -3553,7 +3553,7 @@
    "credit": "hartk1213",
    "source_url": "https://github.com/hartk1213/MISC/blob/cabaa95b303cacd00176aab108f44c59a3ad4684/PCBs/Stealthburner_Toolhead_PCB/Production%20Files/StealthburnerPCB/Standard/Gerber_Stealthburner.zip",
    "format": "Gerber",
-   "route": "Rebuilt from the Gerber and drill files by Dutchman Electronics 0.5.0.",
+   "route": "Rebuilt from the Gerber and drill files by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -3607,13 +3607,13 @@
      "path": "hartk/stealthburner-toolhead/one-piece-rev-4/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 914722
+     "size": 599673
     },
     {
      "path": "hartk/stealthburner-toolhead/one-piece-rev-4/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 246915
+     "size": 290446
     },
     {
      "path": "hartk/stealthburner-toolhead/one-piece-rev-4/converted/schematic/schematic.svg",
@@ -5143,7 +5143,7 @@
    "credit": "unrepentantgeek (Metrix Create:Space)",
    "source_url": "https://github.com/unrepentantgeek/Brainwave/blob/c3822374f0d67838370c5091204f8d8a246a0e4b/brainwave/brainwave.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -5151,7 +5151,7 @@
    "placeholders": 0,
    "picture": "metrix/brainwave/view/board.webp",
    "model": "metrix/brainwave/view/board.glb",
-   "model_size": 915956,
+   "model_size": 920832,
    "board": "metrix/brainwave/converted/board.kicad_pcb",
    "schematics": [
     "metrix/brainwave/converted/schematic/brainwave.kicad_sch"
@@ -5191,7 +5191,7 @@
      "path": "metrix/brainwave/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 810106
+     "size": 829035
     },
     {
      "path": "metrix/brainwave/converted/board.kicad_pro",
@@ -5203,7 +5203,7 @@
      "path": "metrix/brainwave/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 254254
+     "size": 257983
     },
     {
      "path": "metrix/brainwave/converted/schematic/brainwave.kicad_sch",
@@ -5224,7 +5224,7 @@
    "credit": "Printrbot",
    "source_url": "https://github.com/Printrbot/printrboard/blob/20665ae6fa7743c1c856cd1e08e86c99f5826d47/Printrboard.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -5232,7 +5232,7 @@
    "placeholders": 0,
    "picture": "printrbot/printrboard-f/view/board.webp",
    "model": "printrbot/printrboard-f/view/board.glb",
-   "model_size": 1610716,
+   "model_size": 1613284,
    "board": "printrbot/printrboard-f/converted/board.kicad_pcb",
    "schematics": [
     "printrbot/printrboard-f/converted/schematic/Printrboard.kicad_sch"
@@ -5272,7 +5272,7 @@
      "path": "printrbot/printrboard-f/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 4448926
+     "size": 4477390
     },
     {
      "path": "printrbot/printrboard-f/converted/board.kicad_pro",
@@ -5284,7 +5284,7 @@
      "path": "printrbot/printrboard-f/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 1048759
+     "size": 1059678
     },
     {
      "path": "printrbot/printrboard-f/converted/schematic/Printrboard.kicad_sch",
@@ -5776,7 +5776,7 @@
    "credit": "Laine Walker-Avina (lwalkera)",
    "source_url": "https://github.com/Printrbot/printrboard/blob/20665ae6fa7743c1c856cd1e08e86c99f5826d47/Extrudrboard.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -5784,7 +5784,7 @@
    "placeholders": 0,
    "picture": "printrbot/printrboard/extrudrboard/view/board.webp",
    "model": "printrbot/printrboard/extrudrboard/view/board.glb",
-   "model_size": 720384,
+   "model_size": 723624,
    "board": "printrbot/printrboard/extrudrboard/converted/board.kicad_pcb",
    "schematics": [
     "printrbot/printrboard/extrudrboard/converted/schematic/Extrudrboard.kicad_sch"
@@ -5824,7 +5824,7 @@
      "path": "printrbot/printrboard/extrudrboard/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 1638581
+     "size": 1649384
     },
     {
      "path": "printrbot/printrboard/extrudrboard/converted/board.kicad_pro",
@@ -5836,7 +5836,7 @@
      "path": "printrbot/printrboard/extrudrboard/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 449713
+     "size": 453846
     },
     {
      "path": "printrbot/printrboard/extrudrboard/converted/schematic/Extrudrboard.kicad_sch",
@@ -6824,7 +6824,7 @@
    "credit": "Adrian Bowyer",
    "source_url": "https://github.com/reprappro/ARMadaptor/blob/b337aa4e8ce82fedf70b23c266a6884d1d315e9d/arm-adaptor.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -6872,7 +6872,7 @@
      "path": "reprappro/armadaptor/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 242678
+     "size": 245227
     },
     {
      "path": "reprappro/armadaptor/converted/board.kicad_pro",
@@ -6884,7 +6884,7 @@
      "path": "reprappro/armadaptor/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 101246
+     "size": 102638
     },
     {
      "path": "reprappro/armadaptor/converted/schematic/arm-adaptor.kicad_sch",
@@ -6905,7 +6905,7 @@
    "credit": "Joem and Adrian Bowyer",
    "source_url": "https://github.com/reprappro/melzi/blob/750ec197ee60ff28373151de2a87c0ab7c87570d/melzi.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -6913,7 +6913,7 @@
    "placeholders": 0,
    "picture": "reprappro/melzi/view/board.webp",
    "model": "reprappro/melzi/view/board.glb",
-   "model_size": 1725392,
+   "model_size": 1725072,
    "board": "reprappro/melzi/converted/board.kicad_pcb",
    "schematics": [
     "reprappro/melzi/converted/schematic/melzi.kicad_sch"
@@ -7001,7 +7001,7 @@
      "path": "reprappro/melzi/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 2269418
+     "size": 2262003
     },
     {
      "path": "reprappro/melzi/converted/board.kicad_pro",
@@ -7019,7 +7019,7 @@
      "path": "reprappro/melzi/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 909309
+     "size": 903070
     },
     {
      "path": "reprappro/melzi/converted/schematic/melzi.kicad_sch",
@@ -7718,7 +7718,7 @@
    "credit": "raykholo",
    "source_url": "https://smoothieware.org/extensions/historical-large-mosfet-eagle",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -7726,7 +7726,7 @@
    "placeholders": 0,
    "picture": "smoothieware/large-mosfet-eagle/legacy/view/board.webp",
    "model": "smoothieware/large-mosfet-eagle/legacy/view/board.glb",
-   "model_size": 202392,
+   "model_size": 201984,
    "board": "smoothieware/large-mosfet-eagle/legacy/converted/board.kicad_pcb",
    "schematics": [
     "smoothieware/large-mosfet-eagle/legacy/converted/schematic/s.svg"
@@ -7748,7 +7748,7 @@
      "path": "smoothieware/large-mosfet-eagle/legacy/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 106837
+     "size": 101306
     },
     {
      "path": "smoothieware/large-mosfet-eagle/legacy/converted/board.kicad_pro",
@@ -8421,7 +8421,7 @@
    "credit": "raykholo",
    "source_url": "https://smoothieware.org/extensions/historical-small-mosfet-eagle",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -8429,7 +8429,7 @@
    "placeholders": 0,
    "picture": "smoothieware/small-mosfet-eagle/legacy/view/board.webp",
    "model": "smoothieware/small-mosfet-eagle/legacy/view/board.glb",
-   "model_size": 150588,
+   "model_size": 149944,
    "board": "smoothieware/small-mosfet-eagle/legacy/converted/board.kicad_pcb",
    "schematics": [
     "smoothieware/small-mosfet-eagle/legacy/converted/schematic/s.svg"
@@ -8451,7 +8451,7 @@
      "path": "smoothieware/small-mosfet-eagle/legacy/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 82455
+     "size": 77784
     },
     {
      "path": "smoothieware/small-mosfet-eagle/legacy/converted/board.kicad_pro",
@@ -8517,7 +8517,7 @@
    "credit": "Smoothie project",
    "source_url": "https://github.com/Smoothieware/Smoothieboard/blob/8f87131dce9818a4e395da4c8ebd5a6a4f43c129/smoothieboard-5driver.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -8592,7 +8592,7 @@
      "path": "smoothieware/smoothieboard-1.1/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 7544727
+     "size": 7646253
     },
     {
      "path": "smoothieware/smoothieboard-1.1/converted/board.kicad_pro",
@@ -8604,13 +8604,13 @@
      "path": "smoothieware/smoothieboard-1.1/converted/board.kicad_dru",
      "kind": "converted",
      "label": "KiCad design rules",
-     "size": 191
+     "size": 192
     },
     {
      "path": "smoothieware/smoothieboard-1.1/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 2497911
+     "size": 2533644
     },
     {
      "path": "smoothieware/smoothieboard-1.1/converted/schematic/smoothieboard-5driver.kicad_sch",
@@ -9114,7 +9114,7 @@
    "credit": "Logxen (commit author)",
    "source_url": "https://github.com/Smoothieware/Smoothieboard/tree/52bfe6d",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": false,
@@ -9122,7 +9122,7 @@
    "placeholders": 0,
    "picture": "smoothieware/smoothieboard/0driver/view/board.webp",
    "model": "smoothieware/smoothieboard/0driver/view/board.glb",
-   "model_size": 2311520,
+   "model_size": 2329348,
    "board": "smoothieware/smoothieboard/0driver/converted/board.kicad_pcb",
    "schematics": [
     "smoothieware/smoothieboard/0driver/converted/schematic/s.svg"
@@ -9144,7 +9144,7 @@
      "path": "smoothieware/smoothieboard/0driver/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 5809257
+     "size": 5854358
     },
     {
      "path": "smoothieware/smoothieboard/0driver/converted/board.kicad_pro",
@@ -9156,7 +9156,7 @@
      "path": "smoothieware/smoothieboard/0driver/converted/board.kicad_dru",
      "kind": "converted",
      "label": "KiCad design rules",
-     "size": 371
+     "size": 372
     }
    ]
   },
@@ -9171,7 +9171,7 @@
    "credit": "Mark Cooper and Michael Moon",
    "source_url": "https://github.com/Smoothieware/Smoothieboard",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -9201,7 +9201,7 @@
      "path": "smoothieware/smoothieboard/1.0/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 7174348
+     "size": 7300301
     },
     {
      "path": "smoothieware/smoothieboard/1.0/converted/board.kicad_pro",
@@ -9213,7 +9213,7 @@
      "path": "smoothieware/smoothieboard/1.0/converted/board.kicad_dru",
      "kind": "converted",
      "label": "KiCad design rules",
-     "size": 191
+     "size": 192
     }
    ],
    "versions": [
@@ -9290,7 +9290,7 @@
    "credit": "Mark Cooper",
    "source_url": "https://github.com/Smoothieware/Smoothieboard",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -9320,7 +9320,7 @@
      "path": "smoothieware/smoothieboard/1.0a/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 7203742
+     "size": 7329690
     },
     {
      "path": "smoothieware/smoothieboard/1.0a/converted/board.kicad_pro",
@@ -9395,7 +9395,7 @@
    "credit": "Arthur Wolf and Eric Sorenson",
    "source_url": "https://smoothieware.org/smoothieboard-beta",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": false,
@@ -9403,7 +9403,7 @@
    "placeholders": 0,
    "picture": "smoothieware/smoothieboard/beta/view/board.webp",
    "model": "smoothieware/smoothieboard/beta/view/board.glb",
-   "model_size": 2360552,
+   "model_size": 2379576,
    "board": "smoothieware/smoothieboard/beta/converted/board.kicad_pcb",
    "schematics": [
     "smoothieware/smoothieboard/beta/converted/schematic/s.svg"
@@ -9425,7 +9425,7 @@
      "path": "smoothieware/smoothieboard/beta/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 5114720
+     "size": 5229246
     },
     {
      "path": "smoothieware/smoothieboard/beta/converted/board.kicad_pro",
@@ -9452,7 +9452,7 @@
    "credit": "Michael Moon and Mark Cooper",
    "source_url": "https://github.com/Smoothieware/Smoothieboard/tree/85d3e50",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -9482,7 +9482,7 @@
      "path": "smoothieware/smoothieboard/ks/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 7175384
+     "size": 7301336
     },
     {
      "path": "smoothieware/smoothieboard/ks/converted/board.kicad_pro",
@@ -9494,7 +9494,7 @@
      "path": "smoothieware/smoothieboard/ks/converted/board.kicad_dru",
      "kind": "converted",
      "label": "KiCad design rules",
-     "size": 191
+     "size": 192
     }
    ],
    "versions": [
@@ -9793,7 +9793,7 @@
    "credit": "StephS",
    "source_url": "https://github.com/StephS/Teensylu/blob/028cee0669b0f113c8beaeff49d9a5b818307843/TeensyluV1-2Layer/Teensylu-1.3a.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -9801,7 +9801,7 @@
    "placeholders": 0,
    "picture": "stephs/teensylu/1.3a/view/board.webp",
    "model": "stephs/teensylu/1.3a/view/board.glb",
-   "model_size": 1626124,
+   "model_size": 1632044,
    "board": "stephs/teensylu/1.3a/converted/board.kicad_pcb",
    "schematics": [
     "stephs/teensylu/1.3a/converted/schematic/Teensylu-1.3a.kicad_sch"
@@ -9865,7 +9865,7 @@
      "path": "stephs/teensylu/1.3a/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 1713632
+     "size": 1694152
     },
     {
      "path": "stephs/teensylu/1.3a/converted/board.kicad_pro",
@@ -9877,7 +9877,7 @@
      "path": "stephs/teensylu/1.3a/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 651826
+     "size": 643049
     },
     {
      "path": "stephs/teensylu/1.3a/converted/schematic/Teensylu-1.3a.kicad_sch",
@@ -9898,7 +9898,7 @@
    "credit": "Elias Bakken",
    "source_url": "https://github.com/intelligent-agent/replicape/blob/79c1fd78ff63645b2dc4fdc255f2bf44b8e027ae/Reach_rev_B0/Reach_B0.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -9958,7 +9958,7 @@
      "path": "thing-printer/reach/b0/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 2407553
+     "size": 2413281
     },
     {
      "path": "thing-printer/reach/b0/converted/board.kicad_pro",
@@ -9970,7 +9970,7 @@
      "path": "thing-printer/reach/b0/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 605788
+     "size": 608797
     },
     {
      "path": "thing-printer/reach/b0/converted/schematic/Reach_B0.kicad_sch",
@@ -9991,7 +9991,7 @@
    "credit": "Elias Bakken",
    "source_url": "https://github.com/intelligent-agent/replicape/blob/79c1fd78ff63645b2dc4fdc255f2bf44b8e027ae/PCB_rev_B3A/Replicape_B3A.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "black",
    "colour_known": true,
@@ -9999,7 +9999,7 @@
    "placeholders": 0,
    "picture": "thing-printer/replicape/b3a/view/board.webp",
    "model": "thing-printer/replicape/b3a/view/board.glb",
-   "model_size": 2409400,
+   "model_size": 2414512,
    "board": "thing-printer/replicape/b3a/converted/board.kicad_pcb",
    "schematics": [
     "thing-printer/replicape/b3a/converted/schematic/Replicape_B3A.kicad_sch"
@@ -10189,7 +10189,7 @@
      "path": "thing-printer/replicape/b3a/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 5166280
+     "size": 5195687
     },
     {
      "path": "thing-printer/replicape/b3a/converted/board.kicad_pro",
@@ -10207,7 +10207,7 @@
      "path": "thing-printer/replicape/b3a/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 1588764
+     "size": 1600234
     },
     {
      "path": "thing-printer/replicape/b3a/converted/schematic/Replicape_B3A.kicad_sch",
@@ -11147,7 +11147,7 @@
    "credit": "UltiMachine",
    "source_url": "https://github.com/ultimachine/Archim/blob/805f96bd3acd46d71e60b254f566ae30c9c54825/Archim.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -11514,7 +11514,7 @@
      "path": "ultimachine/archim/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 13083663
+     "size": 8724626
     },
     {
      "path": "ultimachine/archim/converted/board.kicad_pro",
@@ -11526,7 +11526,7 @@
      "path": "ultimachine/archim/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 1202073
+     "size": 998178
     },
     {
      "path": "ultimachine/archim/converted/schematic/Microcontroller.kicad_sch",
@@ -11589,7 +11589,7 @@
    "credit": "UltiMachine",
    "source_url": "https://github.com/ultimachine/Archimajor/blob/f2cfa6385ed71fca86a9b30ec4ea21ce3679edf6/Archimajor.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -11895,19 +11895,19 @@
      "path": "ultimachine/archimajor/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 25443138
+     "size": 34722933
     },
     {
      "path": "ultimachine/archimajor/converted/board.kicad_pro",
      "kind": "converted",
      "label": "KiCad project",
-     "size": 1644
+     "size": 1414
     },
     {
      "path": "ultimachine/archimajor/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 3724273
+     "size": 3009433
     },
     {
      "path": "ultimachine/archimajor/converted/schematic/Archimajor.kicad_sch",
@@ -12000,7 +12000,7 @@
    "credit": "UltiMachine",
    "source_url": "https://github.com/ultimachine/ATX-PSU-Dev-Board/blob/03f50ad2f955442372e50e8181682c12f516d1f7/src/atxpsudevboard_0-1b.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -12008,7 +12008,7 @@
    "placeholders": 0,
    "picture": "ultimachine/atx-psu-dev-board/0.1b/view/board.webp",
    "model": "ultimachine/atx-psu-dev-board/0.1b/view/board.glb",
-   "model_size": 456684,
+   "model_size": 490204,
    "board": "ultimachine/atx-psu-dev-board/0.1b/converted/board.kicad_pcb",
    "schematics": [
     "ultimachine/atx-psu-dev-board/0.1b/converted/schematic/atxpsudevboard_0-1b.kicad_sch"
@@ -12048,7 +12048,7 @@
      "path": "ultimachine/atx-psu-dev-board/0.1b/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 535027
+     "size": 686077
     },
     {
      "path": "ultimachine/atx-psu-dev-board/0.1b/converted/board.kicad_pro",
@@ -12066,7 +12066,7 @@
      "path": "ultimachine/atx-psu-dev-board/0.1b/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 221831
+     "size": 273702
     },
     {
      "path": "ultimachine/atx-psu-dev-board/0.1b/converted/schematic/atxpsudevboard_0-1b.kicad_sch",
@@ -12087,7 +12087,7 @@
    "credit": "UltiMachine",
    "source_url": "https://github.com/ultimachine/Einsy-Rambo/blob/11e0bdebb0709aad8b2699fa6be856e36436582b/board/Einsy_Rambo.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -12414,7 +12414,7 @@
      "path": "ultimachine/einsy-rambo/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 9255234
+     "size": 6616720
     },
     {
      "path": "ultimachine/einsy-rambo/converted/board.kicad_pro",
@@ -12426,7 +12426,7 @@
      "path": "ultimachine/einsy-rambo/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 1254004
+     "size": 1166103
     },
     {
      "path": "ultimachine/einsy-rambo/converted/schematic/Connectors.kicad_sch",
@@ -12501,7 +12501,7 @@
    "credit": "UltiMachine",
    "source_url": "https://github.com/ultimachine/EinsyRetro/blob/44f246624638fb1b0224f1eb2ffcaac339169926/board/EinsyRetro.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -12822,7 +12822,7 @@
      "path": "ultimachine/einsy-retro/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 8528518
+     "size": 6005316
     },
     {
      "path": "ultimachine/einsy-retro/converted/board.kicad_pro",
@@ -12834,7 +12834,7 @@
      "path": "ultimachine/einsy-retro/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 1042807
+     "size": 958100
     },
     {
      "path": "ultimachine/einsy-retro/converted/schematic/Connectors.kicad_sch",
@@ -12909,7 +12909,7 @@
    "credit": "Johnny Russell (johnnyr)",
    "source_url": "https://github.com/ultimachine/Mini-Rambo/blob/6287e920c7614f303eab3779fdcc944a9efb25cc/board/Mini-Rambo.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -13232,7 +13232,7 @@
      "path": "ultimachine/mini-rambo/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 5502845
+     "size": 3614950
     },
     {
      "path": "ultimachine/mini-rambo/converted/board.kicad_pro",
@@ -13244,7 +13244,7 @@
      "path": "ultimachine/mini-rambo/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 452515
+     "size": 383973
     },
     {
      "path": "ultimachine/mini-rambo/converted/schematic/Heaters.kicad_sch",
@@ -13295,7 +13295,7 @@
    "credit": "Johnny Russell (johnnyr)",
    "source_url": "https://github.com/ultimachine/RAMBo/blob/8701beaa8cfdfd1b838b0de039adca724b31e615/board/RAMBo.brd",
    "format": "Eagle",
-   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.1.",
+   "route": "Converted from the Eagle board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": true,
@@ -13303,7 +13303,7 @@
    "placeholders": 0,
    "picture": "ultimachine/rambo-1.3/1.3l/view/board.webp",
    "model": "ultimachine/rambo-1.3/1.3l/view/board.glb",
-   "model_size": 3886192,
+   "model_size": 3934148,
    "board": "ultimachine/rambo-1.3/1.3l/converted/board.kicad_pcb",
    "schematics": [
     "ultimachine/rambo-1.3/1.3l/converted/schematic/RAMBo.kicad_sch"
@@ -13373,7 +13373,7 @@
      "path": "ultimachine/rambo-1.3/1.3l/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 10642229
+     "size": 9568673
     },
     {
      "path": "ultimachine/rambo-1.3/1.3l/converted/board.kicad_pro",
@@ -13385,13 +13385,13 @@
      "path": "ultimachine/rambo-1.3/1.3l/converted/board.kicad_dru",
      "kind": "converted",
      "label": "KiCad design rules",
-     "size": 187
+     "size": 188
     },
     {
      "path": "ultimachine/rambo-1.3/1.3l/converted/board.circuit.json.gz",
      "kind": "converted",
      "label": "Circuit JSON, compressed",
-     "size": 3353228
+     "size": 2813592
     },
     {
      "path": "ultimachine/rambo-1.3/1.3l/converted/schematic/RAMBo.kicad_sch",
@@ -13935,7 +13935,7 @@
    "credit": "Ultimaker",
    "source_url": "https://github.com/Ultimaker/Ultimaker2/blob/de64dcd8bf8bc56c8d8938633f78e01e7babd376/1546%20ultimainboard%20V2.1.4/Ultimaker_V2.1.4.PcbDoc",
    "format": "Altium",
-   "route": "Converted from the Altium board by Dutchman Electronics 0.5.0.",
+   "route": "Converted from the Altium board by Dutchman Electronics 0.6.2.",
    "native": false,
    "colour": "green",
    "colour_known": false,
@@ -14029,7 +14029,7 @@
      "path": "ultimaker/ultimainboard-2.1.4/converted/board.kicad_pcb",
      "kind": "converted",
      "label": "KiCad board",
-     "size": 3553347
+     "size": 4466503
     },
     {
      "path": "ultimaker/ultimainboard-2.1.4/converted/board.kicad_pro",
