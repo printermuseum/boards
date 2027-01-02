@@ -1,5 +1,7 @@
 # How this was converted: Archimajor
 
+> **Do not order boards from this version: on inner copper layer 3 the conversion added 1,026 rings around pads and vias that the maker's own manufacturing files do not have. At 139 places they meet the copper plane, which would short them. A corrected conversion is being prepared.**
+
 Converted from the Altium board by Dutchman Electronics 0.6.2.
 
 ## What is different from the original
