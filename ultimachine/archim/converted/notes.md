@@ -1,6 +1,6 @@
 # How this was converted: Archim
 
-Converted from the Altium board by Dutchman Electronics 0.5.0.
+Converted from the Altium board by Dutchman Electronics 0.6.2.
 
 ## What is different from the original
 

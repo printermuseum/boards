@@ -1,6 +1,6 @@
 # How this was converted: SilentStepStick TMC5160 1.5
 
-Converted from the Eagle board by Dutchman Electronics 0.6.1.
+Converted from the Eagle board by Dutchman Electronics 0.6.2.
 
 ## What is different from the original
 

@@ -1,10 +1,9 @@
 # How this was converted: Ultimainboard v2.1.4
 
-Converted from the Altium board by Dutchman Electronics 0.5.0.
+Converted from the Altium board by Dutchman Electronics 0.6.2.
 
 ## What is different from the original
 
-- 177 copper regions or pours were not read, or only their saved copper was kept.
 - Copper pours can fill differently if you fill them again. Check them if you do.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
 - The maker's own file has places where different nets touch or are joined (6 notes). Check them before you make the board.

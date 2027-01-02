@@ -1,10 +1,10 @@
 # How this was converted: Smoothieboard v1.1
 
-Converted from the Eagle board by Dutchman Electronics 0.6.1.
+Converted from the Eagle board by Dutchman Electronics 0.6.2.
 
 ## What is different from the original
 
-- Long or offset pads with a hole, and pads turned at an odd angle, still join copper pours solidly, without thermal spokes, so they need more heat to solder.
+- Pads turned at an odd angle still join copper pours solidly, without thermal spokes, so they need more heat to solder.
 - The maker's file has small areas where copper is not allowed. Our copper covers some of them, so compare those places with the original before you order boards.
 - Copper pours can fill differently if you fill them again. Check them if you do.
 - Some copper areas are fixed shapes in our file, not zones, so KiCad doesn't refill them when you move a track.

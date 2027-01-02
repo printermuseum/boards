@@ -1,10 +1,9 @@
 # How this was converted: RAMBo 1.3 1.3L
 
-Converted from the Eagle board by Dutchman Electronics 0.6.1.
+Converted from the Eagle board by Dutchman Electronics 0.6.2.
 
 ## What is different from the original
 
-- Long or offset pads with a hole still join copper pours solidly, without thermal spokes, so they need more heat to solder.
 - Copper pours can fill differently if you fill them again. Check them if you do.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.
 - 552 keep-out drawings were left out, so keep-out areas are not checked.

@@ -1,6 +1,6 @@
 # How this was converted: Cohesion3D Mini 2.4
 
-Converted from the Eagle board by Dutchman Electronics 0.6.1.
+Converted from the Eagle board by Dutchman Electronics 0.6.2.
 
 ## What is different from the original
 
