@@ -1,7 +1,7 @@
 # RRD GLCD adapter (GlcdAdapter2)
 
 - Author: Laurent Le Goff (llegoff)
-- Licence: CERN-OHL-1.2
+- License: CERN-OHL-1.2
 - Source: <https://smoothieware.org/rrdglcdadapter>
 - How: Converted from the Eagle board by Dutchman Electronics 0.6.1. Compare it with the original before you rely on it.
 

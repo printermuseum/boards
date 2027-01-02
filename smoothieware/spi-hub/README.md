@@ -1,7 +1,7 @@
 # SPI Hub v15
 
 - Author: Smoothieware contributors
-- Licence: CERN-OHL-S-2.0
+- License: CERN-OHL-S-2.0
 - Source: <https://smoothieware.org/extensions/spi-hub>
 - How: Drawn from the maker's Gerber and drill files, so the board is shown bare.
 

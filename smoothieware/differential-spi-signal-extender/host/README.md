@@ -1,7 +1,7 @@
 # Differential SPI signal extender (host) v19
 
 - Author: Smoothieware contributors
-- Licence: CERN-OHL-S-2.0
+- License: CERN-OHL-S-2.0
 - Source: <https://smoothieware.org/extensions/differential-spi-signal-extender>
 - How: Drawn from the maker's Gerber and drill files, so the board is shown bare.
 

@@ -1,7 +1,7 @@
 # GLCD to Azteeg X5 Mini adapter (GLCD2X5 V1.0)
 
 - Author: Kevin Warner (MIY Olympia), for UltiBots
-- Licence: CERN-OHL-1.2 or later
+- License: CERN-OHL-1.2 or later
 - Source: <https://github.com/Verohomie/GLCD2X5>
 - How: rebuilt as a KiCad board from the DesignSpark PCB file by a script made for this one file. The outline, pads, vias, tracks and silkscreen places come from that file. Compare it with the original before you rely on it.
 

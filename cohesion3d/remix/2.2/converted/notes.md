@@ -7,7 +7,7 @@ Converted from the Eagle board by Dutchman Electronics 0.6.1.
 - Checked against the maker's Gerber files of October 2016: all 767 holes and all 804 pads are at the same place.
 - Some copper pours are written as fixed copper, because KiCad could cut them back or lose a connection when it fills them again.
 - The boards were made with a blue solder mask and gold-plated pads (ENIG). We set both in the KiCad file.
-- The colours and connector shapes of the 3D model follow photos of the real board.
+- The colors and connector shapes of the 3D model follow photos of the real board.
 - The designer's printed text is on Eagle layer 156, CUSTOMSILK. We put it on the top silkscreen.
 - Copper pours can fill differently if you fill them again. Check them if you do.
 - Design rules are only partly carried over. Set the maker's rules again before you order boards.

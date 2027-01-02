@@ -1,7 +1,7 @@
 # Smoothieboard beta, four drivers
 
 - Author: Arthur Wolf and Eric Sorenson
-- Licence: CERN-OHL-1.2 or later
+- License: CERN-OHL-1.2 or later
 - Source: <https://smoothieware.org/smoothieboard-beta>
 - How: Converted from the Eagle board by Dutchman Electronics 0.6.1. Compare it with the original before you rely on it.
 

@@ -1,7 +1,7 @@
 # Smoothieboard Kickstarter version
 
 - Author: Michael Moon and Mark Cooper
-- Licence: CERN-OHL-1.2 or later
+- License: CERN-OHL-1.2 or later
 - Source: <https://github.com/Smoothieware/Smoothieboard/tree/85d3e50>
 - How: Converted from the Eagle board by Dutchman Electronics 0.6.1. Compare it with the original before you rely on it.
 

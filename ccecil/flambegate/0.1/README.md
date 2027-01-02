@@ -1,7 +1,7 @@
 # Flambegate high-side heater shutoff 0.1
 
 - Author: Chris Cecil
-- Licence: GPL-3.0
+- License: GPL-3.0
 - Source: <https://smoothieware.org/extensions/historical-flambegate>
 - How: The maker's own file is KiCad; nothing was converted. `converted/` holds drawings made from it.
 

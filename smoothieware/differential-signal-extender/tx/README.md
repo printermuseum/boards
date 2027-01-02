@@ -1,7 +1,7 @@
 # Differential signal extender (tx) v16
 
 - Author: Smoothieware contributors
-- Licence: CERN-OHL-S-2.0
+- License: CERN-OHL-S-2.0
 - Source: <https://smoothieware.org/extensions/differential-signal-extender>
 - How: Drawn from the maker's Gerber and drill files, so the board is shown bare.
 

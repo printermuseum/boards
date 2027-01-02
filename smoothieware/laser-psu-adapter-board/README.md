@@ -1,7 +1,7 @@
 # Laser PSU adapter board v29
 
 - Author: Smoothieware contributors
-- Licence: CERN-OHL-S-2.0
+- License: CERN-OHL-S-2.0
 - Source: <https://smoothieware.org/extensions/laser-psu-adapter-board>
 - How: The maker's own file is KiCad; nothing was converted.
 

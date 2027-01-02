@@ -1,7 +1,7 @@
 # S6 1.2
 
 - Author: FYSETC
-- Licence: GPL-2.0
+- License: GPL-2.0
 - Source: [FYSETC/FYSETC-S6](https://github.com/FYSETC/FYSETC-S6/blob/8f9daf08ce6e459221093ecce267da8d2e3f6b36/hardware/V1.2/SCH%26PCB/S6%20V1.2.PcbDoc), commit `8f9daf08ce6e`
 - How: Converted from the Altium board by Dutchman Electronics 0.5.0. The schematic was imported by KiCad 11.0.0-rc1, a release candidate, and saved for KiCad 10. Compare it with the original before you rely on it.
 

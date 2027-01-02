@@ -1,7 +1,7 @@
 # MightyBoard E
 
 - Author: Jeremy Blum, for MakerBot
-- Licence: CC BY-SA 3.0
+- License: CC BY-SA 3.0
 - Source: Thingiverse thing 16058 as kept by the Internet Archive: [https://archive.org/details/thingiverse-16058](https://archive.org/details/thingiverse-16058)
 - How: Imported from the Eagle board by KiCad 11.0.0-rc1, a release candidate, and saved for KiCad 10. The schematic was imported by KiCad 11.0.0-rc1, a release candidate, and saved for KiCad 10. Compare it with the original before you rely on it.
 
